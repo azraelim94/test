@@ -1,0 +1,450 @@
+2026-06-26 22:06:19,326 INFO  [main] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] [LoggerService]: load service.
+2026-06-26 22:06:24,458 INFO  [main] org.quartz.impl.StdSchedulerFactory [StdSchedulerFactory.java:1208] Using default implementation for ThreadExecutor
+2026-06-26 22:06:24,473 INFO  [main] org.quartz.core.SchedulerSignalerImpl [SchedulerSignalerImpl.java:61] Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-06-26 22:06:24,474 INFO  [main] org.quartz.core.QuartzScheduler [QuartzScheduler.java:229] Quartz Scheduler v.2.3.0 created.
+2026-06-26 22:06:24,474 INFO  [main] org.quartz.simpl.RAMJobStore [RAMJobStore.java:155] RAMJobStore initialized.
+2026-06-26 22:06:24,475 INFO  [main] org.quartz.core.QuartzScheduler [QuartzScheduler.java:294] Scheduler meta-data: Quartz Scheduler (v2.3.0) 'QuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 1 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-06-26 22:06:24,475 INFO  [main] org.quartz.impl.StdSchedulerFactory [StdSchedulerFactory.java:1362] Quartz scheduler 'QuartzScheduler' initialized from an externally provided properties instance.
+2026-06-26 22:06:24,475 INFO  [main] org.quartz.impl.StdSchedulerFactory [StdSchedulerFactory.java:1366] Quartz scheduler version: 2.3.0
+2026-06-26 22:06:24,475 INFO  [main] org.quartz.core.QuartzScheduler [QuartzScheduler.java:547] Scheduler QuartzScheduler_$_NON_CLUSTERED started.
+2026-06-26 22:06:24,483 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:89] Loading: mygs.properties
+2026-06-26 22:06:24,484 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:93] No override properties found
+2026-06-26 22:06:24,523 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:104] Loading: ./config/administration/admin.properties
+2026-06-26 22:06:24,524 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:107] Loading: ./config/administration/developer.properties
+2026-06-26 22:06:24,737 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:117] Loading: ./config/main/ai.properties
+2026-06-26 22:06:24,738 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:120] Loading: ./config/main/anticheat.properties
+2026-06-26 22:06:24,740 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:123] Loading: ./config/main/autogroup.properties
+2026-06-26 22:06:24,740 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:126] Loading: ./config/main/commons.properties
+2026-06-26 22:06:24,741 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:129] Loading: ./config/main/cache.properties
+2026-06-26 22:06:24,741 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:132] Loading: ./config/main/cleaning.properties
+2026-06-26 22:06:24,743 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:135] Loading: ./config/main/craft.properties
+2026-06-26 22:06:24,746 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:138] Loading: ./config/main/custom.properties
+2026-06-26 22:06:24,748 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:141] Loading: ./config/main/drop.properties
+2026-06-26 22:06:24,753 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:144] Loading: ./config/main/enchants.properties
+2026-06-26 22:06:24,754 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:147] Loading: ./config/main/events.properties
+2026-06-26 22:06:24,755 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:150] Loading: ./config/main/falldamage.properties
+2026-06-26 22:06:24,756 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:153] Loading: ./config/main/gameserver.properties
+2026-06-26 22:06:24,756 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:156] Loading: ./config/main/geodata.properties
+2026-06-26 22:06:24,758 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:159] Loading: ./config/main/group.properties
+2026-06-26 22:06:24,759 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:162] Loading: ./config/main/housing.properties
+2026-06-26 22:06:24,760 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:165] Loading: ./config/main/ingameshop.properties
+2026-06-26 22:06:24,765 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:168] Loading: ./config/main/legion.properties
+2026-06-26 22:06:24,766 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:171] Loading: ./config/main/logging.properties
+2026-06-26 22:06:24,767 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:174] Loading: ./config/main/name.properties
+2026-06-26 22:06:24,767 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:177] Loading: ./config/main/periodicsave.properties
+2026-06-26 22:06:24,768 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:180] Loading: ./config/main/player.properties
+2026-06-26 22:06:24,769 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:183] Loading: ./config/main/premium.properties
+2026-06-26 22:06:24,770 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:186] Loading: ./config/main/prices.properties
+2026-06-26 22:06:24,770 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:189] Loading: ./config/main/punishment.properties
+2026-06-26 22:06:24,773 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:192] Loading: ./config/main/pvpserver.properties
+2026-06-26 22:06:24,774 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:195] Loading: ./config/main/ranking.properties
+2026-06-26 22:06:24,778 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:198] Loading: ./config/main/rates.properties
+2026-06-26 22:06:24,778 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:201] Loading: ./config/main/rewards.properties
+2026-06-26 22:06:24,780 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:204] Loading: ./config/main/security.properties
+2026-06-26 22:06:24,780 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:207] Loading: ./config/main/shutdown.properties
+2026-06-26 22:06:24,781 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:210] Loading: ./config/main/siege.properties
+2026-06-26 22:06:24,782 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:213] Loading: ./config/main/thread.properties
+2026-06-26 22:06:24,783 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:216] Loading: ./config/main/world.properties
+2026-06-26 22:06:24,784 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:219] Loading: ./config/main/antihack.properties
+2026-06-26 22:06:24,784 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:222] Loading: ./config/main/restart.properties
+2026-06-26 22:06:24,785 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:225] Loading: ./config/main/openworld.properties
+2026-06-26 22:06:24,785 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:228] Loading: ./config/main/cooldown.properties
+2026-06-26 22:06:24,807 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:238] Loading: ./config/network/database.properties
+2026-06-26 22:06:24,811 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:241] Loading: ./config/network/network.properties
+2026-06-26 22:06:24,816 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:244] Loading: ./config/network/servers.properties
+2026-06-26 22:06:24,820 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:247] Loading: ./config/network/flood.properties
+2026-06-26 22:06:24,836 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:257] Loading: ./config/database/antichect_mysql.properties
+2026-06-26 22:06:24,837 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:260] Loading: ./config/database/htmlquestions.properties
+2026-06-26 22:06:24,838 INFO  [main] org.lightning.digital.game.configs.Config [Config.java:263] Loading: ./config/database/htmlquestionsusage.properties
+2026-06-26 22:06:24,844 INFO  [main] com.zaxxer.hikari.HikariDataSource [HikariDataSource.java:80] HikariPool-1 - Starting...
+2026-06-26 22:06:25,054 INFO  [main] com.zaxxer.hikari.HikariDataSource [HikariDataSource.java:82] HikariPool-1 - Start completed.
+2026-06-26 22:06:25,059 INFO  [main] com.aionemu.commons.database.MySQLDatabaseFactory [MySQLDatabaseFactory.java:64] Successfully connected to database
+2026-06-26 22:06:25,223 INFO  [main] org.lightning.digital.game.database.MySQLDataBaseLoader [MySQLDataBaseLoader.java:161] [MySQLDataBaseLoader]: load 65 DAO.
+2026-06-26 22:06:25,237 INFO  [main] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] ThreadPoolManager: Initialized with 96 scheduler, 48 instant, 0 long running, and forking 0 thread(s).
+2026-06-26 22:06:34,432 INFO  [main] org.lightning.digital.game.services.MotionLoggingService [MotionLoggingService.java:522] MotionLoggingService started.
+2026-06-26 22:06:35,167 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:354] Loaded world maps data: 179 maps
+2026-06-26 22:06:35,167 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:355] Loaded 35 material ids
+2026-06-26 22:06:35,167 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:356] Loaded weather for 24 maps
+2026-06-26 22:06:35,167 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:357] Loaded player exp table: 66 levels
+2026-06-26 22:06:35,167 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:358] Loaded 698 player stat templates
+2026-06-26 22:06:35,167 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:359] Loaded 47 absolute stat templates
+2026-06-26 22:06:35,167 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:360] Loaded 412 summon stat templates
+2026-06-26 22:06:35,167 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:361] Loaded 1 item cleanup entries
+2026-06-26 22:06:35,167 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:362] Loaded 106566 item templates
+2026-06-26 22:06:35,169 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:363] Loaded 539 item bonus templates
+2026-06-26 22:06:35,169 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:364] Loaded 5099 bonus item group templates and 787 pet food items
+2026-06-26 22:06:35,169 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:365] Loaded 63648 npc templates
+2026-06-26 22:06:35,169 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:366] Loaded 1 custom npc drops
+2026-06-26 22:06:35,169 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:367] Loaded 13 system mail templates
+2026-06-26 22:06:35,169 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:368] Loaded 3789 npc shout templates
+2026-06-26 22:06:35,169 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:369] Loaded 282 pet templates 33 food flavours
+2026-06-26 22:06:35,169 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:370] Loaded 31 pet doping templates
+2026-06-26 22:06:35,169 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:371] Loaded 9 pet buffs templates
+2026-06-26 22:06:35,169 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:372] Loaded 6 initial player templates
+2026-06-26 22:06:35,169 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:373] Loaded 1962 trade lists
+2026-06-26 22:06:35,169 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:374] Loaded 249 npc teleporter templates
+2026-06-26 22:06:35,169 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:375] Loaded 284 teleport locations
+2026-06-26 22:06:35,169 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:376] Loaded 13681 skill templates
+2026-06-26 22:06:35,169 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:377] Loaded 163 skill charge entries
+2026-06-26 22:06:35,170 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:378] Loaded 357 motion times
+2026-06-26 22:06:35,170 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:379] Loaded 4661 skill learn entries
+2026-06-26 22:06:35,170 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:380] Loaded 7 cube expand entries
+2026-06-26 22:06:35,170 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:381] Loaded 254 warehouse expand entries
+2026-06-26 22:06:35,170 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:382] Loaded 129 bind point entries
+2026-06-26 22:06:35,170 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:383] Loaded 8042 quest data entries
+2026-06-26 22:06:35,170 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:384] Loaded 768 gatherable entries
+2026-06-26 22:06:35,170 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:385] Loaded 335 title entries
+2026-06-26 22:06:35,170 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:386] Loaded 6162 walker routes
+2026-06-26 22:06:35,170 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:387] Loaded 12 walker group variants
+2026-06-26 22:06:35,170 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:388] Loaded 4310 zone entries
+2026-06-26 22:06:35,171 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:389] Loaded 3344 goodslist entries
+2026-06-26 22:06:35,171 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:390] Loaded 719 tribe relation entries
+2026-06-26 22:06:35,171 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:391] Loaded 12518 recipe entries
+2026-06-26 22:06:35,171 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:392] Loaded 195 chest locations
+2026-06-26 22:06:35,171 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:393] Loaded 82 static door locations
+2026-06-26 22:06:35,171 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:394] Loaded 594 item set entries
+2026-06-26 22:06:35,171 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:395] Loaded 18 npc factions
+2026-06-26 22:06:35,171 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:396] Loaded 11090 npc skill list entries
+2026-06-26 22:06:35,171 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:397] Loaded 13 pet skill list entries
+2026-06-26 22:06:35,171 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:398] Loaded 69 siege location entries
+2026-06-26 22:06:35,171 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:399] Loaded 2 vortex entries
+2026-06-26 22:06:35,171 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:400] Loaded 54 rift entries
+2026-06-26 22:06:35,171 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:401] Loaded 23 base entries
+2026-06-26 22:06:35,171 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:402] Loaded 70 fly ring entries
+2026-06-26 22:06:35,172 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:403] Loaded 9 shield entries
+2026-06-26 22:06:35,172 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:404] Loaded 282 pet entries
+2026-06-26 22:06:35,172 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:405] Loaded 8 road entries
+2026-06-26 22:06:35,172 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:406] Loaded 110 instance cooltime entries
+2026-06-26 22:06:35,172 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:407] Loaded 76 decomposable items entries
+2026-06-26 22:06:35,172 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:408] Loaded 63 ai templates
+2026-06-26 22:06:35,172 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:409] Loaded 244 flypath templates
+2026-06-26 22:06:35,172 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:410] Loaded 11 windstream entries
+2026-06-26 22:06:35,172 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:411] Loaded 20 assembled npcs entries
+2026-06-26 22:06:35,172 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:412] Loaded 366 cosmetic items entries
+2026-06-26 22:06:35,172 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:413] Loaded 114 auto group entries
+2026-06-26 22:06:35,172 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:414] Loaded 32 spawn maps entries
+2026-06-26 22:06:35,172 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:415] Loaded 0 active events
+2026-06-26 22:06:35,172 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:416] Loaded 61 skill panel entries
+2026-06-26 22:06:35,172 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:417] Loaded 16 instance Buffs entries
+2026-06-26 22:06:35,173 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:418] Loaded 1579 housing object entries
+2026-06-26 22:06:35,173 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:419] Loaded 116 ride info entries
+2026-06-26 22:06:35,173 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:420] Loaded 124 instance exit entries
+2026-06-26 22:06:35,173 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:421] Loaded 515 portal loc entries
+2026-06-26 22:06:35,173 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:422] Loaded 491 portal templates2 entries
+2026-06-26 22:06:35,173 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:423] Loaded 20 housing lands
+2026-06-26 22:06:35,173 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:424] Loaded 9 house building styles
+2026-06-26 22:06:35,173 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:425] Loaded 278 house parts
+2026-06-26 22:06:35,173 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:426] Loaded 3096 house spawns
+2026-06-26 22:06:35,173 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:427] Loaded 19 house default scripts
+2026-06-26 22:06:35,173 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:428] Loaded 10 curing Objects entries
+2026-06-26 22:06:35,173 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:429] Loaded 90 assembly items entries
+2026-06-26 22:06:35,173 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:430] Loaded 120 challenge tasks entries
+2026-06-26 22:06:35,173 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:431] Loaded 12 serialKiller entries
+2026-06-26 22:06:35,174 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:432] Loaded 2700 town spawns
+2026-06-26 22:06:35,174 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:433] Loaded 57 temperings
+2026-06-26 22:06:35,174 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:434] Loaded 44 enchants
+2026-06-26 22:06:35,174 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:435] Loaded 1 global drops Rules
+2026-06-26 22:06:35,174 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:436] Loaded 4 global npc exclusions drop Rules
+2026-06-26 22:06:35,174 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:437] Loaded 9 multi return item entries
+2026-06-26 22:06:35,174 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:438] Loaded 73 hotspot entries
+2026-06-26 22:06:35,174 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:439] Loaded 100 item purifications entries
+2026-06-26 22:06:35,174 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:440] Loaded 4 arcade upgrade entries
+2026-06-26 22:06:35,174 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:441] Loaded 30 atreian passports
+2026-06-26 22:06:35,174 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:442] Loaded 42 raid entries
+2026-06-26 22:06:35,174 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:443] Loaded 2 custom npcs entries
+2026-06-26 22:06:35,174 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:444] Loaded 2 online bonus entries
+2026-06-26 22:06:35,174 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:445] Loaded 36 achievement templates
+2026-06-26 22:06:35,174 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:446] Loaded 36 achievement script templates
+2026-06-26 22:06:35,175 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:447] Loaded 111 custom events entries
+2026-06-26 22:06:35,175 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:448] Loaded 28 custom events schedule groups
+2026-06-26 22:06:35,175 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:449] Loaded 2 custom starts entries
+2026-06-26 22:06:35,175 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:450] Loaded 12 custom storage items entries
+2026-06-26 22:06:35,175 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:451] Loaded 2 item actions entries
+2026-06-26 22:06:35,175 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:452] Loaded 3 npc language data entries
+2026-06-26 22:06:35,175 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:453] Loaded 68 translations data entries
+2026-06-26 22:06:35,175 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:454] Loaded 19 player commands data entries
+2026-06-26 22:06:35,175 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:455] Loaded 70 admin commands data entries
+2026-06-26 22:06:35,175 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:456] Loaded 2 location rewards data entries
+2026-06-26 22:06:35,175 INFO  [main] org.lightning.digital.game.dataholders.DataManager [StaticData.java:457] Loaded 23 battleground rewards data entries
+2026-06-26 22:06:35,207 INFO  [main] org.lightning.digital.game.dataholders.DataManager [NpcDropData.java:168] Drop loader: Npc drops loading done.
+2026-06-26 22:06:35,215 INFO  [main] org.lightning.digital.game.dataholders.DataManager [DataManager.java:274] ##### [Static Data loaded in: 9 seconds] #####
+2026-06-26 22:06:35,263 INFO  [main] org.lightning.digital.game.utils.idfactory.IDFactory [IDFactory.java:83] IDFactory: 97 id's used.
+2026-06-26 22:06:40,421 INFO  [InstantPool-2] org.lightning.digital.game.engines.ai.AI2Engine [AI2Engine.java:52] AI2 engine load started
+2026-06-26 22:06:40,421 INFO  [InstantPool-3] org.lightning.digital.game.engines.achievements.AchievementEngine [AchievementEngine.java:1316] Achievement engine load started
+2026-06-26 22:06:40,421 INFO  [InstantPool-10] org.lightning.digital.game.engines.commands.admin.AdminCommandEngine [AdminCommandEngine.java:47] [AdminCommandEngine]: load engine.
+2026-06-26 22:06:40,421 INFO  [InstantPool-9] org.lightning.digital.game.engines.commands.player.PlayerCommandEngine [PlayerCommandEngine.java:46] [PlayerCommandEngine]: Load engine.
+2026-06-26 22:06:40,421 INFO  [InstantPool-6] org.lightning.digital.game.engines.quests.QuestEngine [QuestEngine.java:1135] Quest engine load started
+2026-06-26 22:06:40,550 INFO  [InstantPool-8] org.lightning.digital.game.engines.itemAction.ItemActionEngine [ItemActionEngine.java:64] Item Action engine load.
+2026-06-26 22:06:40,550 INFO  [InstantPool-8] org.lightning.digital.game.engines.itemAction.ItemActionEngine [ItemActionEngine.java:65] Loaded 2 item actions handler.
+2026-06-26 22:06:40,555 INFO  [InstantPool-1] org.lightning.digital.game.engines.world.WorldEngine [WorldEngine.java:46] [WorldEngine]: World engine load started
+2026-06-26 22:06:40,555 INFO  [InstantPool-1] org.lightning.digital.game.engines.world.WorldEngine [WorldEngine.java:47] [WorldEngine]: load - 2 world handlers.
+2026-06-26 22:06:40,556 INFO  [InstantPool-7] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] HTML engine load started
+2026-06-26 22:06:40,578 INFO  [InstantPool-9] org.lightning.digital.game.engines.commands.player.PlayerCommandEngine [PlayerCommandEngine.java:74] [PlayerCommandEngine]: 11 load entries.
+2026-06-26 22:06:40,618 INFO  [InstantPool-10] org.lightning.digital.game.engines.commands.admin.AdminCommandEngine [AdminCommandEngine.java:74] [AdminCommandEngine]: 70 load entries.
+2026-06-26 22:06:40,644 INFO  [InstantPool-4] org.lightning.digital.game.engines.instance.InstanceEngine [InstanceEngine.java:48] Instance engine load started
+2026-06-26 22:06:40,661 WARN  [InstantPool-6] org.lightning.digital.game.engines.quests.QuestEngine [QuestEngine.java:1079] Duplicate quest: 1797
+2026-06-26 22:06:40,662 WARN  [InstantPool-6] org.lightning.digital.game.engines.quests.QuestEngine [QuestEngine.java:1079] Duplicate quest: 1796
+2026-06-26 22:06:40,664 WARN  [InstantPool-6] org.lightning.digital.game.engines.quests.QuestEngine [QuestEngine.java:1079] Duplicate quest: 1949
+2026-06-26 22:06:40,673 INFO  [InstantPool-6] org.lightning.digital.game.engines.quests.QuestEngine [QuestEngine.java:1154] Loaded 4530 quest handlers.
+2026-06-26 22:06:40,700 INFO  [InstantPool-5] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] Event engine load started
+2026-06-26 22:06:41,875 ERROR [InstantPool-6] org.lightning.digital.game.engines.QuestsListener [QuestsListener.java:52] duplicate class: org.lightning.digital.game.handlers.quests._Q30514ReiansLastHope Annotation: 30514.
+2026-06-26 22:06:42,637 WARN  [InstantPool-6] org.lightning.digital.game.engines.quests.QuestEngine [QuestEngine.java:1161] Duplicate quest: 29600
+2026-06-26 22:06:42,989 WARN  [InstantPool-6] org.lightning.digital.game.engines.quests.QuestEngine [QuestEngine.java:1161] Duplicate quest: 19600
+2026-06-26 22:06:48,875 INFO  [main] org.lightning.digital.game.engines.geo.GeoEngine [GeoEngine.java:54] Configured Geo type: NO_GEO
+2026-06-26 22:06:49,223 INFO  [main] org.lightning.digital.game.services.custom.OpenWorldService [OpenWorldService.java:43] [OpenWorldService]: The service is disabled.
+2026-06-26 22:06:49,535 INFO  [main] org.lightning.digital.game.world.World [World.java:104] World: 179 worlds map created.
+2026-06-26 22:06:59,576 INFO  [main] org.lightning.digital.game.services.player.PlayerService [PlayerService.java:113] [PlayerService]: load service.
+2026-06-26 22:06:59,580 INFO  [main] org.lightning.digital.game.services.player.PlayerDeletingService [PlayerDeletingService.java:58] [PlayerDeletingService]: load service.
+2026-06-26 22:06:59,589 INFO  [main] org.lightning.digital.game.services.player.tasks.PlayerTasksService [PlayerTasksService.java:43] [PlayerTasksService]: load service.
+2026-06-26 22:06:59,592 INFO  [main] org.lightning.digital.game.services.player.PlayerReturningService [PlayerReturningService.java:37] [PlayerReturningService]: Load service.
+2026-06-26 22:07:04,598 INFO  [main] org.lightning.digital.game.services.BaseService [BaseService.java:40] Initializing bases...
+2026-06-26 22:07:04,598 INFO  [main] org.lightning.digital.game.services.BaseService [BaseService.java:42] Loaded 23 bases.
+2026-06-26 22:07:04,613 INFO  [main] SIEGE_LOG [SiegeService.java:154] Initializing sieges...
+2026-06-26 22:07:04,632 INFO  [main] org.lightning.digital.game.services.InvasionRaidService [InvasionRaidService.java:72] Raids are disabled...
+2026-06-26 22:07:04,633 INFO  [main] org.lightning.digital.game.services.InvasionRaidService [InvasionRaidService.java:74] Loading Raids...
+2026-06-26 22:07:04,633 INFO  [main] org.lightning.digital.game.services.InvasionRaidService [InvasionRaidService.java:76] Loaded 42 raids.
+2026-06-26 22:07:09,665 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 600030000 [1] : 0
+2026-06-26 22:07:09,670 INFO  [main] org.lightning.digital.game.services.HousingService [HousingService.java:80] Loading housing data...
+2026-06-26 22:07:09,677 INFO  [main] org.lightning.digital.game.services.HousingService [HousingService.java:83] Housing Service loaded.
+2026-06-26 22:07:09,678 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 600040000 [1] : 0
+2026-06-26 22:07:09,678 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 220110000 [1] : 0
+2026-06-26 22:07:09,678 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 210100000 [1] : 0
+2026-06-26 22:07:09,678 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 302200000 [1] : 0
+2026-06-26 22:07:09,678 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 302300000 [1] : 0
+2026-06-26 22:07:09,678 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 600020000 [1] : 0
+2026-06-26 22:07:09,678 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 600050000 [1] : 0
+2026-06-26 22:07:09,678 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 600060000 [1] : 0
+2026-06-26 22:07:09,678 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 600070000 [1] : 0
+2026-06-26 22:07:09,680 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 110010000 [1] : 0
+2026-06-26 22:07:09,681 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 110020000 [1] : 0
+2026-06-26 22:07:09,686 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 110070000 [1] : 0
+2026-06-26 22:07:09,687 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 120010000 [1] : 0
+2026-06-26 22:07:09,687 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 120020000 [1] : 0
+2026-06-26 22:07:09,687 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 120080000 [1] : 0
+2026-06-26 22:07:09,687 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 130090000 [1] : 0
+2026-06-26 22:07:09,687 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 140010000 [1] : 0
+2026-06-26 22:07:09,695 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 210010000 [1] : 111
+2026-06-26 22:07:09,703 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 210020000 [1] : 1696
+2026-06-26 22:07:09,705 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 210030000 [1] : 541
+2026-06-26 22:07:09,710 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 210040000 [1] : 2166
+2026-06-26 22:07:09,771 INFO  [main] org.lightning.digital.game.services.HousingService [HousingService.java:153] Spawned houses 210040000 [1] : 9
+2026-06-26 22:07:09,779 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 210050000 [1] : 1727
+2026-06-26 22:07:09,782 INFO  [main] org.lightning.digital.game.services.HousingService [HousingService.java:153] Spawned houses 210050000 [1] : 6
+2026-06-26 22:07:09,790 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 210060000 [1] : 1888
+2026-06-26 22:07:09,790 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 210070000 [1] : 202
+2026-06-26 22:07:09,790 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 210080000 [1] : 0
+2026-06-26 22:07:09,790 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 210090000 [1] : 0
+2026-06-26 22:07:09,791 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 220010000 [1] : 93
+2026-06-26 22:07:09,793 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 220020000 [1] : 1184
+2026-06-26 22:07:09,794 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 220030000 [1] : 679
+2026-06-26 22:07:09,795 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 220040000 [1] : 1864
+2026-06-26 22:07:09,801 INFO  [main] org.lightning.digital.game.services.HousingService [HousingService.java:153] Spawned houses 220040000 [1] : 9
+2026-06-26 22:07:09,802 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 220050000 [1] : 1336
+2026-06-26 22:07:09,804 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 220070000 [1] : 1826
+2026-06-26 22:07:09,808 INFO  [main] org.lightning.digital.game.services.HousingService [HousingService.java:153] Spawned houses 220070000 [1] : 6
+2026-06-26 22:07:09,808 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 220080000 [1] : 491
+2026-06-26 22:07:09,808 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 220090000 [1] : 0
+2026-06-26 22:07:09,808 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 220100000 [1] : 0
+2026-06-26 22:07:09,808 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 300010000 [1] : 0
+2026-06-26 22:07:09,808 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 301150000 [1] : 0
+2026-06-26 22:07:09,810 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 400010000 [1] : 1152
+2026-06-26 22:07:09,810 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 400020000 [1] : 0
+2026-06-26 22:07:09,811 INFO  [main] org.lightning.digital.game.engines.spawn.managers.StaticDoorSpawnManager [StaticDoorSpawnManager.java:74] Spawned static doors: 400030000 [1] : 4
+2026-06-26 22:07:09,811 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 400030000 [1] : 0
+2026-06-26 22:07:09,811 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 400040000 [1] : 0
+2026-06-26 22:07:09,811 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 400050000 [1] : 0
+2026-06-26 22:07:09,811 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 400060000 [1] : 0
+2026-06-26 22:07:09,811 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 510010000 [1] : 0
+2026-06-26 22:07:09,811 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 520010000 [1] : 0
+2026-06-26 22:07:09,811 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 600010000 [1] : 0
+2026-06-26 22:07:09,811 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 600080000 [1] : 0
+2026-06-26 22:07:09,811 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 600090000 [1] : 427
+2026-06-26 22:07:09,812 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 600100000 [1] : 421
+2026-06-26 22:07:09,812 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 700010000 [1] : 200
+2026-06-26 22:07:09,929 INFO  [main] org.lightning.digital.game.services.HousingService [HousingService.java:153] Spawned houses 700010000 [1] : 500
+2026-06-26 22:07:09,929 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 700020000 [1] : 0
+2026-06-26 22:07:09,930 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 710010000 [1] : 126
+2026-06-26 22:07:10,004 INFO  [main] org.lightning.digital.game.services.HousingService [HousingService.java:153] Spawned houses 710010000 [1] : 500
+2026-06-26 22:07:10,004 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 710020000 [1] : 0
+2026-06-26 22:07:10,004 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 900020000 [1] : 0
+2026-06-26 22:07:10,004 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 900030000 [1] : 0
+2026-06-26 22:07:10,004 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 900100000 [1] : 0
+2026-06-26 22:07:10,004 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 900110000 [1] : 0
+2026-06-26 22:07:10,004 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 900170000 [1] : 0
+2026-06-26 22:07:10,004 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 900180000 [1] : 0
+2026-06-26 22:07:10,004 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:308] Spawned 900220000 [1] : 0
+2026-06-26 22:07:10,011 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:323] Loaded 3092 npc spawns
+2026-06-26 22:07:10,011 INFO  [main] org.lightning.digital.game.engines.spawn.SpawnEngine [SpawnEngine.java:324] Loaded 18128 gatherable spawns
+2026-06-26 22:07:15,172 INFO  [main] org.lightning.digital.game.services.LimitedItemTradeService [LimitedItemTradeService.java:77] Scheduled Limited Items based on cron expression size: 323
+2026-06-26 22:07:15,454 INFO  [main] org.lightning.digital.game.services.GameTimeService [GameTimeService.java:58] GameTimeService started. Update interval:180000
+2026-06-26 22:07:15,465 INFO  [main] org.lightning.digital.game.services.AnnouncementService [AnnouncementService.java:112] Loaded 0 announcements
+2026-06-26 22:07:15,466 INFO  [main] org.lightning.digital.game.services.DebugService [DebugService.java:45] DebugService started. Analyze iterval: 1800000
+2026-06-26 22:07:15,474 INFO  [main] EXCHANGE_LOG [BrokerService.java:88] Loading broker...
+2026-06-26 22:07:15,483 INFO  [main] EXCHANGE_LOG [BrokerService.java:117] Broker loaded with 0 broker items, 0 settled items.
+2026-06-26 22:07:15,485 INFO  [main] org.lightning.digital.game.taskmanager.AbstractPeriodicTaskManager [AbstractPeriodicTaskManager.java:42] BrokerPeriodicTaskManager: Initialized.
+2026-06-26 22:07:15,491 INFO  [main] org.lightning.digital.game.taskmanager.AbstractPeriodicTaskManager [AbstractPeriodicTaskManager.java:42] ExchangePeriodicTaskManager: Initialized.
+2026-06-26 22:07:15,615 INFO  [main] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] [AbyssRankUpdateService]: Load service.
+2026-06-26 22:07:15,624 INFO  [main] org.lightning.digital.game.services.instance.periodic.PeriodicInstance [PeriodicInstance.java:74] Scheduled DredgionService2: based on cron expression: 0 0 0,12,20 ? * * Duration: 120 in minutes
+2026-06-26 22:07:16,625 INFO  [pool-1-thread-81] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] AbyssRankUpdateService: ranks update scheduled.
+2026-06-26 22:07:16,647 INFO  [pool-1-thread-81] org.lightning.digital.game.services.abyss.AbyssRankingCache [AbyssRankingCache.java:51] Updating abyss ranking cache
+2026-06-26 22:07:16,665 INFO  [pool-1-thread-81] org.lightning.digital.game.services.LegionService [LegionService.java:1085] Legion ranking update task started
+2026-06-26 22:07:16,665 INFO  [pool-1-thread-81] org.lightning.digital.game.services.LegionService [LegionService.java:1103] Legion ranking update: 0 ms, legions: 0
+2026-06-26 22:07:20,632 INFO  [main] HOUSE_AUCTION_LOG [HousingBidService.java:135] Loading house bids...
+2026-06-26 22:07:20,653 INFO  [main] HOUSE_AUCTION_LOG [HousingBidService.java:142] HousingBidService loaded. Minutes till start: 0
+2026-06-26 22:07:20,655 INFO  [main] org.lightning.digital.game.model.house.MaintenanceTask [MaintenanceTask.java:96] Initializing House maintenance task...
+2026-06-26 22:07:20,672 INFO  [main] org.lightning.digital.game.services.TownService [TownService.java:84] Loaded 25 elyos towns.
+2026-06-26 22:07:20,672 INFO  [main] org.lightning.digital.game.services.TownService [TownService.java:85] Loaded 25 asmodians towns.
+2026-06-26 22:07:20,675 INFO  [main] org.lightning.digital.game.services.ChallengeTaskService [ChallengeTaskService.java:71] ChallengeTaskService initialized.
+2026-06-26 22:07:20,683 INFO  [main] org.lightning.digital.game.services.custom.legionwars.LegionWarsService [LegionWarsService.java:56] Loaded 0 legion war requests.
+2026-06-26 22:07:20,684 INFO  [main] org.lightning.digital.game.services.custom.legionwars.LegionWarsService [LegionWarsService.java:58] Loaded 0 active legion wars.
+2026-06-26 22:07:20,687 INFO  [main] org.lightning.digital.game.services.custom.CustomSpawnsService [CustomSpawnsService.java:104] Custom spawn #1, name:Elyos NPC, was spawned.
+2026-06-26 22:07:20,688 INFO  [main] org.lightning.digital.game.services.custom.CustomSpawnsService [CustomSpawnsService.java:104] Custom spawn #2, name:Asmo NPC, was spawned.
+2026-06-26 22:07:20,690 INFO  [main] org.lightning.digital.game.services.custom.OnlineBonusService [OnlineBonusService.java:52] OnlineBonusService enabled.
+2026-06-26 22:07:20,694 INFO  [main] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] [EventService]: Load service.
+2026-06-26 22:07:20,697 INFO  [main] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] [RestrictionEventManager]: Load manager.
+2026-06-26 22:07:20,708 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: 00 MIN BATTLEGROUND 1x1, cron:0 0 1,4,7,12,14,21,23 ? * *
+2026-06-26 22:07:20,709 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: 30 MIN BATTLEGROUND 1x1, cron:0 30 1,2,3,4,5,6,8,9,10,17 ? * *
+2026-06-26 22:07:20,709 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: 00 MIN BATTLEGROUND 2x2, cron:0 0 2,3,8,9,10 ? * *
+2026-06-26 22:07:20,709 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: 30 MIN BATTLEGROUND 2x2, cron:0 30 0,7,11,14,21 ? * *
+2026-06-26 22:07:20,709 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: 00 MIN BATTLEGROUND 3x3, cron:0 0 11,13,15 ? * *
+2026-06-26 22:07:20,709 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: 00 MIN BLOODY 3x3, cron:0 0 0,16 ? * *
+2026-06-26 22:07:20,709 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: 30 MIN BLOODY 3x3, cron:0 30 19,22 ? * *
+2026-06-26 22:07:20,710 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: 00 MIN BLOODY 1x1, cron:0 0 5,17 ? * *
+2026-06-26 22:07:20,710 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: 30 MIN BLOODY 1x1, cron:0 30 12,20 ? * *
+2026-06-26 22:07:20,710 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: 00 MIN BATTLEGROUND 6x6, cron:0 0 18 ? * *
+2026-06-26 22:07:20,710 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: 30 MIN BATTLEGROUND 6x6, cron:0 30 16 ? * *
+2026-06-26 22:07:20,710 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: 00 MIN RUNATORIUM AND DREDGION, cron:0 0 20 ? * *
+2026-06-26 22:07:20,710 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: 30 MIN RUNATORIUM AND DREDGION, cron:0 30 13,15,18,23 ? * *
+2026-06-26 22:07:20,710 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: 00 MIN BATTLE GUARD AND PROTECT, cron:0 0 19,22 ? * *
+2026-06-26 22:07:20,710 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: FFA, cron:0 0 0,2,8,9,11,13,15,16,18,19,22 ? * *
+2026-06-26 22:07:20,711 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: MIX 2, cron:0 0 1,12,17 ? * *
+2026-06-26 22:07:20,711 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: MIX 3, cron:0 0 14,20,23 ? * *
+2026-06-26 22:07:20,711 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: MIX 6, cron:0 0 21 ? * *
+2026-06-26 22:07:20,711 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: OPEN WORLD, cron:0 0 0,1,2,3,4,5,7,8,9,10,11,12,13,14,16,17,20,21,22 ? * *
+2026-06-26 22:07:20,711 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: RVR, cron:0 0 15,18,19,23 ? * *
+2026-06-26 22:07:20,711 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: GM KOR, cron:0 0 0 ? * *
+2026-06-26 22:07:20,712 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: GM TVT, cron:0 0 0 ? * *
+2026-06-26 22:07:20,712 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: 0:00: Duel, cron:0 0 0 ? * *
+2026-06-26 22:07:20,712 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: Левый данж, cron:0 10 5 ? * *
+2026-06-26 22:07:20,712 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: Правый данж, cron:0 10 5 ? * *
+2026-06-26 22:07:20,712 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: Обитель стихий, cron:0 10 5 ? * 2,3,4,5,6
+2026-06-26 22:07:20,712 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: Сокровищница, cron:0 10 5 ? * 1,7
+2026-06-26 22:07:20,713 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:152] Scheduled events start, events group: Тест, cron:0 10 5 ? * 1,7
+2026-06-26 22:07:20,713 INFO  [main] CUSTOM_EVENTS_LOG [CustomEventsService.java:339] Opened registration on event "Дуэль локация", id:100, schedule:0:00: Duel, cron:0 0 0 ? * *, duration:1440
+2026-06-26 22:07:20,716 INFO  [main] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] Creating new event instance:Дуэль локация, id:2
+2026-06-26 22:07:20,721 INFO  [main] CUSTOM_EVENTS_LOG [MatchMakingService.java:90] MatchMakingService: initializing 
+2026-06-26 22:07:20,721 INFO  [main] CUSTOM_EVENTS_LOG [MatchMakingService.java:93] MatchMakingService: initialized 
+2026-06-26 22:07:20,726 INFO  [main] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] [BattlegroundRewardsService]: Load service.
+2026-06-26 22:07:21,143 INFO  [pool-1-thread-57] HOUSE_AUCTION_LOG [HousingBidService.java:295] ##### Houses sold by admins #####
+2026-06-26 22:07:21,143 INFO  [pool-1-thread-57] HOUSE_AUCTION_LOG [HousingBidService.java:317] ##### Houses auctioned by players #####
+2026-06-26 22:07:21,145 INFO  [pool-1-thread-57] HOUSE_AUCTION_LOG [HousingBidService.java:422] ##### Houses added back to auction #####
+2026-06-26 22:07:25,730 INFO  [main] org.lightning.digital.game.services.custom.PlayerStartService [PlayerStartService.java:57] [PlayerStartService]: load service.
+2026-06-26 22:07:25,732 INFO  [main] org.lightning.digital.game.services.custom.customStorage.PlayerStorageService [PlayerStorageService.java:44] [PlayerStorageService]: service load.
+2026-06-26 22:07:25,733 INFO  [main] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] [ItemBoostPacketService]: load service
+2026-06-26 22:07:25,734 INFO  [main] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] [BanditService]: load service.
+2026-06-26 22:07:25,735 INFO  [main] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] [LadersService]: load service.
+2026-06-26 22:07:25,738 INFO  [main] org.lightning.digital.game.services.custom.customStart.CustomStartService [CustomStartService.java:39] [CustomStartService]: load service.
+2026-06-26 22:07:25,739 INFO  [main] org.lightning.digital.game.services.custom.playerSet.PlayerEquipmentSetService [PlayerEquipmentSetService.java:49] [PlayerSetServices]: load service
+2026-06-26 22:07:25,740 INFO  [main] org.lightning.digital.game.services.PrivilegesService [PrivilegesService.java:43] [PremiumService]: load service.
+2026-06-26 22:07:25,741 INFO  [main] org.lightning.digital.game.services.custom.NpcLanguageNameService [NpcLanguageNameService.java:40] [NpcLanguageNameService]: load service.
+2026-06-26 22:07:25,744 INFO  [main] org.lightning.digital.game.services.FatigueService [FatigueService.java:53] FatigueService initialized
+2026-06-26 22:07:25,748 INFO  [main] org.lightning.digital.game.engines.events.services.EventCooldownListService [EventCooldownListService.java:38] [EventCooldownListService]: load service.
+2026-06-26 22:07:25,752 INFO  [main] org.lightning.digital.game.engines.events.services.AccountEventCooldownService [AccountEventCooldownService.java:42] [AccountEventCooldownService]: load service.
+2026-06-26 22:07:25,752 INFO  [main] org.lightning.digital.game.engines.events.services.AccountEventCooldownService [AccountEventCooldownService.java:117] [AccountEventCooldownService]: load DAILY delete task.
+2026-06-26 22:07:25,754 INFO  [main] org.lightning.digital.game.services.GameSupportService [GameSupportService.java:48] [GameSupportService]: Load service.
+2026-06-26 22:07:25,763 INFO  [main] org.lightning.digital.game.services.html.HtmlQuestionsService [HtmlQuestionsService.java:49] [HtmlQuestionsService]: Load service.
+2026-06-26 22:07:25,765 INFO  [main] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] [AnticheatService]: Load service.
+2026-06-26 22:07:30,770 INFO  [main] org.lightning.digital.game.services.RestartService [RestartService.java:38] [RestartService]: load service.
+2026-06-26 22:07:30,771 INFO  [main] org.lightning.digital.game.services.RestartService [RestartService.java:40] [RestartService]: Auto restart time: 0 56 5 * * ?.
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:117] OS: Windows 10 Build: 10.0
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:117] OS Arch: amd64
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:117] ..................................................
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:117] ..................................................
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:112] Available CPU(s): 12
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:112] Processor(s) Identifier: AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:112] ..................................................
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:112] ..................................................
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:122] Java Platform Information
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:122] Java Runtime  Name: Java(TM) SE Runtime Environment
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:122] Java Version: 1.8.0_202
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:122] Java Class Version: 52.0
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:122] ..................................................
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:122] ..................................................
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:127] Virtual Machine Information (JVM)
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:127] JVM Name: Java HotSpot(TM) 64-Bit Server VM
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:127] JVM installation directory: C:\Program Files\Java\jdk1.8.0_202\jre
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:127] JVM version: 25.202-b08
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:127] JVM Vendor: Oracle Corporation
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:127] JVM Info: mixed mode
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:127] ..................................................
+2026-06-26 22:07:31,405 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:127] ..................................................
+2026-06-26 22:07:31,407 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:107] +----
+2026-06-26 22:07:31,407 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:107] | Global Memory Informations at 22:07:31:
+2026-06-26 22:07:31,407 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:107] |    |
+2026-06-26 22:07:31,407 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:107] | Allowed Memory: 7436800 KB
+2026-06-26 22:07:31,407 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:107] |    |= Allocated Memory: 2745344 KB (36,9157%)
+2026-06-26 22:07:31,407 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:107] |    |= Non-Allocated Memory: 4691456 KB (63,0843%)
+2026-06-26 22:07:31,407 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:107] | Allocated Memory: 2745344 KB
+2026-06-26 22:07:31,407 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:107] |    |= Used Memory: 432342 KB (5,8135%)
+2026-06-26 22:07:31,407 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:107] |    |= Unused (cached) Memory: 2313002 KB (31,1021%)
+2026-06-26 22:07:31,407 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:107] | Useable Memory: 7004458 KB (94,1865%)
+2026-06-26 22:07:31,407 INFO  [main] com.aionemu.commons.utils.AEInfos [AEInfos.java:107] +----
+2026-06-26 22:07:31,407 INFO  [main] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] Lightning-Digital Game Server started in 72 seconds.
+2026-06-26 22:07:31,447 INFO  [main] com.aionemu.commons.network.NioServer [NioServer.java:117] Server listening on all available IPs on Port 7777 for Game Connections
+2026-06-26 22:07:31,448 INFO  [main] org.lightning.digital.game.network.login.LoginServer [LoginServer.java:103] Connecting to LoginServer: /127.0.0.1:9014
+2026-06-26 22:07:31,461 INFO  [main] org.lightning.digital.game.network.login.LoginServerConnection [LoginServerConnection.java:85] Connected to LoginServer!
+2026-06-26 22:07:34,483 INFO  [InstantPool-12] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] Loaded 0 MAC ban entries.
+2026-06-26 22:07:34,483 INFO  [InstantPool-13] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] Loaded 0 HDD ban entries.
+2026-06-26 22:10:15,470 INFO  [pool-1-thread-61] org.lightning.digital.game.services.GameTimeService [GameTimeService.java:48] Sending current game time to all players
+2026-06-26 22:13:15,466 INFO  [pool-1-thread-2] org.lightning.digital.game.services.GameTimeService [GameTimeService.java:48] Sending current game time to all players
+2026-06-26 22:16:15,475 INFO  [pool-1-thread-32] org.lightning.digital.game.services.GameTimeService [GameTimeService.java:48] Sending current game time to all players
+2026-06-26 22:17:25,769 INFO  [pool-1-thread-38] org.lightning.digital.game.services.GameSupportService [GameSupportService.java:54] [GameSupportService]: send game support notice.
+2026-06-26 22:19:15,474 INFO  [pool-1-thread-2] org.lightning.digital.game.services.GameTimeService [GameTimeService.java:48] Sending current game time to all players
+2026-06-26 22:22:15,468 INFO  [pool-1-thread-14] org.lightning.digital.game.services.GameTimeService [GameTimeService.java:48] Sending current game time to all players
+2026-06-26 22:25:15,470 INFO  [pool-1-thread-28] org.lightning.digital.game.services.GameTimeService [GameTimeService.java:48] Sending current game time to all players
+2026-06-26 22:27:15,522 INFO  [pool-1-thread-22] org.lightning.digital.game.tasks.LegionStorageUpdateTask [LegionStorageUpdateTask.java:41] Legion WH update task started.
+2026-06-26 22:27:15,522 INFO  [pool-1-thread-22] org.lightning.digital.game.tasks.LegionStorageUpdateTask [LegionStorageUpdateTask.java:67] Legion WH update: 0 ms, legions: 0.
+2026-06-26 22:28:15,482 INFO  [pool-1-thread-47] org.lightning.digital.game.services.GameTimeService [GameTimeService.java:48] Sending current game time to all players
+2026-06-26 22:30:00,014 WARN  [InstantPool-28] CUSTOM_EVENTS_LOG [CustomEventsService.java:157] Unable to launch random event! Event id 0! ScheduleGroup: 30 MIN BLOODY 3x3
+2026-06-26 22:31:15,485 INFO  [pool-1-thread-28] org.lightning.digital.game.services.GameTimeService [GameTimeService.java:48] Sending current game time to all players
+2026-06-26 22:31:49,799 INFO  [InstantPool-19] org.lightning.digital.game.network.login.LoginServer [LoginServer.java:238] Account authed: 1 = azzraelim
+2026-06-26 22:31:53,459 INFO  [pool-1-thread-9] GAMECONNECTION_LOG [PlayerEnterWorldService.java:268] [MAC_AUDIT] Player test, PlayerID: 24536 (account azzraelim) has entered world with 08-BF-B8-17-35-B9 MAC, and 0025_3858_0142_0 HDD serial.
+2026-06-26 22:31:53,463 INFO  [pool-1-thread-9] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] [AnticheatService]: Player: 24536 add to list anticheat system.
+2026-06-26 22:31:53,500 INFO  [pool-1-thread-9] GAMECONNECTION_LOG [PlayerEnterWorldService.java:698] Player logged in: test Account: azzraelim
+2026-06-26 22:31:53,589 INFO  [pool-1-thread-9] org.lightning.digital.game.taskmanager.AbstractPeriodicTaskManager [AbstractPeriodicTaskManager.java:42] ExpireTimerTask: Initialized.
+2026-06-26 22:31:56,290 INFO  [PacketProcessor:0] org.lightning.digital.game.taskmanager.AbstractPeriodicTaskManager [AbstractPeriodicTaskManager.java:42] PlayerMoveTaskManager: Initialized.
+2026-06-26 22:31:56,294 INFO  [PacketProcessor:0] org.lightning.digital.game.taskmanager.AbstractPeriodicTaskManager [AbstractPeriodicTaskManager.java:42] ZoneUpdateService: Initialized.
+2026-06-26 22:31:56,297 INFO  [PacketProcessor:0] org.lightning.digital.game.taskmanager.AbstractPeriodicTaskManager [AbstractPeriodicTaskManager.java:42] MovementNotifyTask: Initialized.
+2026-06-26 22:32:22,174 INFO  [PacketProcessor:0] org.lightning.digital.game.services.DuelService [DuelService.java:61] [DuelService]: started.
+2026-06-26 22:34:15,492 INFO  [pool-1-thread-65] org.lightning.digital.game.services.GameTimeService [GameTimeService.java:48] Sending current game time to all players
+2026-06-26 22:35:20,723 INFO  [pool-1-thread-20] SYSMAIL_LOG [SystemMailService.java:58] SystemMailService: Initialized.
+2026-06-26 22:35:20,740 INFO  [pool-1-thread-20] SYSMAIL_LOG [SystemMailService.java:184] [SYSMAILSERVICE] > [SenderName: Bonus Service] [RecipientName: test] RETURN ITEM ID:188059222 ITEM COUNT 1 KINAH COUNT 0 MESSAGE SUCCESSFULLY SENDED 
+2026-06-26 22:37:15,497 INFO  [pool-1-thread-20] org.lightning.digital.game.services.DebugService [DebugService.java:49] Starting analysis of world players at 1782502635497
+2026-06-26 22:37:15,497 INFO  [pool-1-thread-78] org.lightning.digital.game.services.GameTimeService [GameTimeService.java:48] Sending current game time to all players
+2026-06-26 22:39:26,003 INFO  [PacketProcessor:2] CUSTOM_EVENTS_LOG [CustomEventsService.java:339] Opened registration on event "Bloody Arena 1x1", id:3000, schedule:30 MIN BLOODY 1x1, cron:0 30 12,20 ? * *, duration:25
+2026-06-26 22:39:43,735 INFO  [PacketProcessor:0] CUSTOM_EVENTS_LOG [CustomEventsService.java:339] Opened registration on event "Mix Fight 3", id:5000, schedule:MIX 3, cron:0 0 14,20,23 ? * *, duration:55
+2026-06-26 22:39:43,736 INFO  [PacketProcessor:0] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] Creating new event instance:Mix Fight 3, id:2
+2026-06-26 22:39:43,745 INFO  [PacketProcessor:0] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] [PlayerEventRatingService]: Create new player rating event. RatingType: PLAYER_CLASS RatingEventType: GROUP
+2026-06-26 22:39:48,505 INFO  [PacketProcessor:1] CUSTOM_EVENTS_LOG [CustomEventsService.java:339] Opened registration on event "Храм Пхасумандир", id:8000, schedule:Правый данж, cron:0 10 5 ? * *, duration:1440
+2026-06-26 22:39:51,692 INFO  [PacketProcessor:2] CUSTOM_EVENTS_LOG [CustomEventsService.java:339] Opened registration on event "Open World", id:4000, schedule:OPEN WORLD, cron:0 0 0,1,2,3,4,5,7,8,9,10,11,12,13,14,16,17,20,21,22 ? * *, duration:55
+2026-06-26 22:39:51,693 INFO  [PacketProcessor:2] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] Creating new event instance:Open World, id:2
+2026-06-26 22:39:51,698 INFO  [PacketProcessor:2] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] [PlayerEventRatingService]: Create new player rating event. RatingType: ABYSS RatingEventType: PLAYER
+2026-06-26 22:40:15,499 INFO  [pool-1-thread-55] org.lightning.digital.game.services.GameTimeService [GameTimeService.java:48] Sending current game time to all players
+2026-06-26 22:43:15,488 INFO  [pool-1-thread-30] org.lightning.digital.game.services.GameTimeService [GameTimeService.java:48] Sending current game time to all players
+2026-06-26 22:46:15,492 INFO  [pool-1-thread-70] org.lightning.digital.game.services.GameTimeService [GameTimeService.java:48] Sending current game time to all players
+2026-06-26 22:47:15,534 INFO  [pool-1-thread-78] org.lightning.digital.game.tasks.LegionStorageUpdateTask [LegionStorageUpdateTask.java:41] Legion WH update task started.
+2026-06-26 22:47:15,534 INFO  [pool-1-thread-78] org.lightning.digital.game.tasks.LegionStorageUpdateTask [LegionStorageUpdateTask.java:67] Legion WH update: 0 ms, legions: 0.
+2026-06-26 22:48:36,439 INFO  [PacketProcessor:0] org.lightning.digital.game.network.login.LoginServer [LoginServer.java:178] Sending account disconnected 1
+2026-06-26 22:48:36,442 INFO  [PacketProcessor:0] org.lightning.digital.game.services.player.PlayerLeaveWorldService [PlayerLeaveWorldService.java:98] Player logged out: test Account: azzraelim
+2026-06-26 22:48:36,461 INFO  [PacketProcessor:0] org.lightning.digital.game.services.PrisonService [PrisonService.java:44] [PrisonService]: Load service.
+2026-06-26 22:48:36,484 INFO  [PacketProcessor:0] org.lightning.digital.game.services.FatigueService [FatigueService.java:255] Removed player test from fatigue update pool
+2026-06-26 22:48:36,484 INFO  [PacketProcessor:0] org.lightning.digital.game.managers.LoggerManager [LoggerManager.java:38] [AnticheatService]: Player: 24536 remove to list anticheat system.
+2026-06-26 22:48:36,493 INFO  [pool-3-thread-1] org.lightning.digital.game.network.login.LoginServer [LoginServer.java:178] Sending account disconnected 1
+2026-06-26 22:49:15,496 INFO  [pool-1-thread-88] org.lightning.digital.game.services.GameTimeService [GameTimeService.java:48] Sending current game time to all players

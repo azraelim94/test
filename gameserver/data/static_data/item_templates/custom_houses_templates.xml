@@ -1,0 +1,549 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<item_templates>
+	<item_template id="171130078" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901841" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<housedeco id="3594067"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="171130076" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1902043" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<housedeco id="3594065"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="171130077" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1902245" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<housedeco id="3594066"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="171130075" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1902447" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<housedeco id="3594064"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="171130069" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1902649" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<housedeco id="3594071"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="171130074" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1902851" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<housedeco id="3594063"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="171130072" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1903053" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<housedeco id="3594061"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="171130073" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1903255" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<housedeco id="3594062"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="171130071" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1903457" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<housedeco id="3594060"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="171130065" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1903659" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<housedeco id="3594091"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170025042" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1903861" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3025042"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170005029" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904063" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3005027"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170025033" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904265" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3025033"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170025032" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904267" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3025032"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170005028" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904669" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3005026"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170025030" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904871" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3025030"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170025027" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1905073" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3025027"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170025038" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1905275" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3025038"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170025039" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1905477" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3025039"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170025040" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1905679" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3025040"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170025029" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1905881" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3025029"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170025028" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1906083" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3025028"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170025031" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1906285" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3025031"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170125029" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1906487" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3125029"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170155016" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1906689" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3165012"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170160033" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1906891" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3160028"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170135049" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1907093" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3135053"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170105043" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1907295" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3105043"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170160031" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1907497" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3164997"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170125030" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1907699" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3125030"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170135050" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1907901" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3135054"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170155018" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1908103" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3165014"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170155017" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1908305" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3165013"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170100054" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1908507" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3100042"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170155020" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1908709" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3164991"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170140006" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1908911" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3135049"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170160034" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1909113" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3160029"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170100049" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1909315" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3100049"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170105045" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1909517" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3105045"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170105044" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1909719" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3105044"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170105046" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1909921" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3105046"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170105047" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1910123" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3105047"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170125027" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1910325" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3125027"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170125031" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1910527" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3125031"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170135052" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1910729" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3135046"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170100051" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1910931" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3100051"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170100050" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1911133" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3100050"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170155013" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1911335" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3165005"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170160032" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1911537" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3164998"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170100047" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1911739" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3100047"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170100056" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1911941" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3100044"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170115034" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1912143" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3115031"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170155024" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1912345" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3150009"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170100046" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1912547" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3100046"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170160035" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1912749" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3160027"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170175066" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1912951" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3165007"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170175065" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1913153" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3165006"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170155021" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1913355" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3164992"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170100045" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1913557" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3100045"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170155012" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1913759" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3165004"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170155019" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1913961" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3165015"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170100055" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1914163" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3100043"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170115033" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1914365" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3115030"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170115035" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1914567" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3115032"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170155023" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1914769" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3150008"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170125032" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1914971" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3125026"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170140005" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1915173" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3135048"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170155022" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1915375" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3164993"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170205030" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1915577" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3205030"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170205033" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1915779" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3205028"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170205032" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1915981" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3205027"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170205034" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1916183" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3205029"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170415032" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1916385" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3415032"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170415038" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1916587" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3415031"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170425055" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1916789" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3425047"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170425054" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1916991" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3425046"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170415037" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1917193" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3415030"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+	<item_template id="170415036" name="Новая мебель" level="1" cName="custom_item" mask="20606" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="2100" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1917395" activate_target="STANDALONE" activate_count="1000">
+		<actions>
+			<houseobject id="3415029"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="500"/>
+		<uselimits usedelayid="91"/>
+	</item_template>
+ </item_templates>

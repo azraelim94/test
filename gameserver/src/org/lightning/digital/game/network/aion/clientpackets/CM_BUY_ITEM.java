@@ -1,0 +1,177 @@
+/**
+ * This file is part of aion-unique <aion-unique.smfnew.com>.
+ *
+ * aion-unique is free software: you can redistribute it and/or modify it under
+ * the terms of the GNU General Public License as published by the Free Software
+ * Foundation, either version 3 of the License, or (at your option) any later
+ * version.
+ *
+ * aion-unique is distributed in the hope that it will be useful, but WITHOUT
+ * ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS
+ * FOR A PARTICULAR PURPOSE. See the GNU General Public License for more
+ * details.
+ *
+ * You should have received a copy of the GNU General Public License along with
+ * aion-unique. If not, see <http://www.gnu.org/licenses/>.
+ */
+package org.lightning.digital.game.network.aion.clientpackets;
+
+import org.lightning.digital.game.configs.main.AntiHackConfig;
+import org.lightning.digital.game.dataholders.DataManager;
+import org.lightning.digital.game.model.gameobjects.Npc;
+import org.lightning.digital.game.model.gameobjects.Pet;
+import org.lightning.digital.game.model.gameobjects.VisibleObject;
+import org.lightning.digital.game.model.gameobjects.player.Player;
+import org.lightning.digital.game.model.templates.tradelist.TradeListTemplate;
+import org.lightning.digital.game.model.templates.tradelist.TradeNpcType;
+import org.lightning.digital.game.model.trade.RepurchaseList;
+import org.lightning.digital.game.model.trade.TradeList;
+import org.lightning.digital.game.network.aion.AionClientPacket;
+import org.lightning.digital.game.network.aion.AionConnection.State;
+import org.lightning.digital.game.network.aion.serverpackets.SM_SYSTEM_MESSAGE;
+import org.lightning.digital.game.services.DialogService;
+import org.lightning.digital.game.services.PrivateStoreService;
+import org.lightning.digital.game.services.RepurchaseService;
+import org.lightning.digital.game.services.TradeService;
+import org.lightning.digital.game.utils.PacketSendUtility;
+import org.lightning.digital.game.utils.audit.AuditLogger;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
+
+/**
+ * @author orz, ATracer, Simple, xTz
+ */
+public class CM_BUY_ITEM extends AionClientPacket {
+
+	private static final Logger log = LoggerFactory.getLogger(CM_BUY_ITEM.class);
+	private int sellerObjId;
+	private int tradeActionId;
+	private int amount;
+	private int itemId;
+	private long count;
+	private boolean isAudit;
+	private TradeList tradeList;
+	private RepurchaseList repurchaseList;
+
+	public CM_BUY_ITEM(int opcode, State state, State... restStates) {
+		super(opcode, state, restStates);
+	}
+
+	@Override
+	protected void readImpl() {
+		Player player = getConnection().getActivePlayer();
+		sellerObjId = readD();
+		tradeActionId = readH();
+		amount = readH(); // total no of items
+
+		if (amount < 0 || amount > 36) {
+			isAudit = true;
+			AuditLogger.info(player, "Player might be abusing CM_BUY_ITEM amount: " + amount);
+			return;
+		}
+		if (tradeActionId == 2) {
+			repurchaseList = new RepurchaseList(sellerObjId);
+		}
+		else {
+			tradeList = new TradeList(sellerObjId);
+		}
+
+		for (int i = 0; i < amount; i++) {
+			itemId = readD();
+			count = readQ();
+
+			// prevent exploit packets
+			if (count < 0 || (itemId <= 0 && tradeActionId != 0) || count > 20000) {
+				isAudit = true;
+				AuditLogger.info(player, "Player might be abusing CM_BUY_ITEM item: " + itemId + " count: " + count);
+				break;
+			}
+
+			switch (tradeActionId) {
+				case 0:// private store
+				case 1:// sell to shop
+				case 17:// sell to pet
+					tradeList.addSellItem(itemId, count);
+					break;
+				case 2:// repurchase
+					repurchaseList.addRepurchaseItem(player, itemId, count);
+					break;
+				case 13:// buy from shop
+				case 14:// buy from abyss shop
+				case 15:// buy from reward shop
+				case 16:// buy from general shop
+					tradeList.addBuyItem(itemId, count);
+					break;
+			}
+		}
+	}
+
+	/**
+	 * {@inheritDoc}
+	 */
+	@Override
+	protected void runImpl() {
+		Player player = getConnection().getActivePlayer();
+
+		if (isAudit || player == null)
+			return;
+
+		VisibleObject target = player.getKnownList().getKnownObjects().get(sellerObjId);
+
+		if (target == null)
+			return;
+		
+		if(player.getPlayerAccount().isHacked() && !AntiHackConfig.HDD_SERIAL_HACKED_ACCOUNTS_ALLOW_TRADE) {
+			PacketSendUtility.sendPacket(player, SM_SYSTEM_MESSAGE.STR_L2AUTH_S_KICKED_DOUBLE_LOGIN);
+			PacketSendUtility.sendMessage(player, "Account hacking attempt detected. You can't use this function. Please, contact your server support.");
+			return;
+		}
+
+		if (target instanceof Player && tradeActionId == 0) {
+			Player targetPlayer = (Player) target;
+			PrivateStoreService.sellStoreItem(targetPlayer, player, tradeList);
+		}
+		else if (target instanceof Npc) {
+			Npc npc = (Npc) target;
+			TradeListTemplate tradeTemplate = null;
+			if (DialogService.isSubDialogRestricted(0, player, npc)) {
+				AuditLogger.info(player, "Player " + player.getName() + " try buy item no right ");
+				return;
+			}
+			switch (tradeActionId) {
+				case 1:// sell to shop
+					if (npc.canPurchase()) {
+						tradeTemplate = DataManager.TRADE_LIST_DATA.getPurchaseTemplate(npc.getNpcId());
+						if (tradeTemplate.getTradeNpcType() == TradeNpcType.ABYSS)
+							TradeService.performSellForAPToShop(player, tradeList, tradeTemplate);
+						else
+							TradeService.performSellToPurchaseShop(player, tradeList, tradeTemplate);
+					}
+					else if (npc.canSellTo()) {
+						TradeService.performSellToShop(player, tradeList);
+					}
+					break;
+				case 2:// repurchase
+					if (npc.canSellTo())
+						RepurchaseService.getInstance().repurchaseFromShop(player, repurchaseList);
+					break;
+				case 13:// buy from shop
+				case 14:// buy from abyss shop
+				case 15: //reward shop
+				case 16:// abyss_kinah shop
+					if (npc.canBuyFrom()) {
+					   if (DataManager.TRADE_LIST_DATA.getTradeListTemplate(npc.getNpcId()) != null)
+						   TradeService.performBuyFromShop(npc, player, tradeList);
+					}
+					break;
+				default:
+					log.info(String.format("Unhandle shop action unk1: %d", tradeActionId));
+					break;
+			}
+		}else if (target instanceof Pet) {
+			if(tradeActionId == 17){
+				TradeService.performSellToShop(player, tradeList);
+			}
+		}
+	}
+}

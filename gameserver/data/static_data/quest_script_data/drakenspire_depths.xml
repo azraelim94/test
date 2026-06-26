@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<quest_scripts>
+	<!--
+		[BEGIN] SUMMARY
+		
+		 [TODO] Parse
+		 
+		[END] SUMMARY
+	-->
+	<!-- REPORTING QUESTS -->
+	<report_to id="18950" start_npc_ids="804711" end_npc_ids="209678" start_dialog_id="4762" end_dialog_id="10002"/>
+	<report_to id="28950" start_npc_ids="804738" end_npc_ids="209743" start_dialog_id="4762" end_dialog_id="10002"/>
+	<!-- COLLECTING QUESTS -->
+	<item_collecting id="18953" start_npc_ids="209678" end_npc_ids="804711" start_dialog_id="4762" start_dialog_id2="1011" check_ok_dialog_id="10000" check_fail_dialog_id="10001"/>
+	<item_collecting id="28953" start_npc_ids="209743" end_npc_ids="804738" start_dialog_id="4762" start_dialog_id2="1011" check_ok_dialog_id="10000" check_fail_dialog_id="10001"/>
+	<!-- HUNTING QUESTS -->
+	<monster_hunt id="18951" start_npc_ids="209678" end_npc_ids="804711" start_dialog_id="4762" end_dialog_id="10002"/>
+	<monster_hunt id="28951" start_npc_ids="209743" end_npc_ids="804738" start_dialog_id="4762" end_dialog_id="10002"/>
+	<monster_hunt id="18952" start_npc_ids="209678" end_npc_ids="804711" start_dialog_id="4762" end_dialog_id="10002"/>
+	<monster_hunt id="28952" start_npc_ids="209743" end_npc_ids="804738" start_dialog_id="4762" end_dialog_id="10002"/>
+	
+	<!-- ITEM ORDERS QUESTS -->
+	<item_order end_npc_ids="804711" id="18954"/>
+	<item_order end_npc_ids="804738" id="28954"/>
+</quest_scripts>

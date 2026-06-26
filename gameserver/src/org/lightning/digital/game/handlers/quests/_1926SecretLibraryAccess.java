@@ -1,0 +1,117 @@
+/*
+ * This file is part of aion-unique <aion-unique.org>.
+ *
+ * aion-unique is free software: you can redistribute it and/or modify
+ * it under the terms of the GNU General Public License as published by
+ * the Free Software Foundation, either version 3 of the License, or
+ * (at your option) any later version.
+ *
+ * aion-unique is distributed in the hope that it will be useful,
+ * but WITHOUT ANY WARRANTY; without even the implied warranty of
+ * MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
+ * GNU General Public License for more details.
+ *
+ * You should have received a copy of the GNU General Public License
+ * along with aion-unique. If not, see <http://www.gnu.org/licenses/>.
+ */
+package org.lightning.digital.game.handlers.quests;
+
+import org.lightning.digital.game.engines.quests.handler.QuestHandler;
+import org.lightning.digital.game.engines.quests.handler.QuestID;
+import org.lightning.digital.game.engines.quests.models.QuestEnv;
+import org.lightning.digital.game.engines.quests.models.QuestState;
+import org.lightning.digital.game.engines.quests.models.QuestStatus;
+import org.lightning.digital.game.managers.ThreadPoolManager;
+import org.lightning.digital.game.model.DialogAction;
+import org.lightning.digital.game.model.gameobjects.Npc;
+import org.lightning.digital.game.model.gameobjects.player.Player;
+import org.lightning.digital.game.network.aion.serverpackets.SM_DIALOG_WINDOW;
+import org.lightning.digital.game.services.teleport.TeleportService2;
+import org.lightning.digital.game.utils.PacketSendUtility;
+import org.lightning.digital.game.world.models.WorldMapType;
+
+/**
+ * @author xaerolt, Rolandas
+ */
+@QuestID(1926)
+public class _1926SecretLibraryAccess extends QuestHandler {
+
+	private final static int questId = 1926;
+	private final static int[] npc_ids = { 203894, 203701 };// 203894 - Latri(start and finish), 203701 - LAvirintos(for recomendation)
+
+	public _1926SecretLibraryAccess() {
+		super(questId);
+	}
+
+	@Override
+	public void register() {
+		qe.registerQuestNpc(203894).addOnQuestStart(questId);
+		for (int npc_id : npc_ids) {
+			qe.registerQuestNpc(npc_id).addOnTalkEvent(questId);
+		}
+	}
+
+	  // self explanatory
+   private boolean AreVerteronQuestsFinished(Player player) {
+		int id = player.getQuestStateList().getQuestState(1130) != null ? 1020 : 14016; //  1020 Old path, 14016 New path
+	  QuestState qs = player.getQuestStateList().getQuestState(id);// last quest in Verteron state
+	  return qs != null && qs.getStatus() == QuestStatus.COMPLETE;
+   }
+
+	@Override
+	public boolean onDialogEvent(QuestEnv env) {
+		final Player player = env.getPlayer();
+		int targetId = 0;
+		if (env.getVisibleObject() instanceof Npc)
+			targetId = ((Npc) env.getVisibleObject()).getNpcId();
+		final QuestState qs = player.getQuestStateList().getQuestState(questId);
+
+		if (targetId == 203894) {
+			if (qs == null || qs.getStatus() == QuestStatus.NONE) {
+				if (env.getDialog() == DialogAction.QUEST_SELECT)
+					return sendQuestDialog(env, 4762);
+				else
+					return sendQuestStartDialog(env);
+			}
+			else if (qs.getStatus() == QuestStatus.REWARD && qs.getQuestVarById(0) == 0
+				|| qs.getStatus() == QuestStatus.COMPLETE) {
+				if (env.getDialog() == DialogAction.USE_OBJECT && qs.getStatus() == QuestStatus.REWARD)
+					return sendQuestDialog(env, 10002);
+				else if (env.getDialogId() == DialogAction.SELECTED_QUEST_NOREWARD.id()) {
+					removeQuestItem(env, 182206022, 1);
+					qs.setQuestVarById(0, qs.getQuestVarById(0) + 1);
+					updateQuestStatus(env);
+					return sendQuestEndDialog(env);
+				}
+				else if (env.getDialogId() == DialogAction.SELECT_QUEST_REWARD.id()) {
+					return sendQuestEndDialog(env);
+				}
+				ThreadPoolManager.getInstance().schedule(() -> {
+					TeleportService2.teleportTo(player, WorldMapType.SANCTUM.getId(), 2032.9f, 1473.1f, 592.2f, (byte) 195);
+				}, 3000);
+			}
+		}
+		else if (targetId == 203701) {
+			if (qs != null && qs.getStatus() == QuestStatus.START && qs.getQuestVarById(0) == 0) {
+				if (env.getDialog() == DialogAction.QUEST_SELECT) {
+					if (AreVerteronQuestsFinished(player)) {
+						return sendQuestDialog(env, 1011);
+					}
+					else
+						return sendQuestDialog(env, 1097);
+				}
+				else if (env.getDialogId() == DialogAction.SET_SUCCEED.id()) {
+					if (giveQuestItem(env, 182206022, 1)) {
+						qs.setStatus(QuestStatus.REWARD);
+						updateQuestStatus(env);
+					}
+					PacketSendUtility.sendPacket(player, new SM_DIALOG_WINDOW(env.getVisibleObject().getObjectId(), 0));
+					return true;
+				}
+				else
+					return sendQuestStartDialog(env);
+			}
+		}
+		return false;
+	}
+}

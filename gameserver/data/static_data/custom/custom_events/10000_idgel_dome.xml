@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custom_events xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="custom_events.xsd">
+
+	<custom_event event_id="10000" world_id="301310000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" windstream="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Runatorium 6x6" announce="Открыта регистрация на ивент Runatorium 6x6" dialog="Зарегистрироваться на Рунаториум?"/>
+			<description language="ENGLISH" name="Runatorium 6x6" announce="You can sign up for the event Runatorium 6x6" dialog="Do you wish to sign up"/>
+			<description language="PORTUGUESE" name="Runatorium 6x6" announce="Você pode se inscrever para o evento Runatorium 6x6" dialog="Você deseja se inscrever"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290931" x="1550.9321" y="1526.6652" z="565.8589" h="61"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290931" x="1266.35" y="1345.1237" z="204.42004" h="90"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 50 * ? * *" duration="20" schedule_type="SELF_EXPRESSION"/>
+		</schedule_group>
+		<registration_properties entry_type="TEAM_BATTLEGROUND" players_required="4" teams_required="2" max_players_required="true" remove_group="false" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true"/>
+		<entry_points>
+			<point x="259.3971" y="169.18243" z="79.430855" h="0"/>
+			<point x="269.76874" y="348.35953" z="79.44365" h="0"/>
+		</entry_points>
+		<spawns>
+			<!-- IDLDF5_Fortress_Re_Li_Machine -->
+			<spawn npc_id="702300" respawn_time="10">
+				<spot x="249.32625" y="185.85104" z="79.82412" h="45"/>
+				<spot x="243.03052" y="179.22969" z="79.82412" h="45"/>
+			</spawn>
+			<!-- IDLDF5_Fortress_Re_Da_Machine -->
+			<spawn npc_id="702301" respawn_time="10">
+				<spot x="286.4601" y="339.00348" z="79.80884" h="104"/>
+				<spot x="279.88004" y="332.5271" z="79.80884" h="104"/>
+			</spawn>
+			<!-- Monsters -->
+			<spawn npc_id="234186" respawn_time="300">
+				<spot x="320.25806" y="258.70612" z="85.17249" h="29"/>
+				<spot x="274.19196" y="259.14078" z="85.81963" h="7"/>
+				<spot x="203.84471" y="256.0667" z="85.17249" h="81"/>
+				<spot x="250.59451" y="243.99117" z="92.94253" h="74"/>
+			</spawn>
+			<spawn npc_id="234187" respawn_time="300">
+				<spot x="222.77711" y="207.78496" z="79.9401" h="104"/>
+				<spot x="264.97308" y="268.6793" z="85.81963" h="29"/>
+				<spot x="305.88458" y="312.44345" z="79.86219" h="44"/>
+			</spawn>
+			<spawn npc_id="234188" respawn_time="300">
+				<spot x="255.91986" y="259.02655" z="85.81963" h="59"/>
+				<spot x="278.17154" y="273.7049" z="92.94253" h="14"/>
+				<spot x="205.61488" y="197.7106" z="79.86219" h="15"/>
+				<spot x="324.02155" y="320.66904" z="79.86219" h="76"/>
+			</spawn>
+			<spawn npc_id="234189" respawn_time="300">
+				<spot x="206.92189" y="259.1122" z="85.17249" h="97"/>
+				<spot x="323.53452" y="261.98944" z="85.17249" h="22"/>
+				<spot x="264.95044" y="250.1891" z="85.81963" h="91"/>
+			</spawn>	
+			<!-- Ide water -->
+			<spawn npc_id="205355" respawn_time="295">
+				<spot x="291.21814" y="246.67279" z="85.375" h="111"/>
+				<spot x="275.98077" y="232.06427" z="85.375" h="97"/>
+				<spot x="253.19952" y="232.1369" z="85.375" h="82"/>
+				<spot x="238.06055" y="246.90082" z="85.375" h="68"/>
+				<spot x="238.07422" y="271.59415" z="85.37958" h="52"/>
+				<spot x="253.37007" y="286.2469" z="85.390434" h="39"/>
+				<spot x="275.83347" y="286.28903" z="85.375" h="22"/>
+			</spawn>	
+			<!-- Рычаги -->
+			<spawn npc_id="802192" respawn_time="295">
+				<spot x="329.79938" y="326.1139" z="80.602165" h="74"/>
+			</spawn>
+			<spawn npc_id="802193" respawn_time="295">
+				<spot x="199.1874" y="191.7615" z="80.602165" h="80"/>
+			</spawn>
+		</spawns>
+		<npc_templates>
+			<npc_template npc_id="702300" level="65" name="danuar icon" name_id="464156" height="0.4" title_id="463622" group_drop="AB_ATTACKTOWER" rank="EXPERT" rating="ELITE" tribe="GUARD" type="MONSTER" ai="aggressive" srange="20" adelay="2100" hpgauge="13">
+				<stats maxHp="154781" maxXp="115" main_hand_attack="1601" main_hand_accuracy="2811" pdef="1380" mresist="1824" power="1089" evasion="3075" accuracy="2124" boost_mskill_resist="621" phys_crit_resist="304"/>
+				<bound_radius front="0.05" side="0.07" upper="0.4"/>
+			</npc_template>
+			<npc_template npc_id="702301" level="65" name="danuar icon" name_id="464157" height="0.4" title_id="463622" group_drop="AB_ATTACKTOWER" rank="EXPERT" rating="ELITE" tribe="GUARD_DARK" type="MONSTER" ai="aggressive" srange="20" adelay="2100" hpgauge="13">
+				<stats maxHp="154781" maxXp="115" main_hand_attack="1601" main_hand_accuracy="2811" pdef="1380" mresist="1824" power="1089" evasion="3075" accuracy="2124" boost_mskill_resist="621" phys_crit_resist="304"/>
+				<bound_radius front="0.05" side="0.07" upper="0.4"/>
+			</npc_template>
+		
+			<npc_template npc_id="702320" level="1" name="faction balance npc" name_id="360043" height="2" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_ALL" type="GENERAL" ai="runatorium_skillarea" srange="15" adelay="2000" hpgauge="3">
+				<stats maxHp="103" maxXp="101" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2"/>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+			</npc_template>
+			<npc_template npc_id="702321" level="1" name="faction balance npc" name_id="360043" height="2" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_ALL" type="GENERAL" ai="runatorium_skillarea" srange="15" adelay="2000" hpgauge="3">
+				<stats maxHp="121" maxXp="108" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2"/>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+			</npc_template>
+			<npc_template npc_id="205355" level="55" name=" " name_id="350000" height="2" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="USEALL" ai="idewater" srange="10" adelay="2000" hpgauge="3">
+				<stats maxHp="18756" maxXp="5515" main_hand_attack="593" main_hand_accuracy="2391" pdef="1180" mresist="1456" power="460" evasion="2310" accuracy="1400" phys_crit_resist="124"/>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+			</npc_template>
+			<npc_template npc_id="802192" level="65" name="flame vent" name_id="464154" height="2" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_ALL" type="GENERAL" ai="useitem" adelay="2000" hpgauge="3">
+				<stats maxHp="105" maxXp="102" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2"/>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="3" delay="3" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="802193" level="65" name="flame vent" name_id="464155" height="2" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_ALL" type="GENERAL" ai="useitem" adelay="2000" hpgauge="3">
+				<stats maxHp="105" maxXp="102" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2"/>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="3" delay="3" can_talk_invisible="false"/>
+			</npc_template>	
+			<npc_template npc_id="702581" level="65" name="intelligence supply box" name_id="373272" height="6" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_ALL" type="GENERAL" ai="chest" adelay="2000" hpgauge="3">
+				<stats maxHp="115" maxXp="106" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2"/>
+				<bound_radius front="0.75" side="1.05" upper="6"/>
+				<talk_info distance="3" delay="3" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="702582" level="65" name="intelligence supply box" name_id="373273" height="6" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_ALL" type="GENERAL" ai="chest" adelay="2000" hpgauge="3">
+				<stats maxHp="115" maxXp="106" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2"/>
+				<bound_radius front="0.75" side="1.05" upper="6"/>
+				<talk_info distance="3" delay="3" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="702583" level="65" name="intelligence supply box" name_id="373274" height="6" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_ALL" type="GENERAL" ai="chest" adelay="2000" hpgauge="3">
+				<stats maxHp="132" maxXp="113" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2"/>
+				<bound_radius front="0.75" side="1.05" upper="6"/>
+				<talk_info distance="3" delay="3" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="855008" level="65" name="unstable ide energy" name_id="330745" height="2.05" group_drop="NONE" rank="MASTER" rating="HERO" tribe="MONSTER" type="MONSTER" ai="unstable_id_energy" srange="50" adelay="2205" hpgauge="22">
+				<stats maxHp="35000" maxXp="1000000" main_hand_attack="3050" main_hand_accuracy="2934" pdef="1380" mresist="1964" power="1815" evasion="3218" accuracy="3097" boost_mskill_resist="1150" phys_crit_resist="355">
+					<speeds walk="3" group_walk="7" run="3" run_fight="3" group_run_fight="7"/>
+				</stats>
+				<bound_radius front="0.6" side="1.5" upper="2.05"/>
+			</npc_template>
+		</npc_templates>
+		<npc_drops>
+			<npc_drop npc_id="702581" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="ITEM">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="164000314" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="702582" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="ITEM">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="164000315" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="702583" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="ITEM">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="164000316" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+		</npc_drops>
+	</custom_event>
+</custom_events>

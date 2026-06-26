@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<location_rewards xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="location_rewards.xsd">
+	<location_reward event_type="OW" event_rating_type="PLAYER" is_enabled="true" is_enable_premium="true" premium_rate="1.25">
+		<reward position_min="1" position_max="3" ap="200000" gp="2000">
+			<item id="186000177" name="какая-то хуйня" count="1000"/>
+			<item id="186000175" name="" count="1000"/>
+		</reward>
+		<reward position_min="4" position_max="100" ap="100000" gp="1000">
+			<item id="186000177" name="какая-то хуйня" count="1000"/>
+			<item id="186000175" name="" count="1000"/>
+		</reward>
+	</location_reward>
+	<location_reward event_type="OW_AIONMIX" event_rating_type="PLAYER" is_enabled="true" is_enable_premium="true" premium_rate="1.25">
+		<reward position_min="1" position_max="3" ap="200000" gp="2000">
+			<item id="186000177" name="какая-то хуйня" count="1000"/>
+			<item id="186000175" name="" count="1000"/>
+		</reward>
+		<reward position_min="4" position_max="100" ap="100000" gp="1000">
+			<item id="186000177" name="какая-то хуйня" count="1000"/>
+			<item id="186000175" name="" count="1000"/>
+		</reward>
+	</location_reward>
+</location_rewards>

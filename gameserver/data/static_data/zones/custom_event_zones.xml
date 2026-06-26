@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<zones>
+    <zone mapid="210050000" name="ZH_END_ZONE" area_type="POLYGON" zone_type="SUB" priority="1" flags="55">
+        <points bottom="0.0" top="1000.0">
+            <point x="1343.169" y="282.71964"/>
+            <point x="1348.5632" y="276.85248"/>
+            <point x="1342.3469" y="269.50598"/>
+            <point x="1332.5183" y="268.4468"/>
+            <point x="1326.0323" y="276.34937"/>
+            <point x="1329.8359" y="285.8756"/>
+            <point x="1338.1078" y="286.62338"/>
+        </points> 
+    </zone>
+    <zone mapid="210050000" name="ZH_START_ZONE" area_type="POLYGON" zone_type="SUB" priority="1" flags="55">
+        <points bottom="0.0" top="1000.0">
+            <point x="668.3989" y="259.35504"/>
+            <point x="658.8021" y="241.78287"/>
+            <point x="642.61957" y="239.02371"/>
+            <point x="630.0381" y="246.75159"/>
+            <point x="635.82025" y="265.90482"/>
+            <point x="647.3529" y="274.25058"/>
+        </points> 
+    </zone>
+    <zone mapid="600090000" name="ESCORT_ZONE" area_type="POLYGON" zone_type="SUB" priority="1" flags="55">
+        <points bottom="0.0" top="1000.0">
+            <point x="784.666" y="314.47516"/>
+            <point x="784.54443" y="319.4484"/>
+            <point x="789.05365" y="319.66113"/>
+            <point x="789.2712" y="314.74155"/>
+        </points> 
+    </zone>
+    <zone mapid="300150000" name="UDAS_FFA_ZONE" area_type="POLYGON" zone_type="SUB" priority="1" flags="55">
+        <points bottom="0.0" top="1000.0">
+            <point x="907.44415" y="747.01746"/>
+            <point x="877.60065" y="87.241905"/>
+            <point x="452.41873" y="96.89821"/>
+            <point x="319.71628" y="429.28952"/>
+            <point x="447.28708" y="812.5138"/>
+        </points>
+    </zone>
+    <zone mapid="300030000" name="NOCHASANA_FFA_ZONE" area_type="POLYGON" zone_type="SUB" priority="1" flags="55">
+        <points bottom="0.0" top="1000.0">
+            <point x="127.361565" y="216.7325"/>
+            <point x="180.81387" y="428.56628"/>
+            <point x="217.80463" y="639.3383"/>
+            <point x="268.7974" y="720.1364"/>
+            <point x="410.37213" y="790.1003"/>
+            <point x="569.6731" y="805.80054"/>
+            <point x="632.8303" y="680.23065"/>
+            <point x="613.6828" y="557.1615"/>
+            <point x="542.832" y="459.36526"/>
+            <point x="497.46982" y="317.17465"/>
+            <point x="540.2248" y="206.41441"/>
+            <point x="538.856" y="86.015175"/>
+            <point x="409.17365" y="50.396973"/>
+            <point x="234.44519" y="66.55952"/>
+        </points>
+    </zone>
+    <zone mapid="220040000" name="BELUSLAN_FFA_ZONE" area_type="POLYGON" zone_type="SUB" priority="1" flags="55">
+        <points bottom="0.0" top="1000.0">
+            <point x="49.991932" y="1518.3276"/>
+            <point x="62.128605" y="2481.16"/>
+            <point x="365.4588" y="2536.6108"/>
+            <point x="414.61954" y="2345.5479"/>
+            <point x="459.79004" y="2274.4639"/>
+            <point x="655.99146" y="2222.55"/>
+            <point x="809.1783" y="1967.6002"/>
+            <point x="821.2396" y="1707.433"/>
+            <point x="560.5944" y="1445.5226"/>
+        </points>
+    </zone>
+    <zone mapid="220080000" name="ENSHAR_FFA_ZONE" area_type="POLYGON" zone_type="SUB" priority="1" flags="55">
+        <points bottom="0.0" top="1000.0">
+            <point x="2990.447" y="1814.5339"/>
+            <point x="2665.277" y="1821.0337"/>
+            <point x="2278.821" y="2805.4038"/>
+            <point x="2665.1472" y="2989.005"/>
+            <point x="2965.0334" y="2667.6492"/>
+        </points>
+    </zone>
+    <zone mapid="300170000" name="BESHMUNDIR_FFA_ZONE" area_type="POLYGON" zone_type="SUB" priority="1" flags="55">
+        <points bottom="0.0" top="1000.0">
+            <point x="1062.0435" y="496.46506"/>
+            <point x="1010.96674" y="750.4487"/>
+            <point x="989.23004" y="984.9478"/>
+            <point x="1082.9404" y="1769.7802"/>
+            <point x="1782.4237" y="1702.4645"/>
+            <point x="1748.8003" y="1106.5677"/>
+            <point x="1465.9292" y="461.51407"/>
+        </points>
+    </zone>
+    <zone mapid="220010000" name="ISHALGEN_MIXFIGHT_ZONE" area_type="POLYGON" zone_type="SUB" priority="1" flags="55">
+        <points bottom="0.0" top="1000.0">
+            <point x="86.69242" y="2041.8215"/>
+            <point x="66.577156" y="2909.8386"/>
+            <point x="745.3975" y="2982.2676"/>
+            <point x="961.1687" y="2017.6644"/>
+        </points>
+    </zone>
+    <zone mapid="600090000" name="KALDOR_MIXFIGHT_ZONE" area_type="POLYGON" zone_type="SUB" priority="1" flags="55">
+        <points bottom="0.0" top="1000.0">
+            <point x="609.54816" y="246.11655"/>
+            <point x="652.0736" y="543.5602"/>
+            <point x="576.7697" y="773.6228"/>
+            <point x="595.9592" y="917.9558"/>
+            <point x="703.07" y="982.1902"/>
+            <point x="861.2642" y="970.6366"/>
+            <point x="956.4318" y="940.42285"/>
+            <point x="1005.9825" y="775.1248"/>
+            <point x="983.42584" y="646.87573"/>
+            <point x="929.25464" y="582.1172"/>
+            <point x="1004.7017" y="405.289"/>
+            <point x="1125.786" y="455.9283"/>
+            <point x="1274.9362" y="417.79123"/>
+            <point x="1283.8248" y="218.86957"/>
+            <point x="1215.2119" y="150.4234"/>
+            <point x="963.0804" y="148.53966"/>
+        </points>
+    </zone>
+    <zone mapid="210070000" name="CYGNEA_MIXFIGHT_ZONE" area_type="POLYGON" zone_type="SUB" priority="1" flags="55">
+        <points bottom="0.0" top="1000.0">
+            <point x="145.93773" y="1151.7814"/>
+            <point x="105.94974" y="2303.3818"/>
+            <point x="620.6059" y="2248.3071"/>
+            <point x="1029.3597" y="2059.503"/>
+            <point x="1074.1351" y="1688.3424"/>
+            <point x="778.3072" y="1178.9305"/>
+        </points>
+    </zone>
+    <zone mapid="220080000" name="ENSHAR_MIXFIGHT_ZONE" area_type="POLYGON" zone_type="SUB" priority="1" flags="55">
+        <points bottom="0.0" top="1000.0">
+            <point x="36.782864" y="2078.3093"/>
+            <point x="41.448475" y="2920.4775"/>
+            <point x="836.43616" y="2938.279"/>
+            <point x="881.01416" y="2139.0051"/>
+        </points>
+    </zone>
+	<zone mapid="220110000" name="OW_NOSFOLD_ZONE_1" area_type="POLYGON" zone_type="SUB" priority="1" flags="55">
+        <points bottom="1.0" top="1000.0">
+            <point x="3024.745" y="46.1988"/>
+            <point x="61.612404" y="48.323746"/>
+            <point x="50.682285" y="3006.34"/>
+            <point x="3024.3792" y="3022.59"/>
+        </points>
+    </zone>
+	<zone mapid="210100000" name="OW_ISTAR_ZONE_1" area_type="POLYGON" zone_type="SUB" priority="1" flags="55">
+        <points bottom="1.0" top="1000.0">
+            <point x="69.51568" y="76.04035"/>
+            <point x="67.00152" y="2975.6091"/>
+            <point x="3011.2007" y="3012.9338"/>
+            <point x="3004.491" y="47.568577"/>
+        </points>
+    </zone>
+</zones>

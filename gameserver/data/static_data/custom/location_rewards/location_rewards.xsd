@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<xs:schema version="1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:element name="location_rewards">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="location_reward" type="LocationRewards" minOccurs="0" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	
+	<xs:complexType name="LocationRewards">
+		<xs:sequence>
+			<xs:element name="reward" type="LocationRewardRewards" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="event_type" type="xs:string"/>
+		<xs:attribute name="event_rating_type" type="xs:string"/>
+		<xs:attribute name="is_enabled" type="xs:boolean" default="false"/>
+		<xs:attribute name="is_enable_premium" type="xs:boolean" default="false"/>
+		<xs:attribute name="premium_rate" type="xs:float" default="1.0"/>
+	</xs:complexType>
+	
+	<xs:complexType name="LocationRewardRewards">
+		<xs:sequence>
+			<xs:element name="item" type="LocationRewardItem" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="position_min" type="xs:int"/>
+		<xs:attribute name="position_max" type="xs:int"/>
+		<xs:attribute name="ap" type="xs:int" default="0"/>
+		<xs:attribute name="gp" type="xs:int" default="0"/>
+		<xs:attribute name="toll" type="xs:int" default="0"/>
+		<xs:attribute name="kinah" type="xs:long" default="0"/>
+		<xs:attribute name="score" type="xs:int" default="0"/>
+	</xs:complexType>
+
+	<xs:complexType name="LocationRewardItem">
+		<xs:attribute name="id" type="xs:int"/>
+		<xs:attribute name="name" type="xs:string"/>
+		<xs:attribute name="count" type="xs:int" default="1"/>
+	</xs:complexType>
+</xs:schema>

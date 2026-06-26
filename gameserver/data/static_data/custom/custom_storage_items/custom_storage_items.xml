@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custom_storage_items xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="custom_storage_items.xsd">
+	<!--
+		System for issuing infinite items and prohibiting their removal from the player's inventory in any case.
+		Syntax:
+		<custom_storage_item is_enabled="true" item_id="" item_name="" count=""/>
+	-->
+	<custom_storage_item is_enabled="true" item_id="164002235" item_name="Надежный свиток ускорения" count="1"/>
+	<custom_storage_item is_enabled="true" item_id="164002237" item_name="Надежный свиток перерождения" count="1"/>
+	<custom_storage_item is_enabled="true" item_id="164002236" item_name="Надежный свиток отваги" count="1"/>
+	<custom_storage_item is_enabled="true" item_id="164002114" item_name="Надежный свиток ф. крит. удара" count="1"/>
+	<custom_storage_item is_enabled="true" item_id="164002115" item_name="Надежный свиток м. крит. удара" count="1"/>
+	<custom_storage_item is_enabled="true" item_id="162000023" item_name="Сильное зелье исцеления" count="1"/>
+	<custom_storage_item is_enabled="true" item_id="162000121" item_name="Элитное зелье восстановления" count="1"/>
+	<custom_storage_item is_enabled="true" item_id="162000124" item_name="Элитное редкое зелье восстановления" count="1"/>
+	<custom_storage_item is_enabled="true" item_id="160010208" item_name="[Ивент] Сладкий шоколад" count="1"/>
+	<custom_storage_item is_enabled="true" item_id="160010211" item_name="[Ивент] Какао" count="1"/>
+	<custom_storage_item is_enabled="true" item_id="164000085" item_name="Мультисвиток элийцев" count="1"/>
+	<custom_storage_item is_enabled="true" item_id="164000089" item_name="Мультисвиток асмо" count="1"/>
+</custom_storage_items>

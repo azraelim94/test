@@ -1,0 +1,353 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<rides>
+<!--Custom start-->
+    <ride_info id="2000901" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="11" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000902" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="11" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000903" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="10" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000904" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="10" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000905" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="12" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000906" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="10" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000907" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="9" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000908" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="8" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000909" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="6" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000910" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="11" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000911" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="11" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000912" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="8" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000913" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="9" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000914" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="11" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000915" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="8" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000916" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="11" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000917" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="7" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000918" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="8" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000919" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="8" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000920" type="2" move_speed="13.6" fly_speed="16.0" sprint_speed="15.4" start_fp="8" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000951" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000952" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000953" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000954" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000955" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000956" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000957" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000958" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000959" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000960" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000961" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000962" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000963" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000964" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000965" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000966" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000967" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000968" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000969" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000970" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000971" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000972" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000973" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000974" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000975" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000976" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000977" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000978" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000979" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000980" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000981" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+<!--Custom end-->
+    <ride_info id="2000000" type="0" move_speed="12.0" fly_speed="16.0" sprint_speed="15.0" start_fp="10" cost_fp="10">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000001" type="0" move_speed="12.0" fly_speed="16.0" sprint_speed="15.0" start_fp="10" cost_fp="10">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000002" type="0" move_speed="12.0" fly_speed="16.0" sprint_speed="15.0" start_fp="10" cost_fp="10">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000003" type="1" move_speed="12.3" fly_speed="16.0" sprint_speed="14.7" start_fp="10" cost_fp="10">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000004" type="1" move_speed="12.6" fly_speed="16.0" sprint_speed="15.0" start_fp="10" cost_fp="10">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000005" type="0" move_speed="11.1" fly_speed="14.0" start_fp="0" cost_fp="0">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000006" type="0" move_speed="12.0" fly_speed="14.5" sprint_speed="14.0" start_fp="12" cost_fp="12">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000007" type="0" move_speed="12.6" fly_speed="15.0" sprint_speed="15.0" start_fp="12" cost_fp="12">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000008" type="2" move_speed="12.4" fly_speed="16.0" sprint_speed="14.9" start_fp="10" cost_fp="10">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000009" type="2" move_speed="12.7" fly_speed="16.0" sprint_speed="15.2" start_fp="10" cost_fp="10">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000010" type="0" move_speed="10.8" fly_speed="13.5" start_fp="0" cost_fp="0">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000011" type="0" move_speed="11.4" fly_speed="15.0" sprint_speed="13.6" start_fp="12" cost_fp="12">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000012" type="0" move_speed="12.0" fly_speed="16.0" sprint_speed="14.4" start_fp="10" cost_fp="10">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000013" type="0" move_speed="11.4" fly_speed="15.0" sprint_speed="13.6" start_fp="12" cost_fp="12">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000014" type="1" move_speed="9.0" fly_speed="13.0" start_fp="0" cost_fp="0">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000015" type="0" move_speed="12.6" fly_speed="16.0" sprint_speed="15.0" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000016" type="0" move_speed="12.0" fly_speed="16.0" sprint_speed="15.0" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000017" type="0" move_speed="12.0" fly_speed="16.0" sprint_speed="15.0" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000018" type="0" move_speed="12.0" fly_speed="16.0" sprint_speed="15.0" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000019" type="0" move_speed="12.0" fly_speed="16.0" sprint_speed="15.0" start_fp="12" cost_fp="12">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000020" type="2" move_speed="12.0" fly_speed="16.0" sprint_speed="14.5" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000021" type="1" move_speed="11.9" fly_speed="16.0" sprint_speed="14.2" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000022" type="0" move_speed="11.7" fly_speed="15.5" sprint_speed="14.0" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000023" type="2" move_speed="12.4" fly_speed="16.0" sprint_speed="14.9" start_fp="10" cost_fp="10">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000024" type="1" move_speed="12.3" fly_speed="16.0" sprint_speed="14.7" start_fp="10" cost_fp="10">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000025" type="1" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000026" type="0" move_speed="12.0" fly_speed="16.0" sprint_speed="15.0" start_fp="10" cost_fp="10">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000027" type="1" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000028" type="1" move_speed="12.0" fly_speed="16.0" sprint_speed="14.0" start_fp="9" cost_fp="9">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000029" type="1" move_speed="12.0" fly_speed="16.0" sprint_speed="14.0" start_fp="9" cost_fp="9">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000030" type="1" move_speed="11.9" fly_speed="16.0" sprint_speed="14.0" start_fp="12" cost_fp="12">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000031" type="1" move_speed="12.6" fly_speed="16.0" sprint_speed="15.0" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000032" type="2" move_speed="12.8" fly_speed="16.0" sprint_speed="15.0" start_fp="8" cost_fp="8">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000033" type="2" move_speed="12.2" fly_speed="16.0" sprint_speed="14.5" start_fp="9" cost_fp="9">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000034" type="2" move_speed="14.0" fly_speed="16.0" sprint_speed="16.0" start_fp="1" cost_fp="1">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000035" type="2" move_speed="12.8" fly_speed="16.0" sprint_speed="15.0" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000036" type="0" move_speed="12.6" fly_speed="16.0" sprint_speed="15.0" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000037" type="0" move_speed="12.6" fly_speed="16.0" sprint_speed="15.0" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000038" type="0" move_speed="12.6" fly_speed="16.0" sprint_speed="15.0" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000039" type="0" move_speed="12.6" fly_speed="16.0" sprint_speed="15.0" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000040" type="2" move_speed="12.8" fly_speed="16.0" sprint_speed="15.0" start_fp="8" cost_fp="8">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000041" type="1" move_speed="10.8" fly_speed="13.5" start_fp="0" cost_fp="0">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000042" type="1" move_speed="12.8" fly_speed="16.0" sprint_speed="15.0" start_fp="8" cost_fp="8">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000043" type="2" move_speed="11.9" fly_speed="16.0" sprint_speed="14.0" start_fp="12" cost_fp="12">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000044" type="1" move_speed="12.8" fly_speed="16.0" sprint_speed="15.0" start_fp="6" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000045" type="1" move_speed="12.8" fly_speed="16.0" sprint_speed="15.0" start_fp="6" cost_fp="6">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000046" type="0" move_speed="12.6" fly_speed="16.0" sprint_speed="15.0" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000047" type="1" move_speed="12.8" fly_speed="16.0" sprint_speed="15.2" start_fp="8" cost_fp="8">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000048" type="1" move_speed="12.8" fly_speed="16.0" sprint_speed="15.2" start_fp="8" cost_fp="8">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000049" type="1" move_speed="13.0" fly_speed="16.0" sprint_speed="15.0" start_fp="9" cost_fp="9">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000050" type="0" move_speed="12.6" fly_speed="16.0" sprint_speed="15.0" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000051" type="0" move_speed="12.6" fly_speed="16.0" sprint_speed="15.0" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000052" type="1" move_speed="12.6" fly_speed="16.0" sprint_speed="15.0" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000053" type="1" move_speed="13.0" fly_speed="16.0" sprint_speed="15.0" start_fp="8" cost_fp="8">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000054" type="0" move_speed="12.6" fly_speed="16.0" sprint_speed="15.0" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000055" type="0" move_speed="12.6" fly_speed="16.0" sprint_speed="15.0" start_fp="250" cost_fp="200">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000056" type="1" move_speed="13.0" fly_speed="16.0" sprint_speed="15.0" start_fp="7" cost_fp="7">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000057" type="2" move_speed="13.0" fly_speed="16.0" sprint_speed="15.2" start_fp="8" cost_fp="8">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000058" type="1" move_speed="10.8" fly_speed="13.5" start_fp="0" cost_fp="0">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000059" type="2" move_speed="11.9" fly_speed="16.0" sprint_speed="14.0" start_fp="12" cost_fp="12">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000060" type="1" move_speed="12.8" fly_speed="16.0" sprint_speed="15.0" start_fp="8" cost_fp="8">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000061" type="2" move_speed="13.0" fly_speed="16.0" sprint_speed="15.4" start_fp="8" cost_fp="8">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000062" type="1" move_speed="13.0" fly_speed="16.0" sprint_speed="15.4" start_fp="8" cost_fp="8">
+        <bounds front="0.724" side="0.724" upper="3.0" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000063" type="0" move_speed="12.0" fly_speed="16.0" sprint_speed="14.0" start_fp="11" cost_fp="11">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+    <ride_info id="2000064" type="0" move_speed="10.8" fly_speed="13.5" start_fp="0" cost_fp="0">
+        <bounds front="0.724" side="0.724" upper="2.5" altitude="0.5"/>
+    </ride_info>
+</rides>

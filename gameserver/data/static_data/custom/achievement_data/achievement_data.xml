@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<achievements xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="achievement_data.xsd">
+	<!-- PVP -->
+	<achievement id="1000" title_en="Farmer lvl 1" title_ru="Фермер ур. 1" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="100" toll="100" />
+	</achievement>
+	<achievement id="1001" title_en="Farmer lvl 1" title_ru="Фермер ур. 2" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<start_conditions>
+			<finished achievement_ids="1000"/>
+		</start_conditions>
+		<rewards score="300" toll="300" />
+	</achievement>
+	<achievement id="1002" title_en="Farmer lvl 3" title_ru="Фермер ур. 3" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<start_conditions>
+			<finished achievement_ids="1001"/>
+		</start_conditions>
+		<rewards score="500" toll="500" />
+	</achievement>
+	<achievement id="1003" title_en="Farmer lvl 4" title_ru="Фермер ур. 4" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<start_conditions>
+			<finished achievement_ids="1002"/>
+		</start_conditions>
+		<rewards score="1500" toll="1500" />
+	</achievement>
+	
+	<!-- PVP SOLO -->
+	<achievement id="2000" title_en="Street Fighter lvl 1" title_ru="Уличный боец ур. 1" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="100" toll="100" />
+	</achievement>
+	<achievement id="2001" title_en="Street Fighter lvl 2" title_ru="Уличный боец ур. 2" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<start_conditions>
+			<finished achievement_ids="2000"/>
+		</start_conditions>
+		<rewards score="500" toll="500" />
+	</achievement>
+	<achievement id="2002" title_en="Street Fighter lvl 3" title_ru="Уличный боец ур. 3" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<start_conditions>
+			<finished achievement_ids="2001"/>
+		</start_conditions>
+		<rewards score="1000" toll="1000" />
+	</achievement>
+	<achievement id="2003" title_en="Street Fighter lvl 4" title_ru="Уличный боец ур. 4" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<start_conditions>
+			<finished achievement_ids="2002"/>
+		</start_conditions>
+		<rewards score="2500" toll="2500" />
+	</achievement>
+	
+	<!-- KILL IN EVENT FFA-->
+	<achievement id="3000" title_en="The strongest survives lvl 1" title_ru="Выживает сильнейший ур. 1" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="350" toll="350" />
+	</achievement>
+	<achievement id="3001" title_en="The strongest survives lvl 2" title_ru="Выживает сильнейший ур. 2" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<start_conditions>
+			<finished achievement_ids="3000"/>
+		</start_conditions>
+		<rewards score="1000" toll="1000" />
+	</achievement>
+	<achievement id="3002" title_en="The strongest survives lvl 3" title_ru="Выживает сильнейший ур. 3" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<start_conditions>
+			<finished achievement_ids="3001"/>
+		</start_conditions>
+		<rewards score="1500" toll="1500" />
+	</achievement>
+	<!-- KILL IN EVENT RVR-->
+	<achievement id="3100" title_en="The mass murderer lvl 1" title_ru="Массовый убийца ур. 1" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="100" toll="100" />
+	</achievement>
+	<achievement id="3101" title_en="The mass murderer lvl 2" title_ru="Массовый убийца ур. 2" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<start_conditions>
+			<finished achievement_ids="3100"/>
+		</start_conditions>
+		<rewards score="300" toll="300" />
+	</achievement>
+	<achievement id="3102" title_en="The mass murderer lvl 3" title_ru="Массовый убийца ур. 3" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<start_conditions>
+			<finished achievement_ids="3101"/>
+		</start_conditions>
+		<rewards score="1000" toll="1000" />
+	</achievement>
+	<!-- CUSTOM ACHIEVS FFA-->
+	<achievement id="4000" title_en="Zinger" title_ru="Живчик" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="1000" toll="1000" />
+	</achievement>
+	<achievement id="4001" title_en="Legend" title_ru="Легенда" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="500" toll="500" />
+	</achievement>
+	<!-- CUSTOM ACHIEVS RVR-->
+	<achievement id="4100" title_en="Jerk" title_ru="Салага" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="200" toll="200" />
+	</achievement>
+	<achievement id="4101" title_en="Feeled the taste" title_ru="Вошел во вкус" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="500" toll="500" />
+	</achievement>
+	<achievement id="4102" title_en="Killer" title_ru="Убийца" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="1000" toll="1000" />
+	</achievement>
+	<achievement id="4103" title_en="Serial killer" title_ru="Серийный убийца" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="1200" toll="1200" />
+	</achievement>
+	<achievement id="4104" title_en="Maniac" title_ru="Маньяк" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="1500" toll="1500" />
+	</achievement>
+	
+	<!-- CUSTOM ACHIEVS Арены-->
+	<achievement id="4200" title_en="I'm brings death!" title_ru="Я несу смерть!" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="300" toll="300" />
+	</achievement>
+	<achievement id="4300" title_en="Name us legion" title_ru="Имя нам - легион" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="1000" toll="1000" />
+	</achievement>
+	<achievement id="4400" title_en="Toughie" title_ru="Крепкий орешек" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="1500" toll="1500" />
+	</achievement>
+	
+	<!-- CUSTOM ACHIEVS Осады-->
+	<achievement id="4500" title_en="Special Forces lvl 1" title_ru="Спецназ ур. 1" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="300" toll="300" />
+	</achievement>
+	<achievement id="4501" title_en="Special Forces lvl 2" title_ru="Спецназ ур. 2" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<start_conditions>
+			<finished achievement_ids="4500"/>
+		</start_conditions>
+		<rewards score="500" toll="500" />
+	</achievement>
+	<achievement id="4502" title_en="Special Forces lvl 3" title_ru="Спецназ ур. 3" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<start_conditions>
+			<finished achievement_ids="4501"/>
+		</start_conditions>
+		<rewards score="1500" toll="1500" />
+	</achievement>
+
+	<!-- CUSTOM ACHIEVS 1х1-->
+	<achievement id="4600" title_en="Catch an ax! lvl 1" title_ru="Лови топор! ур.1" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="100" toll="100" />
+	</achievement>
+	<achievement id="4601" title_en="Catch an ax! lvl 2" title_ru="Лови топор! ур.2" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<start_conditions>
+			<finished achievement_ids="4600"/>
+		</start_conditions>
+		<rewards score="500" toll="500" />
+	</achievement>
+	<achievement id="4602" title_en="Catch an ax! lvl 3" title_ru="Лови топор! ур.3" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<start_conditions>
+			<finished achievement_ids="4601"/>
+		</start_conditions>
+		<rewards score="1500" toll="1500" />
+	</achievement>
+
+	<!-- CUSTOM ACHIEVS Group PvP-->
+	<achievement id="4700" title_en="Here we are! lvl 1" title_ru="А вот и мы! ур.1" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="100" toll="100" />
+	</achievement>
+	<achievement id="4701" title_en="Here we are! lvl 2" title_ru="А вот и мы! ур.2" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<start_conditions>
+			<finished achievement_ids="4700"/>
+		</start_conditions>
+		<rewards score="400" toll="400" />
+	</achievement>
+	<achievement id="4702" title_en="Here we are! lvl 3" title_ru="А вот и мы! ур.3" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<start_conditions>
+			<finished achievement_ids="4701"/>
+		</start_conditions>
+		<rewards score="1000" toll="1000" />
+	</achievement>
+	
+	<!-- CUSTOM ACHIEVS Tournament -->
+	<achievement id="6000" title_en="Tournament 1x1 Bronze" title_ru="Бронзовый призёр Турнира 1х1" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="100" toll="100" />
+	</achievement>
+	<achievement id="6001" title_en="Tournament 1x1 Silver" title_ru="Серебряный призёр Турнира 1х1" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="350" toll="350" />
+	</achievement>
+	<achievement id="6002" title_en="Tournament 1x1 Winner" title_ru="Победитель турнира 1х1" minlevel_permitted="99" race_permitted="PC_ALL" category="PVP">
+		<rewards score="750" toll="750" />
+	</achievement>
+
+</achievements>

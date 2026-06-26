@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<achievement_scripts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="achievement_script_data.xsd">
+	<!-- The strongest survives lvl 1 -->
+	<pvp_event_kill id="3000" event_ids="1000000 1000001 1000002 1000003 1000004 1000005 1000400 1000401 1000402 1000500 1000501" kills_count="1000"/>
+	<!-- The strongest survives lvl 2 -->
+	<pvp_event_kill id="3001" event_ids="1000000 1000001 1000002 1000003 1000004 1000005 1000400 1000401 1000402 1000500 1000501" kills_count="10000"/>
+	<!-- The strongest survives lvl 3 -->
+	<pvp_event_kill id="3002" event_ids="1000000 1000001 1000002 1000003 1000004 1000005 1000400 1000401 1000402 1000500 1000501" kills_count="20000"/>
+	<!-- The mass murderer lvl 1 -->
+	<pvp_event_kill id="3100" event_ids="2000000 2000001 2000002 2000003 2000004" kills_count="1000"/>
+		<!-- The mass murderer lvl 1 -->
+	<pvp_event_kill id="3101" event_ids="2000000 2000001 2000002 2000003 2000004" kills_count="10000"/>
+	<!-- The mass murderer lvl 1 -->
+	<pvp_event_kill id="3102" event_ids="2000000 2000001 2000002 2000003 2000004" kills_count="25000"/>
+</achievement_scripts>

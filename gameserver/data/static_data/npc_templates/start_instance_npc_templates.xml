@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<npc_templates xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<npc_template npc_id="203067" level="20" name="kalio" name_id="351009" height="2" title_id="350498" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="USEALL" type="ABYSS_GUARD" ai="general" srange="7" adelay="2000" hpgauge="3">
+		<stats maxHp="2961" maxXp="2015" main_hand_attack="155" main_hand_accuracy="869" pdef="480" mresist="658" power="120" evasion="840" accuracy="420" phys_crit_resist="45">
+			<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+		</stats>
+		<equipment>
+			<item>113100276</item>
+			<item>110100331</item>
+			<item>100000041</item>
+			<item>112100256</item>
+			<item>111100277</item>
+			<item>114100294</item>
+		</equipment>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="5" is_dialog="true" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="203071" level="20" name="muranes" name_id="351095" height="2" title_id="350533" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+		<stats maxHp="2961" maxXp="2015" main_hand_attack="155" main_hand_accuracy="869" pdef="480" mresist="658" power="120" evasion="840" accuracy="420" phys_crit_resist="45">
+			<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+		</stats>
+		<equipment>
+			<item>113100276</item>
+			<item>110100331</item>
+			<item>100000069</item>
+			<item>112100256</item>
+			<item>111100277</item>
+			<item>114100294</item>
+		</equipment>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="5" is_dialog="true" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="210670" level="2" name="smallhorn kerub" name_id="301029" height="1.372" group_drop="CHERUBIM" rank="DISCIPLINED" rating="NORMAL" race="MAGICALMONSTER" tribe="MONSTER" type="MONSTER" ai="aggressive" srange="7" arange="2" adelay="2100" arate="1000" hpgauge="3">
+		<stats maxHp="282" maxXp="311" main_hand_attack="31" main_hand_accuracy="130" pdef="140" mresist="270" power="29" evasion="126" accuracy="119" phys_crit_resist="7">
+			<speeds walk="0.6" group_walk="0.6" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<equipment>
+			<item>100000023</item>
+		</equipment>
+		<bound_radius front="0.525" side="0.275" upper="1.372"/>
+	</npc_template>
+	<npc_template npc_id="210671" level="3" name="bigfoot kerubar" name_id="301030" height="1.372" group_drop="CHERUBIM" rank="DISCIPLINED" rating="NORMAL" race="MAGICALMONSTER" tribe="MONSTER" type="MONSTER" ai="aggressive" srange="7" arange="2" adelay="2100" arate="1000" hpgauge="3">
+		<stats maxHp="383" maxXp="411" main_hand_attack="37" main_hand_accuracy="173" pdef="160" mresist="293" power="32" evasion="168" accuracy="132" phys_crit_resist="9">
+			<speeds walk="0.6" group_walk="0.6" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<equipment>
+			<item>100000023</item>
+		</equipment>
+		<bound_radius front="0.62999994" side="0.33" upper="1.372"/>
+	</npc_template>
+	<npc_template npc_id="203076" level="20" name="ampeis" name_id="351096" height="2" title_id="350499" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+		<stats maxHp="2961" maxXp="2015" main_hand_attack="155" main_hand_accuracy="869" pdef="480" mresist="658" power="120" evasion="840" accuracy="420" phys_crit_resist="45">
+			<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+		</stats>
+		<equipment>
+			<item>113100276</item>
+			<item>110100330</item>
+			<item>100900280</item>
+			<item>112100256</item>
+			<item>111100277</item>
+			<item>114100294</item>
+		</equipment>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="5" is_dialog="true" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="730007" level="10" name="forest protector noah" name_id="351089" height="4.9300003" title_id="350513" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="USEALL" type="GENERAL" ai="general" srange="12" adelay="2000" hpgauge="3">
+		<stats maxHp="1392" maxXp="1006" main_hand_attack="75" main_hand_accuracy="434" pdef="280" mresist="430" power="60" evasion="420" accuracy="230" phys_crit_resist="23">
+			<speeds walk="0.7" group_walk="0.7" run="3" run_fight="2" group_run_fight="2"/>
+		</stats>
+		<bound_radius front="0.31875" side="0.44624996" upper="4.93"/>
+		<talk_info distance="5" is_dialog="true" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="730010" level="35" name="sleeping elder" name_id="351122" height="5.8" title_id="350513" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="USEALL" type="GENERAL" ai="quest_use_item" srange="12" adelay="2000" hpgauge="3">
+		<stats maxHp="7445" maxXp="3506" main_hand_attack="313" main_hand_accuracy="1521" pdef="780" mresist="1000" power="230" evasion="1470" accuracy="780" phys_crit_resist="79">
+			<speeds walk="0.7" group_walk="0.7" run="3" run_fight="2" group_run_fight="2"/>
+		</stats>
+		<bound_radius front="0.375" side="0.525" upper="5.8"/>
+		<talk_info distance="5" delay="6" is_dialog="true" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="210677" level="5" name="dukaki woodcutter" name_id="301036" height="0.9625" group_drop="BROWNIEM" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="BROWNIE" ai="aggressive" srange="3" arange="2" adelay="2100" arate="1000" hpgauge="3">
+		<stats maxHp="637" maxXp="611" main_hand_attack="49" main_hand_accuracy="260" pdef="200" mresist="338" power="38" evasion="252" accuracy="164" phys_crit_resist="14">
+			<speeds walk="0.82" group_walk="0.82" run="7" run_fight="5" group_run_fight="7"/>
+		</stats>
+		<equipment>
+			<item>100000017</item>
+		</equipment>
+		<bound_radius front="0.79800004" side="0.55799997" upper="0.9625"/>
+	</npc_template>
+	<npc_template npc_id="730008" level="50" name="daminu" name_id="351090" height="8" title_id="350513" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="USEALL" type="GENERAL" ai="general" srange="12" adelay="2000" hpgauge="3">
+		<stats maxHp="14614" maxXp="5006" main_hand_attack="515" main_hand_accuracy="2174" pdef="1080" mresist="1342" power="420" evasion="2100" accuracy="1230" phys_crit_resist="113">
+			<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+		</stats>
+		<bound_radius front="0.375" side="0.525" upper="8"/>
+		<talk_info distance="5" is_dialog="true" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="203081" level="20" name="oz" name_id="351097" height="2" title_id="350501" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GUARD" type="ABYSS_GUARD" ai="simple_abyssguard" srange="4" arange="2" adelay="2000" arate="1000" hpgauge="3">
+		<stats maxHp="2961" maxXp="2015" main_hand_attack="155" main_hand_accuracy="869" pdef="480" mresist="658" power="120" evasion="840" accuracy="420" phys_crit_resist="45">
+			<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+		</stats>
+		<equipment>
+			<item>113100276</item>
+			<item>110100330</item>
+			<item>100000040</item>
+			<item>115000306</item>
+			<item>112100256</item>
+			<item>111100277</item>
+			<item>114100294</item>
+		</equipment>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="5" is_dialog="true" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="210092" level="6" name="dukaki smacker" name_id="300079" height="0.88" group_drop="BROWNIEF" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="BROWNIE" type="MONSTER" ai="aggressive" srange="7" arange="2" adelay="2100" arate="1000" hpgauge="3">
+		<stats maxHp="769" maxXp="711" main_hand_attack="55" main_hand_accuracy="304" pdef="220" mresist="361" power="41" evasion="294" accuracy="178" phys_crit_resist="16">
+			<speeds walk="2" group_walk="2" run="7" run_fight="5" group_run_fight="7"/>
+		</stats>
+		<equipment>
+			<item>100000021</item>
+		</equipment>
+		<bound_radius front="0.96" side="0.66" upper="0.88"/>
+	</npc_template>
+	<npc_template npc_id="210160" level="7" name="tursin big boss" name_id="300131" height="2.87" group_drop="KRALLWARRIOR" rank="DISCIPLINED" rating="NORMAL" race="KRALL" tribe="KRALL" type="MONSTER" ai="aggressive" srange="8" arange="2" adelay="2100" arate="1000" hpgauge="3">
+		<stats maxHp="978" maxXp="811" main_hand_attack="61" main_hand_accuracy="347" pdef="240" mresist="384" power="44" evasion="336" accuracy="192" phys_crit_resist="18">
+			<speeds walk="2" group_walk="2" run="7.6" run_fight="5.5" group_run_fight="7.6"/>
+		</stats>
+		<equipment>
+			<item>100000008</item>
+		</equipment>
+		<bound_radius front="1.35" side="0.7" upper="2.87"/>
+	</npc_template>
+	<npc_template npc_id="203082" level="20" name="tula" name_id="351098" height="2" title_id="350533" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GUARD" type="ABYSS_GUARD" ai="simple_abyssguard" srange="4" arange="2" adelay="2000" arate="1000" hpgauge="3" state="6">
+		<stats maxHp="2961" maxXp="2015" main_hand_attack="155" main_hand_accuracy="869" pdef="480" mresist="658" power="120" evasion="840" accuracy="420" phys_crit_resist="45">
+			<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+		</stats>
+		<equipment>
+			<item>113100276</item>
+			<item>110100331</item>
+			<item>100000041</item>
+			<item>112100256</item>
+			<item>111100277</item>
+			<item>114100294</item>
+		</equipment>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="5" is_dialog="true" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="700030" level="1" name="odium cauldron" name_id="350713" height="2.5" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_LIGHT" type="GENERAL" ai="quest_use_item" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="106" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2"/>
+		<bound_radius front="0.375" side="0.525" upper="2.5"/>
+		<talk_info distance="3" delay="3" is_dialog="true" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="790001" level="50" name="pernos" name_id="351014" height="1.8" title_id="350436" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="14614" maxXp="5006" main_hand_attack="515" main_hand_accuracy="2174" pdef="1080" mresist="1342" power="420" evasion="2100" accuracy="1230" phys_crit_resist="113">
+			<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+		</stats>
+		<bound_radius front="0.225" side="0.315" upper="1.8"/>
+		<talk_info distance="5" is_dialog="true" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="210191" level="7" name="shade fungen" name_id="300161" height="2.3" group_drop="FUNGUS" rank="DISCIPLINED" rating="NORMAL" race="BEAST" tribe="AGGRESSIVESINGLEMONSTER" ai="aggressive" srange="7" arange="2" adelay="1900" arate="1000" hpgauge="3" floatcorpse="true">
+		<stats maxHp="719" maxXp="811" main_hand_attack="61" main_hand_accuracy="347" pdef="240" mresist="384" power="44" evasion="336" accuracy="192" phys_crit_resist="18">
+			<speeds walk="0.694" group_walk="0.694" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="1" side="0.85" upper="2.3"/>
+	</npc_template>
+	<npc_template npc_id="203085" level="20" name="poa" name_id="351015" height="2" title_id="350500" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="20" arange="10" adelay="2000" arate="1000" hpgauge="3">
+		<stats maxHp="2961" maxXp="2015" main_hand_attack="155" main_hand_accuracy="869" pdef="480" mresist="658" power="120" evasion="840" accuracy="420" phys_crit_resist="45">
+			<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+		</stats>
+		<equipment>
+			<item>113100276</item>
+			<item>110100330</item>
+			<item>100900280</item>
+			<item>112100256</item>
+			<item>111100277</item>
+			<item>114100294</item>
+		</equipment>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="5" is_dialog="true" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="203086" level="20" name="ino" name_id="351073" height="2" title_id="350500" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="25" arange="10" adelay="2000" arate="1000" hpgauge="3">
+		<stats maxHp="2961" maxXp="2015" main_hand_attack="155" main_hand_accuracy="869" pdef="480" mresist="658" power="120" evasion="840" accuracy="420" phys_crit_resist="45">
+			<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+		</stats>
+		<equipment>
+			<item>113100276</item>
+			<item>110100330</item>
+			<item>112100256</item>
+			<item>111100277</item>
+			<item>114100294</item>
+		</equipment>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="5" is_dialog="true" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="700080" level="20" name="poeta abyss gate" name_id="350844" height="2" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_LIGHT" type="GENERAL" ai="quest_use_item" adelay="2000" hpgauge="3">
+		<stats maxHp="2961" maxXp="2006" main_hand_attack="155" main_hand_accuracy="869" pdef="480" mresist="658" power="120" evasion="840" accuracy="420" phys_crit_resist="45"/>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="7" delay="5" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="700081" level="20" name="green power generator" name_id="350738" height="2" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_LIGHT" type="GENERAL" ai="quest_use_item" adelay="2000" hpgauge="3">
+		<stats maxHp="2961" maxXp="2006" main_hand_attack="155" main_hand_accuracy="869" pdef="480" mresist="658" power="120" evasion="840" accuracy="420" phys_crit_resist="45"/>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="5" delay="3" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="700082" level="20" name="blue power generator" name_id="350739" height="2" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_LIGHT" type="GENERAL" ai="quest_use_item" adelay="2000" hpgauge="3">
+		<stats maxHp="2961" maxXp="2006" main_hand_attack="155" main_hand_accuracy="869" pdef="480" mresist="658" power="120" evasion="840" accuracy="420" phys_crit_resist="45"/>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="5" delay="3" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="700083" level="20" name="violet power generator" name_id="350740" height="2" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_LIGHT" type="GENERAL" ai="quest_use_item" adelay="2000" hpgauge="3">
+		<stats maxHp="2961" maxXp="2006" main_hand_attack="155" main_hand_accuracy="869" pdef="480" mresist="658" power="120" evasion="840" accuracy="420" phys_crit_resist="45"/>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="5" delay="3" can_talk_invisible="false"/>
+	</npc_template>
+</npc_templates>

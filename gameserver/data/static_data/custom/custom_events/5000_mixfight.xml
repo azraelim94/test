@@ -1,0 +1,1294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custom_events xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="custom_events.xsd">
+	<custom_event event_id="5000" world_id="210070000" instance_type="TVT" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Mix Fight 3" announce="Запущен ивент: Mix Fight 3" dialog="Карта: Сигния. В этой локации ваша группа из 3 человек будет сражаться против вражеских групп. Преместиться?"/>
+			<description language="ENGLISH" name="Mix Fight 3" announce="Event started: Mix Fight 3" dialog="Map: Cegnea. In this location, your group of 3 people will fight against enemy groups. Prestitious?"/>
+			<description language="CHINA" name="Mix Fight 3" announce="打开通往Mix Fight 3位置的门户" dialog="在这个位置，您的3个人组成的团体将与敌人的团体作战。放纵？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290925" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290925" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 15,18 ? * *" duration="55" schedule_type="RANDOM_MIX_3x3"/>
+		</schedule_group>
+		<registration_properties entry_type="MIX_FIGHT" players_required="3" teams_required="1" max_players_required="false" remove_group="false" start_delay="0" no_same_classes="true" no_same_classes_custom="false" spawn_personal_registrator="false" spawn_common_registrator="true" unique_classes="GLADIATOR,TEMPLAR"/>
+		<entry_points>
+            <point x="546.455" y="1381.0667" z="459.4701" h="14"/>
+            <point x="601.03687" y="1458.0474" z="455.3763" h="51"/>
+            <point x="696.03845" y="1570.8835" z="450.76468" h="51"/>
+            <point x="533.8842" y="1517.4691" z="460.9409" h="112"/>
+            <point x="557.5101" y="1608.8951" z="459.8803" h="48"/>
+            <point x="605.62244" y="1695.9153" z="458.263" h="79"/>
+            <point x="649.16" y="1762.4268" z="458.15167" h="69"/>
+            <point x="598.99927" y="1816.9548" z="457.86658" h="79"/>
+            <point x="568.90295" y="1773.0872" z="458.81857" h="95"/>
+            <point x="489.45447" y="1764.639" z="459.2159" h="66"/>
+            <point x="409.59247" y="1828.8994" z="463.4312" h="73"/>
+            <point x="331.4617" y="1804.5823" z="458.24725" h="106"/>
+            <point x="286.18643" y="1739.1603" z="457.8025" h="115"/>
+            <point x="370.14746" y="1734.5945" z="459.94412" h="109"/>
+            <point x="426.40387" y="1656.0759" z="455.1447" h="85"/>
+            <point x="316.12387" y="1613.4519" z="457.74225" h="117"/>
+            <point x="371.14157" y="1589.9572" z="457.88037" h="82"/>
+            <point x="292.9033" y="1512.7432" z="460.56854" h="4"/>
+            <point x="410.0306" y="1497.1152" z="456.4856" h="117"/>
+            <point x="264.39215" y="1340.9338" z="463.25797" h="25"/>
+            <point x="384.21805" y="1423.3231" z="460.0" h="93"/>
+            <point x="106.325325" y="1455.9208" z="491.8714" h="103"/>
+		</entry_points>
+		<spawns>
+			<spawn npc_id="283803" respawn_time="295">
+				<spot x="519.2164" y="1132.2595" z="478.2443" h="26"/>
+				<spot x="505.79535" y="1134.3503" z="478.1597" h="59"/>
+				<spot x="543.40137" y="1147.0604" z="487.03003" h="31"/>
+				<spot x="474.69617" y="1155.2549" z="487.03003" h="21"/>
+				<spot x="976.236" y="1647.7401" z="477.48526" h="60"/>
+				<spot x="977.4862" y="1660.8776" z="477.67984" h="58"/>
+				<spot x="994.3915" y="1605.0029" z="479.82257" h="64"/>
+			</spawn>
+		<!--Барьеры запрета-->
+			<spawn npc_id="701000" respawn_time="1">
+				<spot x="513.6185" y="1147.7693" z="477.8121" h="28"/>
+				<spot x="668.1233" y="1210.0056" z="482.76508" h="53"/>
+				<spot x="961.08307" y="1655.343" z="477.65164" h="118"/>
+			</spawn>
+		<!--Иконки запрета-->
+			<spawn npc_id="702618" respawn_time="1">
+				<spot x="196.3915" y="1129.97" z="777.1053" h="2"/>
+				<spot x="267.73016" y="1137.3997" z="777.1177" h="119"/>
+				<spot x="439.33817" y="1142.3337" z="792.164" h="1"/>
+				<spot x="604.89886" y="1134.8844" z="803.71857" h="1"/>
+				<spot x="765.5597" y="1139.594" z="814.7516" h="1"/>
+				<spot x="848.82935" y="1170.0454" z="820.9639" h="14"/>
+				<spot x="926.6894" y="1257.6675" z="829.01086" h="16"/>
+				<spot x="1020.771" y="1365.2556" z="838.8203" h="16"/>
+				<spot x="1072.3807" y="1472.1737" z="847.1488" h="20"/>
+				<spot x="1111.8579" y="1562.4987" z="854.0393" h="30"/>
+				<spot x="1105.7152" y="1664.2792" z="861.01447" h="23"/>
+				<spot x="1120.5497" y="1777.0223" z="868.87695" h="33"/>
+				<spot x="1131.3805" y="1881.9287" z="877.1555" h="33"/>
+				<spot x="1092.6178" y="1974.6279" z="884.1026" h="39"/>
+				<spot x="1040.6519" y="2073.4993" z="891.76886" h="39"/>
+				<spot x="992.17914" y="2165.7249" z="898.92004" h="39"/>
+				<spot x="935.20825" y="2232.9355" z="905.10004" h="49"/>
+				<spot x="832.87775" y="2258.825" z="912.5841" h="62"/>
+				<spot x="688.0266" y="2272.7563" z="900.95575" h="60"/>
+				<spot x="542.1374" y="2282.5613" z="870.28705" h="56"/>
+				<spot x="387.03168" y="2269.741" z="837.5747" h="58"/>
+				<spot x="236.27707" y="2266.4258" z="805.90875" h="62"/>
+				<spot x="147.81631" y="2203.9045" z="782.1564" h="78"/>
+				<spot x="108.8688" y="2104.029" z="759.30365" h="88"/>
+				<spot x="94.25934" y="2002.058" z="737.7322" h="89"/>
+				<spot x="95.439735" y="1895.6996" z="715.46094" h="87"/>
+				<spot x="80.80883" y="1769.447" z="688.96326" h="87"/>
+				<spot x="65.88955" y="1643.2648" z="708.5463" h="88"/>
+				<spot x="69.698" y="1504.1179" z="725.7118" h="90"/>
+				<spot x="78.63292" y="1367.5288" z="748.6108" h="91"/>
+				<spot x="94.29221" y="1230.9724" z="759.08215" h="94"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<custom_event event_id="5001" world_id="210060000" instance_type="TVT" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Mix Fight 3" announce="Запущен ивент: Mix Fight 3" dialog="Карта: Теобомос. В этой локации ваша группа из 3 человек будет сражаться против вражеских групп. Преместиться?"/>
+			<description language="ENGLISH" name="Mix Fight 3" announce="Event started: Mix Fight 3" dialog="Map: Theobomos. In this location, your group of 3 people will fight against enemy groups. Prestitious?"/>
+			<description language="CHINA" name="Mix Fight 3" announce="打开通往Mix Fight 3位置的门户" dialog="在这个位置，您的3个人组成的团体将与敌人的团体作战。放纵？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290925" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290925" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 15,18 ? * *" duration="55" schedule_type="RANDOM_MIX_3x3"/>
+		</schedule_group>
+		<registration_properties entry_type="MIX_FIGHT" players_required="3" teams_required="1" max_players_required="false" remove_group="false" start_delay="0" no_same_classes="true" no_same_classes_custom="false" spawn_personal_registrator="false" spawn_common_registrator="true" unique_classes="GLADIATOR,TEMPLAR"/>
+		<entry_points>
+            <point x="2975.0527" y="196.37889" z="171.21582" h="104"/>
+            <point x="2863.7163" y="181.83577" z="185.67352" h="42"/>
+            <point x="2868.8455" y="337.13916" z="190.37404" h="102"/>
+            <point x="2723.752" y="423.82687" z="191.5" h="12"/>
+            <point x="2655.2654" y="390.79056" z="193.15118" h="93"/>
+            <point x="2521.5356" y="517.4081" z="167.35994" h="34"/>
+            <point x="2412.0017" y="472.8062" z="164.07666" h="89"/>
+            <point x="2388.2004" y="543.0375" z="174.88753" h="60"/>
+            <point x="2245.1294" y="562.64124" z="143.84448" h="106"/>
+            <point x="2146.2222" y="565.1866" z="163.125" h="115"/>
+            <point x="2119.2793" y="452.34485" z="165.5" h="18"/>
+            <point x="2200.952" y="346.4802" z="207.61143" h="17"/>
+            <point x="2248.6057" y="229.16917" z="216.75" h="65"/>
+            <point x="2313.7673" y="93.004944" z="231.38954" h="17"/>
+            <point x="2334.4373" y="231.49403" z="203.37929" h="38"/>
+            <point x="2457.9343" y="259.41348" z="164.9311" h="23"/>
+            <point x="2571.489" y="326.68896" z="160.32776" h="31"/>
+            <point x="2593.688" y="166.04898" z="230.3165" h="71"/>
+            <point x="2729.64" y="200.19128" z="217.61304" h="65"/>
+            <point x="2352.4998" y="689.7202" z="143.15623" h="10"/>
+            <point x="2438.6648" y="773.3896" z="188.375" h="41"/>
+            <point x="2912.3328" y="1113.15" z="112.75" h="102"/>
+            <point x="2847.9165" y="1026.7223" z="91.71907" h="43"/>
+            <point x="2686.7146" y="1036.1458" z="84.455215" h="110"/>
+            <point x="2595.3057" y="936.2677" z="99.97603" h="6"/>
+            <point x="2721.5818" y="912.0292" z="120.51504" h="12"/>
+            <point x="2681.412" y="846.07184" z="138.53372" h="41"/>
+            <point x="2637.5771" y="693.4676" z="173.61382" h="10"/>
+            <point x="2750.154" y="608.14606" z="167.2221" h="109"/>
+            <point x="2887.1897" y="582.3843" z="149.72133" h="33"/>
+            <point x="2964.4524" y="716.98236" z="108.76417" h="33"/>
+            <point x="2840.38" y="770.8463" z="98.13041" h="77"/>
+            <point x="2930.2236" y="881.289" z="90.84454" h="54"/>
+            <point x="2871.7773" y="940.62994" z="97.9524" h="84"/>
+		</entry_points>
+		<spawns>
+			<!--Барьеры запрета-->
+			<spawn npc_id="701000" respawn_time="1">
+				<spot x="2126.659" y="156.66472" z="209.54723" h="72"/>
+				<spot x="2515.1453" y="1164.5326" z="70.001" h="33"/>
+				<spot x="2548.4922" y="1173.5814" z="70.001" h="34"/>
+				<spot x="2584.376" y="1188.3014" z="70.001" h="38"/>
+				<spot x="2523.5305" y="1166.604" z="70.001" h="32"/>
+				<spot x="2607.2893" y="1204.5286" z="70.001" h="37"/>
+				<spot x="2650.1638" y="1218.1882" z="70.001" h="35"/>
+				<spot x="2690.6157" y="1228.7977" z="70.001" h="34"/>
+				<spot x="2728.7175" y="1238.2039" z="70.001" h="31"/>
+				<spot x="2767.9204" y="1245.4363" z="70.001" h="38"/>
+				<spot x="2811.8079" y="1262.5896" z="70.001" h="37"/>
+				<spot x="2849.7864" y="1277.3237" z="70.001" h="37"/>
+				<spot x="2888.2537" y="1291.9382" z="70.001" h="37"/>
+				<spot x="2929.9163" y="1310.4249" z="70.001" h="36"/>
+				<spot x="2967.6963" y="1323.8916" z="70.001" h="36"/>
+			</spawn>
+			<spawn npc_id="283803" respawn_time="1">
+				<spot x="2119.5544" y="155.24916" z="209.02672" h="11"/>
+				<spot x="2121.959" y="151.84883" z="208.83018" h="11"/>
+				<spot x="2967.1824" y="1334.0558" z="71.85903" h="90"/>
+				<spot x="2952.9543" y="1328.155" z="72.776596" h="87"/>
+				<spot x="2934.4966" y="1322.5306" z="72.62074" h="90"/>
+				<spot x="2911.7805" y="1313.0667" z="70.54462" h="95"/>
+				<spot x="2895.4058" y="1305.3414" z="69.72492" h="92"/>
+				<spot x="2873.738" y="1295.9263" z="68.37706" h="99"/>
+				<spot x="2881.575" y="1314.9192" z="65.88942" h="92"/>
+				<spot x="2903.3606" y="1326.1632" z="68.23471" h="88"/>
+				<spot x="2925.8916" y="1336.3788" z="70.0641" h="102"/>
+				<spot x="2946.9639" y="1351.9758" z="68.50151" h="102"/>
+				<spot x="2864.0132" y="1309.7404" z="66.157455" h="96"/>
+				<spot x="2860.6995" y="1296.9259" z="67.49511" h="93"/>
+				<spot x="2845.7026" y="1302.2625" z="66.75218" h="95"/>
+				<spot x="2837.1377" y="1287.1195" z="69.22012" h="89"/>
+				<spot x="2820.6553" y="1290.6254" z="68.09366" h="107"/>
+				<spot x="2811.0786" y="1276.8958" z="71.093475" h="96"/>
+				<spot x="2799.813" y="1284.7837" z="68.11841" h="96"/>
+				<spot x="2791.2783" y="1271.6782" z="71.975555" h="94"/>
+				<spot x="2778.8972" y="1277.9087" z="70.16638" h="99"/>
+				<spot x="2771.6482" y="1262.637" z="75.84076" h="102"/>
+				<spot x="2758.041" y="1270.1267" z="73.46832" h="96"/>
+				<spot x="2751.2954" y="1257.7866" z="76.02667" h="88"/>
+				<spot x="2736.4167" y="1263.5615" z="76.03012" h="103"/>
+				<spot x="2739.0657" y="1250.8348" z="77.38122" h="104"/>
+				<spot x="2722.648" y="1256.8542" z="78.562225" h="98"/>
+				<spot x="2716.1726" y="1247.138" z="80.1573" h="98"/>
+				<spot x="2699.925" y="1255.1398" z="82.00127" h="96"/>
+				<spot x="2690.899" y="1246.7269" z="84.854836" h="94"/>
+				<spot x="2679.5376" y="1253.2788" z="87.506775" h="94"/>
+				<spot x="2674.2017" y="1262.6462" z="87.87758" h="91"/>
+				<spot x="2666.0002" y="1253.6957" z="89.230965" h="88"/>
+				<spot x="2657.5505" y="1262.0287" z="89.996414" h="91"/>
+				<spot x="2652.915" y="1254.1825" z="90.193596" h="93"/>
+				<spot x="2640.572" y="1260.2025" z="90.53575" h="97"/>
+				<spot x="2639.4236" y="1244.5349" z="88.31946" h="97"/>
+				<spot x="2628.544" y="1254.9067" z="91.55667" h="97"/>
+				<spot x="2626.7178" y="1240.0348" z="89.66463" h="97"/>
+				<spot x="2613.5164" y="1246.0853" z="92.185455" h="101"/>
+				<spot x="2611.56" y="1232.5106" z="91.39632" h="98"/>
+				<spot x="2601.3015" y="1237.2373" z="93.63097" h="102"/>
+				<spot x="2597.9678" y="1229.7938" z="94.00806" h="100"/>
+				<spot x="2587.013" y="1233.3809" z="96.185074" h="100"/>
+				<spot x="2585.6946" y="1222.156" z="96.68227" h="102"/>
+				<spot x="2575.0522" y="1220.8663" z="98.927704" h="113"/>
+				<spot x="2577.5793" y="1211.8124" z="98.74189" h="113"/>
+				<spot x="2565.7952" y="1212.5343" z="101.25501" h="104"/>
+				<spot x="2562.5952" y="1204.5417" z="102.44234" h="96"/>
+				<spot x="2548.2869" y="1209.2922" z="105.84752" h="104"/>
+				<spot x="2543.0479" y="1200.9152" z="108.24035" h="97"/>
+				<spot x="2533.296" y="1208.6775" z="110.92935" h="98"/>
+				<spot x="2530.9736" y="1195.67" z="113.32505" h="97"/>
+				<spot x="2518.6465" y="1203.0312" z="118.77759" h="97"/>
+				<spot x="2517.9426" y="1188.454" z="120.37173" h="96"/>
+				<spot x="2505.2788" y="1192.6769" z="124.21983" h="102"/>
+				<spot x="2507.231" y="1178.1189" z="123.34613" h="102"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<custom_event event_id="5002" world_id="600090000" instance_type="TVT" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Mix Fight 3" announce="Запущен ивент: Mix Fight 3" dialog="Карта: Кальдор. В этой локации ваша группа из 3 человек будет сражаться против вражеских групп. Преместиться?"/>
+			<description language="ENGLISH" name="Mix Fight 3" announce="Event started: Mix Fight 3" dialog="Map: Kaldor. In this location, your group of 3 people will fight against enemy groups. Prestitious?"/>
+			<description language="CHINA" name="Mix Fight 3" announce="打开通往Mix Fight 3位置的门户" dialog="在这个位置，您的3个人组成的团体将与敌人的团体作战。放纵？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290925" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290925" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 15,18 ? * *" duration="55" schedule_type="RANDOM_MIX_3x3"/>
+		</schedule_group>
+		<registration_properties entry_type="MIX_FIGHT" players_required="3" teams_required="1" max_players_required="false" remove_group="false" start_delay="0" no_same_classes="true" no_same_classes_custom="false" spawn_personal_registrator="false" spawn_common_registrator="true" unique_classes="GLADIATOR,TEMPLAR"/>
+		<entry_points>
+            <point x="1171.6857" y="373.7981" z="128.26262" h="100"/>
+            <point x="1221.0095" y="265.4238" z="132.6622" h="61"/>
+            <point x="1129.628" y="244.70953" z="133.125" h="27"/>
+            <point x="1105.6312" y="359.47842" z="133.0" h="92"/>
+            <point x="1027.1337" y="286.73672" z="149.875" h="19"/>
+            <point x="970.9598" y="359.02097" z="145.99617" h="63"/>
+            <point x="918.57495" y="262.76587" z="141.625" h="20"/>
+            <point x="864.1732" y="334.31702" z="141.94272" h="42"/>
+            <point x="856.4455" y="259.97296" z="142.38205" h="26"/>
+            <point x="787.3793" y="322.26184" z="142.98958" h="29"/>
+            <point x="786.97156" y="281.77063" z="143.28358" h="23"/>
+            <point x="693.3284" y="281.3685" z="142.03761" h="24"/>
+            <point x="751.7679" y="408.39093" z="142.02356" h="25"/>
+            <point x="848.0865" y="448.83456" z="145.48473" h="50"/>
+            <point x="787.2505" y="512.1933" z="143.625" h="28"/>
+            <point x="777.81775" y="652.1097" z="162.7117" h="23"/>
+            <point x="724.1433" y="713.45795" z="170.67484" h="28"/>
+            <point x="638.20966" y="768.1329" z="167.33557" h="23"/>
+            <point x="685.8414" y="856.9687" z="171.22675" h="3"/>
+            <point x="771.4692" y="837.5597" z="163.875" h="93"/>
+            <point x="805.65454" y="747.59296" z="164.41368" h="111"/>
+            <point x="917.5096" y="766.03564" z="177.75017" h="57"/>
+            <point x="869.0851" y="850.9031" z="168.13489" h="75"/>
+		</entry_points>
+		<spawns>
+			<spawn npc_id="283803" respawn_time="295">
+				<spot x="640.6297" y="221.22522" z="140.76411" h="4"/>
+				<spot x="755.64197" y="938.2819" z="157.55786" h="95"/>
+				<spot x="732.2013" y="940.296" z="157.71225" h="89"/>
+				<spot x="940.48944" y="868.58685" z="171.375" h="64"/>
+				<spot x="946.0575" y="856.3236" z="171.95955" h="65"/>
+				<spot x="975.8854" y="807.8225" z="161.16887" h="87"/>
+				<spot x="984.6478" y="763.0926" z="182.375" h="62"/>
+				<spot x="986.08716" y="747.45685" z="182.63144" h="61"/>
+				<spot x="597.99" y="851.4933" z="168.53021" h="105"/>
+				<spot x="608.8399" y="869.5457" z="170.83601" h="108"/>
+				<spot x="608.9116" y="745.1161" z="164.86156" h="11"/>
+				<spot x="622.7708" y="723.5974" z="164.6927" h="92"/>
+			</spawn>
+		<!--Барьеры запрета-->
+			<spawn npc_id="701000" respawn_time="1">
+				<spot x="612.0005" y="855.01526" z="171.375" h="50"/>
+				<spot x="627.49274" y="737.24976" z="166.2036" h="69"/>
+				<spot x="744.1302" y="946.51294" z="156.10107" h="30"/>
+				<spot x="742.557" y="923.26746" z="157.25" h="29"/>
+				<spot x="927.8632" y="857.85913" z="172.00854" h="7"/>
+				<spot x="1272.7191" y="847.6202" z="158.36467" h="24"/>
+				<spot x="1192.0406" y="882.06744" z="163.5086" h="30"/>
+				<spot x="971.5976" y="753.1556" z="182.5057" h="2"/>
+			</spawn>
+		<!--Иконки запрета-->
+			<spawn npc_id="702618" respawn_time="1">
+				<spot x="1126.743" y="444.63928" z="239.08246" h="2"/>
+				<spot x="1210.8755" y="429.08322" z="235.53351" h="116"/>
+				<spot x="1273.1587" y="387.2474" z="268.92737" h="106"/>
+				<spot x="1281.0394" y="329.00577" z="299.18338" h="87"/>
+				<spot x="1277.4148" y="262.72025" z="324.07114" h="89"/>
+				<spot x="1258.6604" y="194.38795" z="343.03674" h="83"/>
+				<spot x="1202.0692" y="159.4654" z="361.43713" h="65"/>
+				<spot x="1123.6682" y="184.37436" z="381.80566" h="61"/>
+				<spot x="1017.5488" y="181.19977" z="401.86823" h="56"/>
+				<spot x="910.07495" y="188.34573" z="427.12793" h="58"/>
+				<spot x="803.2367" y="197.54974" z="450.10233" h="58"/>
+				<spot x="705.34644" y="209.88533" z="454.96582" h="56"/>
+				<spot x="631.1216" y="237.03477" z="458.03638" h="45"/>
+				<spot x="615.2859" y="297.12897" z="458.06958" h="37"/>
+				<spot x="614.5824" y="364.59616" z="463.2194" h="27"/>
+				<spot x="624.577" y="409.7883" z="469.37436" h="24"/>
+				<spot x="641.79865" y="467.20456" z="478.59323" h="25"/>
+				<spot x="647.9909" y="516.1224" z="485.67224" h="29"/>
+				<spot x="644.76825" y="579.9623" z="494.01758" h="32"/>
+				<spot x="622.29926" y="646.8496" z="501.26706" h="39"/>
+				<spot x="589.36127" y="709.03723" z="507.19852" h="39"/>
+				<spot x="570.4509" y="756.5715" z="513.0071" h="32"/>
+				<spot x="566.72473" y="836.411" z="524.05347" h="29"/>
+				<spot x="580.21747" y="897.6834" z="532.66095" h="17"/>
+				<spot x="631.8189" y="955.6284" z="546.2272" h="13"/>
+				<spot x="715.98505" y="983.0414" z="556.78503" h="119"/>
+				<spot x="815.99896" y="972.1968" z="557.36206" h="116"/>
+				<spot x="905.4839" y="961.3464" z="554.6907" h="116"/>
+				<spot x="963.22394" y="912.09485" z="540.4133" h="102"/>
+				<spot x="989.64844" y="865.2694" z="528.0422" h="97"/>
+				<spot x="1011.4479" y="801.34235" z="511.0163" h="92"/>
+				<spot x="1008.65234" y="748.79266" z="496.8367" h="81"/>
+				<spot x="974.5741" y="684.74023" z="476.0634" h="79"/>
+				<spot x="937.7988" y="638.3718" z="458.18542" h="72"/>
+				<spot x="901.53436" y="599.74005" z="438.0681" h="89"/>
+				<spot x="918.6796" y="527.709" z="410.09436" h="99"/>
+				<spot x="945.82947" y="478.692" z="380.57352" h="99"/>
+				<spot x="973.2199" y="416.16034" z="380.3131" h="109"/>
+				<spot x="1055.5564" y="404.68726" z="373.42813" h="10"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<custom_event event_id="5003" world_id="220010000" instance_type="TVT" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Mix Fight 3" announce="Запущен ивент: Mix Fight 3" dialog="Карта: Исхальген. В этой локации ваша группа из 3 человек будет сражаться против вражеских групп. Преместиться?"/>
+			<description language="ENGLISH" name="Mix Fight 3" announce="Event started: Mix Fight 3" dialog="Map: Ishalgen. In this location, your group of 3 people will fight against enemy groups. Prestitious?"/>
+			<description language="CHINA" name="Mix Fight 3" announce="打开通往Mix Fight 3位置的门户" dialog="在这个位置，您的3个人组成的团体将与敌人的团体作战。放纵？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290925" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290925" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 15,18 ? * *" duration="55" schedule_type="RANDOM_MIX_3x3"/>
+		</schedule_group>
+		<registration_properties entry_type="MIX_FIGHT" players_required="3" teams_required="1" max_players_required="false" remove_group="false" start_delay="0" no_same_classes="true" no_same_classes_custom="false" spawn_personal_registrator="false" spawn_common_registrator="true" unique_classes="GLADIATOR,TEMPLAR"/>
+		<entry_points>
+            <point x="816.54364" y="1748.9219" z="263.2119" h="5"/>
+            <point x="935.7485" y="1589.9948" z="282.2974" h="34"/>
+            <point x="973.2743" y="1776.0555" z="260.5" h="93"/>
+            <point x="1099.6173" y="1714.1715" z="267.625" h="39"/>
+            <point x="1019.4762" y="1636.4498" z="257.0969" h="46"/>
+            <point x="1099.208" y="1815.0072" z="267.5016" h="65"/>
+            <point x="1037.1715" y="1867.2059" z="255.625" h="55"/>
+            <point x="947.14453" y="1856.8168" z="254.06073" h="14"/>
+            <point x="963.8324" y="1910.2423" z="256.30396" h="51"/>
+            <point x="898.6095" y="1919.4133" z="255.00406" h="2"/>
+            <point x="952.29877" y="1959.9357" z="259.68503" h="56"/>
+            <point x="822.97705" y="1951.6454" z="262.90002" h="20"/>
+            <point x="880.50385" y="2029.3203" z="262.42603" h="95"/>
+            <point x="950.1566" y="2034.4575" z="254.67252" h="10"/>
+            <point x="1015.0719" y="2081.6743" z="252.80801" h="27"/>
+            <point x="1084.334" y="2055.9944" z="253.125" h="27"/>
+            <point x="1061.7078" y="2129.1936" z="254.51627" h="23"/>
+            <point x="1130.9818" y="2114.9885" z="251.0" h="36"/>
+            <point x="1206.5046" y="2138.1794" z="262.40442" h="47"/>
+            <point x="1175.2273" y="2190.9062" z="256.04828" h="52"/>
+            <point x="1145.2024" y="2270.361" z="259.27057" h="72"/>
+            <point x="1095.542" y="2204.9163" z="251.875" h="88"/>
+            <point x="1004.2436" y="2181.997" z="252.53027" h="117"/>
+            <point x="917.3735" y="2145.0771" z="256.44443" h="13"/>
+            <point x="927.9528" y="2221.5562" z="259.00296" h="76"/>
+            <point x="962.4982" y="2283.48" z="265.03342" h="79"/>
+            <point x="842.4809" y="2216.047" z="266.53006" h="4"/>
+            <point x="1030.279" y="1738.7252" z="258.0" h="64"/>
+            <point x="889.8577" y="1678.2758" z="268.13388" h="4"/>
+		</entry_points>
+		<spawns>
+			<spawn npc_id="283803" respawn_time="295">
+				<spot x="815.3999" y="2185.4993" z="261.09357" h="77"/>
+				<spot x="802.9174" y="2201.3594" z="263.29562" h="9"/>
+			</spawn>
+			<!--Барьеры запрета-->
+			<spawn npc_id="701000" respawn_time="1">
+				<spot x="892.1454" y="1568.9359" z="281.5" h="60"/>
+				<spot x="735.93616" y="1758.3159" z="257.0935" h="66"/>
+				<spot x="794.6241" y="2178.5833" z="258.91144" h="68"/>
+			</spawn>
+			<spawn npc_id="283803" respawn_time="1">
+				<spot x="783.0761" y="2178.4385" z="258.02448" h="6"/>
+				<spot x="785.8725" y="2171.9958" z="257.85907" h="13"/>
+				<spot x="789.9912" y="2164.8086" z="258.72174" h="10"/>
+				<spot x="882.51404" y="1574.2526" z="281.625" h="3"/>
+				<spot x="884.0164" y="1563.8331" z="281.91776" h="2"/>
+				<spot x="883.06714" y="1552.987" z="287.01147" h="2"/>
+				<spot x="719.3715" y="1766.0135" z="258.62753" h="4"/>
+				<spot x="721.95966" y="1757.033" z="257.75" h="4"/>
+				<spot x="726.6493" y="1748.6335" z="258.63123" h="8"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<custom_event event_id="5100" world_id="210070000" instance_type="TVT" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Mix Fight 6" announce="Запущен ивент: Mix Fight 6" dialog="Карта: Сигния. В этой локации ваша группа из 6 человек будет сражаться против вражеских групп. Преместиться?"/>
+			<description language="ENGLISH" name="Mix Fight 6" announce="Event started: Mix Fight 6" dialog="Map: Cegnea. In this location, your group of 6 people will fight against enemy groups. Prestitious?"/>
+			<description language="CHINA" name="Mix Fight 6" announce="打开通往Mix Fight 6位置的门户" dialog="在这个位置，您的6个人组成的团体将与敌人的团体作战。放纵？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290926" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290926" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 15,18 ? * *" duration="55" schedule_type="RANDOM_MIX_3x3"/>
+		</schedule_group>
+		<registration_properties entry_type="MIX_FIGHT" players_required="6" teams_required="1" max_players_required="false" remove_group="false" start_delay="0" no_same_classes="false" spawn_personal_registrator="false" spawn_common_registrator="true" unique_classes="GLADIATOR,TEMPLAR"/>
+		<entry_points>
+            <point x="546.455" y="1381.0667" z="459.4701" h="14"/>
+            <point x="601.03687" y="1458.0474" z="455.3763" h="51"/>
+            <point x="696.03845" y="1570.8835" z="450.76468" h="51"/>
+            <point x="533.8842" y="1517.4691" z="460.9409" h="112"/>
+            <point x="557.5101" y="1608.8951" z="459.8803" h="48"/>
+            <point x="605.62244" y="1695.9153" z="458.263" h="79"/>
+            <point x="649.16" y="1762.4268" z="458.15167" h="69"/>
+            <point x="598.99927" y="1816.9548" z="457.86658" h="79"/>
+            <point x="568.90295" y="1773.0872" z="458.81857" h="95"/>
+            <point x="489.45447" y="1764.639" z="459.2159" h="66"/>
+            <point x="409.59247" y="1828.8994" z="463.4312" h="73"/>
+            <point x="331.4617" y="1804.5823" z="458.24725" h="106"/>
+            <point x="286.18643" y="1739.1603" z="457.8025" h="115"/>
+            <point x="370.14746" y="1734.5945" z="459.94412" h="109"/>
+            <point x="426.40387" y="1656.0759" z="455.1447" h="85"/>
+            <point x="316.12387" y="1613.4519" z="457.74225" h="117"/>
+            <point x="371.14157" y="1589.9572" z="457.88037" h="82"/>
+            <point x="292.9033" y="1512.7432" z="460.56854" h="4"/>
+            <point x="410.0306" y="1497.1152" z="456.4856" h="117"/>
+            <point x="264.39215" y="1340.9338" z="463.25797" h="25"/>
+            <point x="384.21805" y="1423.3231" z="460.0" h="93"/>
+            <point x="106.325325" y="1455.9208" z="491.8714" h="103"/>
+		</entry_points>
+		<spawns>
+			<spawn npc_id="283803" respawn_time="295">
+				<spot x="519.2164" y="1132.2595" z="478.2443" h="26"/>
+				<spot x="505.79535" y="1134.3503" z="478.1597" h="59"/>
+				<spot x="543.40137" y="1147.0604" z="487.03003" h="31"/>
+				<spot x="474.69617" y="1155.2549" z="487.03003" h="21"/>
+				<spot x="976.236" y="1647.7401" z="477.48526" h="60"/>
+				<spot x="977.4862" y="1660.8776" z="477.67984" h="58"/>
+				<spot x="994.3915" y="1605.0029" z="479.82257" h="64"/>
+			</spawn>
+		<!--Барьеры запрета-->
+			<spawn npc_id="701000" respawn_time="1">
+				<spot x="513.6185" y="1147.7693" z="477.8121" h="28"/>
+				<spot x="668.1233" y="1210.0056" z="482.76508" h="53"/>
+				<spot x="961.08307" y="1655.343" z="477.65164" h="118"/>
+			</spawn>
+		<!--Иконки запрета-->
+			<spawn npc_id="702618" respawn_time="1">
+				<spot x="196.3915" y="1129.97" z="777.1053" h="2"/>
+				<spot x="267.73016" y="1137.3997" z="777.1177" h="119"/>
+				<spot x="439.33817" y="1142.3337" z="792.164" h="1"/>
+				<spot x="604.89886" y="1134.8844" z="803.71857" h="1"/>
+				<spot x="765.5597" y="1139.594" z="814.7516" h="1"/>
+				<spot x="848.82935" y="1170.0454" z="820.9639" h="14"/>
+				<spot x="926.6894" y="1257.6675" z="829.01086" h="16"/>
+				<spot x="1020.771" y="1365.2556" z="838.8203" h="16"/>
+				<spot x="1072.3807" y="1472.1737" z="847.1488" h="20"/>
+				<spot x="1111.8579" y="1562.4987" z="854.0393" h="30"/>
+				<spot x="1105.7152" y="1664.2792" z="861.01447" h="23"/>
+				<spot x="1120.5497" y="1777.0223" z="868.87695" h="33"/>
+				<spot x="1131.3805" y="1881.9287" z="877.1555" h="33"/>
+				<spot x="1092.6178" y="1974.6279" z="884.1026" h="39"/>
+				<spot x="1040.6519" y="2073.4993" z="891.76886" h="39"/>
+				<spot x="992.17914" y="2165.7249" z="898.92004" h="39"/>
+				<spot x="935.20825" y="2232.9355" z="905.10004" h="49"/>
+				<spot x="832.87775" y="2258.825" z="912.5841" h="62"/>
+				<spot x="688.0266" y="2272.7563" z="900.95575" h="60"/>
+				<spot x="542.1374" y="2282.5613" z="870.28705" h="56"/>
+				<spot x="387.03168" y="2269.741" z="837.5747" h="58"/>
+				<spot x="236.27707" y="2266.4258" z="805.90875" h="62"/>
+				<spot x="147.81631" y="2203.9045" z="782.1564" h="78"/>
+				<spot x="108.8688" y="2104.029" z="759.30365" h="88"/>
+				<spot x="94.25934" y="2002.058" z="737.7322" h="89"/>
+				<spot x="95.439735" y="1895.6996" z="715.46094" h="87"/>
+				<spot x="80.80883" y="1769.447" z="688.96326" h="87"/>
+				<spot x="65.88955" y="1643.2648" z="708.5463" h="88"/>
+				<spot x="69.698" y="1504.1179" z="725.7118" h="90"/>
+				<spot x="78.63292" y="1367.5288" z="748.6108" h="91"/>
+				<spot x="94.29221" y="1230.9724" z="759.08215" h="94"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<custom_event event_id="5101" world_id="210060000" instance_type="TVT" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Mix Fight 6" announce="Запущен ивент: Mix Fight 6" dialog="Карта: Теобомос. В этой локации ваша группа из 6 человек будет сражаться против вражеских групп. Преместиться?"/>
+			<description language="ENGLISH" name="Mix Fight 6" announce="Event started: Mix Fight 6" dialog="Map: Theobomos. In this location, your group of 6 people will fight against enemy groups. Prestitious?"/>
+			<description language="CHINA" name="Mix Fight 6" announce="打开通往Mix Fight 6位置的门户" dialog="在这个位置，您的6个人组成的团体将与敌人的团体作战。放纵？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290926" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290926" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 15,18 ? * *" duration="55" schedule_type="RANDOM_MIX_3x3"/>
+		</schedule_group>
+		<registration_properties entry_type="MIX_FIGHT" players_required="6" teams_required="1" max_players_required="false" remove_group="false" start_delay="0" no_same_classes="false" spawn_personal_registrator="false" spawn_common_registrator="true" unique_classes="GLADIATOR,TEMPLAR"/>
+		<entry_points>
+            <point x="2975.0527" y="196.37889" z="171.21582" h="104"/>
+            <point x="2863.7163" y="181.83577" z="185.67352" h="42"/>
+            <point x="2868.8455" y="337.13916" z="190.37404" h="102"/>
+            <point x="2723.752" y="423.82687" z="191.5" h="12"/>
+            <point x="2655.2654" y="390.79056" z="193.15118" h="93"/>
+            <point x="2521.5356" y="517.4081" z="167.35994" h="34"/>
+            <point x="2412.0017" y="472.8062" z="164.07666" h="89"/>
+            <point x="2388.2004" y="543.0375" z="174.88753" h="60"/>
+            <point x="2245.1294" y="562.64124" z="143.84448" h="106"/>
+            <point x="2146.2222" y="565.1866" z="163.125" h="115"/>
+            <point x="2119.2793" y="452.34485" z="165.5" h="18"/>
+            <point x="2200.952" y="346.4802" z="207.61143" h="17"/>
+            <point x="2248.6057" y="229.16917" z="216.75" h="65"/>
+            <point x="2313.7673" y="93.004944" z="231.38954" h="17"/>
+            <point x="2334.4373" y="231.49403" z="203.37929" h="38"/>
+            <point x="2457.9343" y="259.41348" z="164.9311" h="23"/>
+            <point x="2571.489" y="326.68896" z="160.32776" h="31"/>
+            <point x="2593.688" y="166.04898" z="230.3165" h="71"/>
+            <point x="2729.64" y="200.19128" z="217.61304" h="65"/>
+            <point x="2352.4998" y="689.7202" z="143.15623" h="10"/>
+            <point x="2438.6648" y="773.3896" z="188.375" h="41"/>
+            <point x="2912.3328" y="1113.15" z="112.75" h="102"/>
+            <point x="2847.9165" y="1026.7223" z="91.71907" h="43"/>
+            <point x="2686.7146" y="1036.1458" z="84.455215" h="110"/>
+            <point x="2595.3057" y="936.2677" z="99.97603" h="6"/>
+            <point x="2721.5818" y="912.0292" z="120.51504" h="12"/>
+            <point x="2681.412" y="846.07184" z="138.53372" h="41"/>
+            <point x="2637.5771" y="693.4676" z="173.61382" h="10"/>
+            <point x="2750.154" y="608.14606" z="167.2221" h="109"/>
+            <point x="2887.1897" y="582.3843" z="149.72133" h="33"/>
+            <point x="2964.4524" y="716.98236" z="108.76417" h="33"/>
+            <point x="2840.38" y="770.8463" z="98.13041" h="77"/>
+            <point x="2930.2236" y="881.289" z="90.84454" h="54"/>
+            <point x="2871.7773" y="940.62994" z="97.9524" h="84"/>
+		</entry_points>
+		<spawns>
+			<!--Барьеры запрета-->
+			<spawn npc_id="701000" respawn_time="1">
+				<spot x="2126.659" y="156.66472" z="209.54723" h="72"/>
+				<spot x="2515.1453" y="1164.5326" z="70.001" h="33"/>
+				<spot x="2548.4922" y="1173.5814" z="70.001" h="34"/>
+				<spot x="2584.376" y="1188.3014" z="70.001" h="38"/>
+				<spot x="2523.5305" y="1166.604" z="70.001" h="32"/>
+				<spot x="2607.2893" y="1204.5286" z="70.001" h="37"/>
+				<spot x="2650.1638" y="1218.1882" z="70.001" h="35"/>
+				<spot x="2690.6157" y="1228.7977" z="70.001" h="34"/>
+				<spot x="2728.7175" y="1238.2039" z="70.001" h="31"/>
+				<spot x="2767.9204" y="1245.4363" z="70.001" h="38"/>
+				<spot x="2811.8079" y="1262.5896" z="70.001" h="37"/>
+				<spot x="2849.7864" y="1277.3237" z="70.001" h="37"/>
+				<spot x="2888.2537" y="1291.9382" z="70.001" h="37"/>
+				<spot x="2929.9163" y="1310.4249" z="70.001" h="36"/>
+				<spot x="2967.6963" y="1323.8916" z="70.001" h="36"/>
+			</spawn>
+			<spawn npc_id="283803" respawn_time="1">
+				<spot x="2119.5544" y="155.24916" z="209.02672" h="11"/>
+				<spot x="2121.959" y="151.84883" z="208.83018" h="11"/>
+				<spot x="2967.1824" y="1334.0558" z="71.85903" h="90"/>
+				<spot x="2952.9543" y="1328.155" z="72.776596" h="87"/>
+				<spot x="2934.4966" y="1322.5306" z="72.62074" h="90"/>
+				<spot x="2911.7805" y="1313.0667" z="70.54462" h="95"/>
+				<spot x="2895.4058" y="1305.3414" z="69.72492" h="92"/>
+				<spot x="2873.738" y="1295.9263" z="68.37706" h="99"/>
+				<spot x="2881.575" y="1314.9192" z="65.88942" h="92"/>
+				<spot x="2903.3606" y="1326.1632" z="68.23471" h="88"/>
+				<spot x="2925.8916" y="1336.3788" z="70.0641" h="102"/>
+				<spot x="2946.9639" y="1351.9758" z="68.50151" h="102"/>
+				<spot x="2864.0132" y="1309.7404" z="66.157455" h="96"/>
+				<spot x="2860.6995" y="1296.9259" z="67.49511" h="93"/>
+				<spot x="2845.7026" y="1302.2625" z="66.75218" h="95"/>
+				<spot x="2837.1377" y="1287.1195" z="69.22012" h="89"/>
+				<spot x="2820.6553" y="1290.6254" z="68.09366" h="107"/>
+				<spot x="2811.0786" y="1276.8958" z="71.093475" h="96"/>
+				<spot x="2799.813" y="1284.7837" z="68.11841" h="96"/>
+				<spot x="2791.2783" y="1271.6782" z="71.975555" h="94"/>
+				<spot x="2778.8972" y="1277.9087" z="70.16638" h="99"/>
+				<spot x="2771.6482" y="1262.637" z="75.84076" h="102"/>
+				<spot x="2758.041" y="1270.1267" z="73.46832" h="96"/>
+				<spot x="2751.2954" y="1257.7866" z="76.02667" h="88"/>
+				<spot x="2736.4167" y="1263.5615" z="76.03012" h="103"/>
+				<spot x="2739.0657" y="1250.8348" z="77.38122" h="104"/>
+				<spot x="2722.648" y="1256.8542" z="78.562225" h="98"/>
+				<spot x="2716.1726" y="1247.138" z="80.1573" h="98"/>
+				<spot x="2699.925" y="1255.1398" z="82.00127" h="96"/>
+				<spot x="2690.899" y="1246.7269" z="84.854836" h="94"/>
+				<spot x="2679.5376" y="1253.2788" z="87.506775" h="94"/>
+				<spot x="2674.2017" y="1262.6462" z="87.87758" h="91"/>
+				<spot x="2666.0002" y="1253.6957" z="89.230965" h="88"/>
+				<spot x="2657.5505" y="1262.0287" z="89.996414" h="91"/>
+				<spot x="2652.915" y="1254.1825" z="90.193596" h="93"/>
+				<spot x="2640.572" y="1260.2025" z="90.53575" h="97"/>
+				<spot x="2639.4236" y="1244.5349" z="88.31946" h="97"/>
+				<spot x="2628.544" y="1254.9067" z="91.55667" h="97"/>
+				<spot x="2626.7178" y="1240.0348" z="89.66463" h="97"/>
+				<spot x="2613.5164" y="1246.0853" z="92.185455" h="101"/>
+				<spot x="2611.56" y="1232.5106" z="91.39632" h="98"/>
+				<spot x="2601.3015" y="1237.2373" z="93.63097" h="102"/>
+				<spot x="2597.9678" y="1229.7938" z="94.00806" h="100"/>
+				<spot x="2587.013" y="1233.3809" z="96.185074" h="100"/>
+				<spot x="2585.6946" y="1222.156" z="96.68227" h="102"/>
+				<spot x="2575.0522" y="1220.8663" z="98.927704" h="113"/>
+				<spot x="2577.5793" y="1211.8124" z="98.74189" h="113"/>
+				<spot x="2565.7952" y="1212.5343" z="101.25501" h="104"/>
+				<spot x="2562.5952" y="1204.5417" z="102.44234" h="96"/>
+				<spot x="2548.2869" y="1209.2922" z="105.84752" h="104"/>
+				<spot x="2543.0479" y="1200.9152" z="108.24035" h="97"/>
+				<spot x="2533.296" y="1208.6775" z="110.92935" h="98"/>
+				<spot x="2530.9736" y="1195.67" z="113.32505" h="97"/>
+				<spot x="2518.6465" y="1203.0312" z="118.77759" h="97"/>
+				<spot x="2517.9426" y="1188.454" z="120.37173" h="96"/>
+				<spot x="2505.2788" y="1192.6769" z="124.21983" h="102"/>
+				<spot x="2507.231" y="1178.1189" z="123.34613" h="102"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<custom_event event_id="5102" world_id="600090000" instance_type="TVT" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Mix Fight 6" announce="Запущен ивент: Mix Fight 6" dialog="Карта: Кальдор. В этой локации ваша группа из 6 человек будет сражаться против вражеских групп. Преместиться?"/>
+			<description language="ENGLISH" name="Mix Fight 6" announce="Event started: Mix Fight 6" dialog="Map: Kaldor. In this location, your group of 6 people will fight against enemy groups. Prestitious?"/>
+			<description language="CHINA" name="Mix Fight 6" announce="打开通往Mix Fight 6位置的门户" dialog="在这个位置，您的6个人组成的团体将与敌人的团体作战。放纵？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290926" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290926" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 15,18 ? * *" duration="55" schedule_type="RANDOM_MIX_3x3"/>
+		</schedule_group>
+		<registration_properties entry_type="MIX_FIGHT" players_required="6" teams_required="1" max_players_required="false" remove_group="false" start_delay="0" no_same_classes="false" spawn_personal_registrator="false" spawn_common_registrator="true" unique_classes="GLADIATOR,TEMPLAR"/>
+		<entry_points>
+            <point x="1171.6857" y="373.7981" z="128.26262" h="100"/>
+            <point x="1221.0095" y="265.4238" z="132.6622" h="61"/>
+            <point x="1129.628" y="244.70953" z="133.125" h="27"/>
+            <point x="1105.6312" y="359.47842" z="133.0" h="92"/>
+            <point x="1027.1337" y="286.73672" z="149.875" h="19"/>
+            <point x="970.9598" y="359.02097" z="145.99617" h="63"/>
+            <point x="918.57495" y="262.76587" z="141.625" h="20"/>
+            <point x="864.1732" y="334.31702" z="141.94272" h="42"/>
+            <point x="856.4455" y="259.97296" z="142.38205" h="26"/>
+            <point x="787.3793" y="322.26184" z="142.98958" h="29"/>
+            <point x="786.97156" y="281.77063" z="143.28358" h="23"/>
+            <point x="693.3284" y="281.3685" z="142.03761" h="24"/>
+            <point x="751.7679" y="408.39093" z="142.02356" h="25"/>
+            <point x="848.0865" y="448.83456" z="145.48473" h="50"/>
+            <point x="787.2505" y="512.1933" z="143.625" h="28"/>
+            <point x="777.81775" y="652.1097" z="162.7117" h="23"/>
+            <point x="724.1433" y="713.45795" z="170.67484" h="28"/>
+            <point x="638.20966" y="768.1329" z="167.33557" h="23"/>
+            <point x="685.8414" y="856.9687" z="171.22675" h="3"/>
+            <point x="771.4692" y="837.5597" z="163.875" h="93"/>
+            <point x="805.65454" y="747.59296" z="164.41368" h="111"/>
+            <point x="917.5096" y="766.03564" z="177.75017" h="57"/>
+            <point x="869.0851" y="850.9031" z="168.13489" h="75"/>
+		</entry_points>
+		<spawns>
+			<!--Барьеры запрета-->
+			<spawn npc_id="283803" respawn_time="295">
+				<spot x="640.6297" y="221.22522" z="140.76411" h="4"/>
+				<spot x="755.64197" y="938.2819" z="157.55786" h="95"/>
+				<spot x="732.2013" y="940.296" z="157.71225" h="89"/>
+				<spot x="940.48944" y="868.58685" z="171.375" h="64"/>
+				<spot x="946.0575" y="856.3236" z="171.95955" h="65"/>
+				<spot x="975.8854" y="807.8225" z="161.16887" h="87"/>
+				<spot x="984.6478" y="763.0926" z="182.375" h="62"/>
+				<spot x="986.08716" y="747.45685" z="182.63144" h="61"/>
+				<spot x="597.99" y="851.4933" z="168.53021" h="105"/>
+				<spot x="608.8399" y="869.5457" z="170.83601" h="108"/>
+				<spot x="608.9116" y="745.1161" z="164.86156" h="11"/>
+				<spot x="622.7708" y="723.5974" z="164.6927" h="92"/>
+			</spawn>
+			<spawn npc_id="701000" respawn_time="1">
+				<spot x="612.0005" y="855.01526" z="171.375" h="50"/>
+				<spot x="627.49274" y="737.24976" z="166.2036" h="69"/>
+				<spot x="744.1302" y="946.51294" z="156.10107" h="30"/>
+				<spot x="742.557" y="923.26746" z="157.25" h="29"/>
+				<spot x="927.8632" y="857.85913" z="172.00854" h="7"/>
+				<spot x="1272.7191" y="847.6202" z="158.36467" h="24"/>
+				<spot x="1192.0406" y="882.06744" z="163.5086" h="30"/>
+				<spot x="971.5976" y="753.1556" z="182.5057" h="2"/>
+			</spawn>
+		<!--Иконки запрета-->
+			<spawn npc_id="702618" respawn_time="1">
+				<spot x="1126.743" y="444.63928" z="239.08246" h="2"/>
+				<spot x="1210.8755" y="429.08322" z="235.53351" h="116"/>
+				<spot x="1273.1587" y="387.2474" z="268.92737" h="106"/>
+				<spot x="1281.0394" y="329.00577" z="299.18338" h="87"/>
+				<spot x="1277.4148" y="262.72025" z="324.07114" h="89"/>
+				<spot x="1258.6604" y="194.38795" z="343.03674" h="83"/>
+				<spot x="1202.0692" y="159.4654" z="361.43713" h="65"/>
+				<spot x="1123.6682" y="184.37436" z="381.80566" h="61"/>
+				<spot x="1017.5488" y="181.19977" z="401.86823" h="56"/>
+				<spot x="910.07495" y="188.34573" z="427.12793" h="58"/>
+				<spot x="803.2367" y="197.54974" z="450.10233" h="58"/>
+				<spot x="705.34644" y="209.88533" z="454.96582" h="56"/>
+				<spot x="631.1216" y="237.03477" z="458.03638" h="45"/>
+				<spot x="615.2859" y="297.12897" z="458.06958" h="37"/>
+				<spot x="614.5824" y="364.59616" z="463.2194" h="27"/>
+				<spot x="624.577" y="409.7883" z="469.37436" h="24"/>
+				<spot x="641.79865" y="467.20456" z="478.59323" h="25"/>
+				<spot x="647.9909" y="516.1224" z="485.67224" h="29"/>
+				<spot x="644.76825" y="579.9623" z="494.01758" h="32"/>
+				<spot x="622.29926" y="646.8496" z="501.26706" h="39"/>
+				<spot x="589.36127" y="709.03723" z="507.19852" h="39"/>
+				<spot x="570.4509" y="756.5715" z="513.0071" h="32"/>
+				<spot x="566.72473" y="836.411" z="524.05347" h="29"/>
+				<spot x="580.21747" y="897.6834" z="532.66095" h="17"/>
+				<spot x="631.8189" y="955.6284" z="546.2272" h="13"/>
+				<spot x="715.98505" y="983.0414" z="556.78503" h="119"/>
+				<spot x="815.99896" y="972.1968" z="557.36206" h="116"/>
+				<spot x="905.4839" y="961.3464" z="554.6907" h="116"/>
+				<spot x="963.22394" y="912.09485" z="540.4133" h="102"/>
+				<spot x="989.64844" y="865.2694" z="528.0422" h="97"/>
+				<spot x="1011.4479" y="801.34235" z="511.0163" h="92"/>
+				<spot x="1008.65234" y="748.79266" z="496.8367" h="81"/>
+				<spot x="974.5741" y="684.74023" z="476.0634" h="79"/>
+				<spot x="937.7988" y="638.3718" z="458.18542" h="72"/>
+				<spot x="901.53436" y="599.74005" z="438.0681" h="89"/>
+				<spot x="918.6796" y="527.709" z="410.09436" h="99"/>
+				<spot x="945.82947" y="478.692" z="380.57352" h="99"/>
+				<spot x="973.2199" y="416.16034" z="380.3131" h="109"/>
+				<spot x="1055.5564" y="404.68726" z="373.42813" h="10"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<custom_event event_id="5103" world_id="220010000" instance_type="TVT" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Mix Fight 6" announce="Запущен ивент: Mix Fight 6" dialog="Карта: Исхальген. В этой локации ваша группа из 6 человек будет сражаться против вражеских групп. Преместиться?"/>
+			<description language="ENGLISH" name="Mix Fight 6" announce="Event started: Mix Fight 6" dialog="Map: Ishalgen. In this location, your group of 6 people will fight against enemy groups. Prestitious?"/>
+			<description language="CHINA" name="Mix Fight 6" announce="打开通往Mix Fight 6位置的门户" dialog="在这个位置，您的6个人组成的团体将与敌人的团体作战。放纵？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290926" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290926" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 15,18 ? * *" duration="55" schedule_type="RANDOM_MIX_3x3"/>
+		</schedule_group>
+		<registration_properties entry_type="MIX_FIGHT" players_required="6" teams_required="1" max_players_required="false" remove_group="false" start_delay="0" no_same_classes="false" spawn_personal_registrator="false" spawn_common_registrator="true" unique_classes="GLADIATOR,TEMPLAR"/>
+		<entry_points>
+            <point x="816.54364" y="1748.9219" z="263.2119" h="5"/>
+            <point x="935.7485" y="1589.9948" z="282.2974" h="34"/>
+            <point x="973.2743" y="1776.0555" z="260.5" h="93"/>
+            <point x="1099.6173" y="1714.1715" z="267.625" h="39"/>
+            <point x="1019.4762" y="1636.4498" z="257.0969" h="46"/>
+            <point x="1099.208" y="1815.0072" z="267.5016" h="65"/>
+            <point x="1037.1715" y="1867.2059" z="255.625" h="55"/>
+            <point x="947.14453" y="1856.8168" z="254.06073" h="14"/>
+            <point x="963.8324" y="1910.2423" z="256.30396" h="51"/>
+            <point x="898.6095" y="1919.4133" z="255.00406" h="2"/>
+            <point x="952.29877" y="1959.9357" z="259.68503" h="56"/>
+            <point x="822.97705" y="1951.6454" z="262.90002" h="20"/>
+            <point x="880.50385" y="2029.3203" z="262.42603" h="95"/>
+            <point x="950.1566" y="2034.4575" z="254.67252" h="10"/>
+            <point x="1015.0719" y="2081.6743" z="252.80801" h="27"/>
+            <point x="1084.334" y="2055.9944" z="253.125" h="27"/>
+            <point x="1061.7078" y="2129.1936" z="254.51627" h="23"/>
+            <point x="1130.9818" y="2114.9885" z="251.0" h="36"/>
+            <point x="1206.5046" y="2138.1794" z="262.40442" h="47"/>
+            <point x="1175.2273" y="2190.9062" z="256.04828" h="52"/>
+            <point x="1145.2024" y="2270.361" z="259.27057" h="72"/>
+            <point x="1095.542" y="2204.9163" z="251.875" h="88"/>
+            <point x="1004.2436" y="2181.997" z="252.53027" h="117"/>
+            <point x="917.3735" y="2145.0771" z="256.44443" h="13"/>
+            <point x="927.9528" y="2221.5562" z="259.00296" h="76"/>
+            <point x="962.4982" y="2283.48" z="265.03342" h="79"/>
+            <point x="842.4809" y="2216.047" z="266.53006" h="4"/>
+            <point x="1030.279" y="1738.7252" z="258.0" h="64"/>
+            <point x="889.8577" y="1678.2758" z="268.13388" h="4"/>
+		</entry_points>
+		<spawns>
+			<!--Барьеры запрета-->
+			<spawn npc_id="701000" respawn_time="1">
+				<spot x="892.1454" y="1568.9359" z="281.5" h="60"/>
+				<spot x="735.93616" y="1758.3159" z="257.0935" h="66"/>
+				<spot x="794.6241" y="2178.5833" z="258.91144" h="68"/>
+			</spawn>
+			<spawn npc_id="283803" respawn_time="1">
+				<spot x="783.0761" y="2178.4385" z="258.02448" h="6"/>
+				<spot x="785.8725" y="2171.9958" z="257.85907" h="13"/>
+				<spot x="789.9912" y="2164.8086" z="258.72174" h="10"/>
+				<spot x="882.51404" y="1574.2526" z="281.625" h="3"/>
+				<spot x="884.0164" y="1563.8331" z="281.91776" h="2"/>
+				<spot x="883.06714" y="1552.987" z="287.01147" h="2"/>
+				<spot x="719.3715" y="1766.0135" z="258.62753" h="4"/>
+				<spot x="721.95966" y="1757.033" z="257.75" h="4"/>
+				<spot x="726.6493" y="1748.6335" z="258.63123" h="8"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<!-- MixFight 2 -->
+	<custom_event event_id="5200" world_id="210070000" instance_type="TVT" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Mix Fight 2" announce="Запущен ивент: Mix Fight 2" dialog="Карта: Сигния. В этой локации ваша группа из 2 человек будет сражаться против вражеских групп. Преместиться?"/>
+			<description language="ENGLISH" name="Mix Fight 2" announce="Event started: Mix Fight 2" dialog="Map: Cegnea. In this location, your group of 2 people will fight against enemy groups. Prestitious?"/>
+			<description language="CHINA" name="Mix Fight 2" announce="打开通往Mix Fight 2位置的门户" dialog="在这个位置，您的2个人组成的团体将与敌人的团体作战。放纵？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290924" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290924" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 15,18 ? * *" duration="55" schedule_type="RANDOM_MIX_FIGHT_2"/>
+		</schedule_group>
+		<registration_properties entry_type="MIX_FIGHT" players_required="2" teams_required="1" max_players_required="false" remove_group="false" start_delay="0" no_same_classes="true" no_same_classes_custom="false" spawn_personal_registrator="false" spawn_common_registrator="true" unique_classes="GLADIATOR,TEMPLAR"/>
+		<entry_points>
+            <point x="546.455" y="1381.0667" z="459.4701" h="14"/>
+            <point x="601.03687" y="1458.0474" z="455.3763" h="51"/>
+            <point x="696.03845" y="1570.8835" z="450.76468" h="51"/>
+            <point x="533.8842" y="1517.4691" z="460.9409" h="112"/>
+            <point x="557.5101" y="1608.8951" z="459.8803" h="48"/>
+            <point x="605.62244" y="1695.9153" z="458.263" h="79"/>
+            <point x="649.16" y="1762.4268" z="458.15167" h="69"/>
+            <point x="598.99927" y="1816.9548" z="457.86658" h="79"/>
+            <point x="568.90295" y="1773.0872" z="458.81857" h="95"/>
+            <point x="489.45447" y="1764.639" z="459.2159" h="66"/>
+            <point x="409.59247" y="1828.8994" z="463.4312" h="73"/>
+            <point x="331.4617" y="1804.5823" z="458.24725" h="106"/>
+            <point x="286.18643" y="1739.1603" z="457.8025" h="115"/>
+            <point x="370.14746" y="1734.5945" z="459.94412" h="109"/>
+            <point x="426.40387" y="1656.0759" z="455.1447" h="85"/>
+            <point x="316.12387" y="1613.4519" z="457.74225" h="117"/>
+            <point x="371.14157" y="1589.9572" z="457.88037" h="82"/>
+            <point x="292.9033" y="1512.7432" z="460.56854" h="4"/>
+            <point x="410.0306" y="1497.1152" z="456.4856" h="117"/>
+            <point x="264.39215" y="1340.9338" z="463.25797" h="25"/>
+            <point x="384.21805" y="1423.3231" z="460.0" h="93"/>
+            <point x="106.325325" y="1455.9208" z="491.8714" h="103"/>
+		</entry_points>
+		<spawns>
+			<spawn npc_id="283803" respawn_time="295">
+				<spot x="519.2164" y="1132.2595" z="478.2443" h="26"/>
+				<spot x="505.79535" y="1134.3503" z="478.1597" h="59"/>
+				<spot x="543.40137" y="1147.0604" z="487.03003" h="31"/>
+				<spot x="474.69617" y="1155.2549" z="487.03003" h="21"/>
+				<spot x="976.236" y="1647.7401" z="477.48526" h="60"/>
+				<spot x="977.4862" y="1660.8776" z="477.67984" h="58"/>
+				<spot x="994.3915" y="1605.0029" z="479.82257" h="64"/>
+			</spawn>
+		<!--Барьеры запрета-->
+			<spawn npc_id="701000" respawn_time="1">
+				<spot x="513.6185" y="1147.7693" z="477.8121" h="28"/>
+				<spot x="668.1233" y="1210.0056" z="482.76508" h="53"/>
+				<spot x="961.08307" y="1655.343" z="477.65164" h="118"/>
+			</spawn>
+		<!--Иконки запрета-->
+			<spawn npc_id="702618" respawn_time="1">
+				<spot x="196.3915" y="1129.97" z="777.1053" h="2"/>
+				<spot x="267.73016" y="1137.3997" z="777.1177" h="119"/>
+				<spot x="439.33817" y="1142.3337" z="792.164" h="1"/>
+				<spot x="604.89886" y="1134.8844" z="803.71857" h="1"/>
+				<spot x="765.5597" y="1139.594" z="814.7516" h="1"/>
+				<spot x="848.82935" y="1170.0454" z="820.9639" h="14"/>
+				<spot x="926.6894" y="1257.6675" z="829.01086" h="16"/>
+				<spot x="1020.771" y="1365.2556" z="838.8203" h="16"/>
+				<spot x="1072.3807" y="1472.1737" z="847.1488" h="20"/>
+				<spot x="1111.8579" y="1562.4987" z="854.0393" h="30"/>
+				<spot x="1105.7152" y="1664.2792" z="861.01447" h="23"/>
+				<spot x="1120.5497" y="1777.0223" z="868.87695" h="33"/>
+				<spot x="1131.3805" y="1881.9287" z="877.1555" h="33"/>
+				<spot x="1092.6178" y="1974.6279" z="884.1026" h="39"/>
+				<spot x="1040.6519" y="2073.4993" z="891.76886" h="39"/>
+				<spot x="992.17914" y="2165.7249" z="898.92004" h="39"/>
+				<spot x="935.20825" y="2232.9355" z="905.10004" h="49"/>
+				<spot x="832.87775" y="2258.825" z="912.5841" h="62"/>
+				<spot x="688.0266" y="2272.7563" z="900.95575" h="60"/>
+				<spot x="542.1374" y="2282.5613" z="870.28705" h="56"/>
+				<spot x="387.03168" y="2269.741" z="837.5747" h="58"/>
+				<spot x="236.27707" y="2266.4258" z="805.90875" h="62"/>
+				<spot x="147.81631" y="2203.9045" z="782.1564" h="78"/>
+				<spot x="108.8688" y="2104.029" z="759.30365" h="88"/>
+				<spot x="94.25934" y="2002.058" z="737.7322" h="89"/>
+				<spot x="95.439735" y="1895.6996" z="715.46094" h="87"/>
+				<spot x="80.80883" y="1769.447" z="688.96326" h="87"/>
+				<spot x="65.88955" y="1643.2648" z="708.5463" h="88"/>
+				<spot x="69.698" y="1504.1179" z="725.7118" h="90"/>
+				<spot x="78.63292" y="1367.5288" z="748.6108" h="91"/>
+				<spot x="94.29221" y="1230.9724" z="759.08215" h="94"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<custom_event event_id="5201" world_id="210060000" instance_type="TVT" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Mix Fight 2" announce="Запущен ивент: Mix Fight 2" dialog="Карта: Теобомос. В этой локации ваша группа из 2 человек будет сражаться против вражеских групп. Преместиться?"/>
+			<description language="ENGLISH" name="Mix Fight 2" announce="Event started: Mix Fight 2" dialog="Map: Theobomos. In this location, your group of 2 people will fight against enemy groups. Prestitious?"/>
+			<description language="CHINA" name="Mix Fight 2" announce="打开通往Mix Fight 2位置的门户" dialog="在这个位置，您的2个人组成的团体将与敌人的团体作战。放纵？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290924" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290924" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 15,18 ? * *" duration="55" schedule_type="RANDOM_MIX_FIGHT_2"/>
+		</schedule_group>
+		<registration_properties entry_type="MIX_FIGHT" players_required="2" teams_required="1" max_players_required="false" remove_group="false" start_delay="0" no_same_classes="true" no_same_classes_custom="false" spawn_personal_registrator="false" spawn_common_registrator="true" unique_classes="GLADIATOR,TEMPLAR"/>
+		<entry_points>
+            <point x="2975.0527" y="196.37889" z="171.21582" h="104"/>
+            <point x="2863.7163" y="181.83577" z="185.67352" h="42"/>
+            <point x="2868.8455" y="337.13916" z="190.37404" h="102"/>
+            <point x="2723.752" y="423.82687" z="191.5" h="12"/>
+            <point x="2655.2654" y="390.79056" z="193.15118" h="93"/>
+            <point x="2521.5356" y="517.4081" z="167.35994" h="34"/>
+            <point x="2412.0017" y="472.8062" z="164.07666" h="89"/>
+            <point x="2388.2004" y="543.0375" z="174.88753" h="60"/>
+            <point x="2245.1294" y="562.64124" z="143.84448" h="106"/>
+            <point x="2146.2222" y="565.1866" z="163.125" h="115"/>
+            <point x="2119.2793" y="452.34485" z="165.5" h="18"/>
+            <point x="2200.952" y="346.4802" z="207.61143" h="17"/>
+            <point x="2248.6057" y="229.16917" z="216.75" h="65"/>
+            <point x="2313.7673" y="93.004944" z="231.38954" h="17"/>
+            <point x="2334.4373" y="231.49403" z="203.37929" h="38"/>
+            <point x="2457.9343" y="259.41348" z="164.9311" h="23"/>
+            <point x="2571.489" y="326.68896" z="160.32776" h="31"/>
+            <point x="2593.688" y="166.04898" z="230.3165" h="71"/>
+            <point x="2729.64" y="200.19128" z="217.61304" h="65"/>
+            <point x="2352.4998" y="689.7202" z="143.15623" h="10"/>
+            <point x="2438.6648" y="773.3896" z="188.375" h="41"/>
+            <point x="2912.3328" y="1113.15" z="112.75" h="102"/>
+            <point x="2847.9165" y="1026.7223" z="91.71907" h="43"/>
+            <point x="2686.7146" y="1036.1458" z="84.455215" h="110"/>
+            <point x="2595.3057" y="936.2677" z="99.97603" h="6"/>
+            <point x="2721.5818" y="912.0292" z="120.51504" h="12"/>
+            <point x="2681.412" y="846.07184" z="138.53372" h="41"/>
+            <point x="2637.5771" y="693.4676" z="173.61382" h="10"/>
+            <point x="2750.154" y="608.14606" z="167.2221" h="109"/>
+            <point x="2887.1897" y="582.3843" z="149.72133" h="33"/>
+            <point x="2964.4524" y="716.98236" z="108.76417" h="33"/>
+            <point x="2840.38" y="770.8463" z="98.13041" h="77"/>
+            <point x="2930.2236" y="881.289" z="90.84454" h="54"/>
+            <point x="2871.7773" y="940.62994" z="97.9524" h="84"/>
+		</entry_points>
+		<spawns>
+			<!--Барьеры запрета-->
+			<spawn npc_id="701000" respawn_time="1">
+				<spot x="2126.659" y="156.66472" z="209.54723" h="72"/>
+				<spot x="2515.1453" y="1164.5326" z="70.001" h="33"/>
+				<spot x="2548.4922" y="1173.5814" z="70.001" h="34"/>
+				<spot x="2584.376" y="1188.3014" z="70.001" h="38"/>
+				<spot x="2523.5305" y="1166.604" z="70.001" h="32"/>
+				<spot x="2607.2893" y="1204.5286" z="70.001" h="37"/>
+				<spot x="2650.1638" y="1218.1882" z="70.001" h="35"/>
+				<spot x="2690.6157" y="1228.7977" z="70.001" h="34"/>
+				<spot x="2728.7175" y="1238.2039" z="70.001" h="31"/>
+				<spot x="2767.9204" y="1245.4363" z="70.001" h="38"/>
+				<spot x="2811.8079" y="1262.5896" z="70.001" h="37"/>
+				<spot x="2849.7864" y="1277.3237" z="70.001" h="37"/>
+				<spot x="2888.2537" y="1291.9382" z="70.001" h="37"/>
+				<spot x="2929.9163" y="1310.4249" z="70.001" h="36"/>
+				<spot x="2967.6963" y="1323.8916" z="70.001" h="36"/>
+			</spawn>
+			<spawn npc_id="283803" respawn_time="1">
+				<spot x="2119.5544" y="155.24916" z="209.02672" h="11"/>
+				<spot x="2121.959" y="151.84883" z="208.83018" h="11"/>
+				<spot x="2967.1824" y="1334.0558" z="71.85903" h="90"/>
+				<spot x="2952.9543" y="1328.155" z="72.776596" h="87"/>
+				<spot x="2934.4966" y="1322.5306" z="72.62074" h="90"/>
+				<spot x="2911.7805" y="1313.0667" z="70.54462" h="95"/>
+				<spot x="2895.4058" y="1305.3414" z="69.72492" h="92"/>
+				<spot x="2873.738" y="1295.9263" z="68.37706" h="99"/>
+				<spot x="2881.575" y="1314.9192" z="65.88942" h="92"/>
+				<spot x="2903.3606" y="1326.1632" z="68.23471" h="88"/>
+				<spot x="2925.8916" y="1336.3788" z="70.0641" h="102"/>
+				<spot x="2946.9639" y="1351.9758" z="68.50151" h="102"/>
+				<spot x="2864.0132" y="1309.7404" z="66.157455" h="96"/>
+				<spot x="2860.6995" y="1296.9259" z="67.49511" h="93"/>
+				<spot x="2845.7026" y="1302.2625" z="66.75218" h="95"/>
+				<spot x="2837.1377" y="1287.1195" z="69.22012" h="89"/>
+				<spot x="2820.6553" y="1290.6254" z="68.09366" h="107"/>
+				<spot x="2811.0786" y="1276.8958" z="71.093475" h="96"/>
+				<spot x="2799.813" y="1284.7837" z="68.11841" h="96"/>
+				<spot x="2791.2783" y="1271.6782" z="71.975555" h="94"/>
+				<spot x="2778.8972" y="1277.9087" z="70.16638" h="99"/>
+				<spot x="2771.6482" y="1262.637" z="75.84076" h="102"/>
+				<spot x="2758.041" y="1270.1267" z="73.46832" h="96"/>
+				<spot x="2751.2954" y="1257.7866" z="76.02667" h="88"/>
+				<spot x="2736.4167" y="1263.5615" z="76.03012" h="103"/>
+				<spot x="2739.0657" y="1250.8348" z="77.38122" h="104"/>
+				<spot x="2722.648" y="1256.8542" z="78.562225" h="98"/>
+				<spot x="2716.1726" y="1247.138" z="80.1573" h="98"/>
+				<spot x="2699.925" y="1255.1398" z="82.00127" h="96"/>
+				<spot x="2690.899" y="1246.7269" z="84.854836" h="94"/>
+				<spot x="2679.5376" y="1253.2788" z="87.506775" h="94"/>
+				<spot x="2674.2017" y="1262.6462" z="87.87758" h="91"/>
+				<spot x="2666.0002" y="1253.6957" z="89.230965" h="88"/>
+				<spot x="2657.5505" y="1262.0287" z="89.996414" h="91"/>
+				<spot x="2652.915" y="1254.1825" z="90.193596" h="93"/>
+				<spot x="2640.572" y="1260.2025" z="90.53575" h="97"/>
+				<spot x="2639.4236" y="1244.5349" z="88.31946" h="97"/>
+				<spot x="2628.544" y="1254.9067" z="91.55667" h="97"/>
+				<spot x="2626.7178" y="1240.0348" z="89.66463" h="97"/>
+				<spot x="2613.5164" y="1246.0853" z="92.185455" h="101"/>
+				<spot x="2611.56" y="1232.5106" z="91.39632" h="98"/>
+				<spot x="2601.3015" y="1237.2373" z="93.63097" h="102"/>
+				<spot x="2597.9678" y="1229.7938" z="94.00806" h="100"/>
+				<spot x="2587.013" y="1233.3809" z="96.185074" h="100"/>
+				<spot x="2585.6946" y="1222.156" z="96.68227" h="102"/>
+				<spot x="2575.0522" y="1220.8663" z="98.927704" h="113"/>
+				<spot x="2577.5793" y="1211.8124" z="98.74189" h="113"/>
+				<spot x="2565.7952" y="1212.5343" z="101.25501" h="104"/>
+				<spot x="2562.5952" y="1204.5417" z="102.44234" h="96"/>
+				<spot x="2548.2869" y="1209.2922" z="105.84752" h="104"/>
+				<spot x="2543.0479" y="1200.9152" z="108.24035" h="97"/>
+				<spot x="2533.296" y="1208.6775" z="110.92935" h="98"/>
+				<spot x="2530.9736" y="1195.67" z="113.32505" h="97"/>
+				<spot x="2518.6465" y="1203.0312" z="118.77759" h="97"/>
+				<spot x="2517.9426" y="1188.454" z="120.37173" h="96"/>
+				<spot x="2505.2788" y="1192.6769" z="124.21983" h="102"/>
+				<spot x="2507.231" y="1178.1189" z="123.34613" h="102"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<custom_event event_id="5202" world_id="600090000" instance_type="TVT" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Mix Fight 2" announce="Запущен ивент: Mix Fight 2" dialog="Карта: Кальдор. В этой локации ваша группа из 2 человек будет сражаться против вражеских групп. Преместиться?"/>
+			<description language="ENGLISH" name="Mix Fight 2" announce="Event started: Mix Fight 2" dialog="Map: Kaldor. In this location, your group of 2 people will fight against enemy groups. Prestitious?"/>
+			<description language="CHINA" name="Mix Fight 2" announce="打开通往Mix Fight 2位置的门户" dialog="在这个位置，您的2个人组成的团体将与敌人的团体作战。放纵？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290924" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290924" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 15,18 ? * *" duration="55" schedule_type="RANDOM_MIX_FIGHT_2"/>
+		</schedule_group>
+		<registration_properties entry_type="MIX_FIGHT" players_required="2" teams_required="1" max_players_required="false" remove_group="false" start_delay="0" no_same_classes="true" no_same_classes_custom="false" spawn_personal_registrator="false" spawn_common_registrator="true" unique_classes="GLADIATOR,TEMPLAR"/>
+		<entry_points>
+            <point x="1171.6857" y="373.7981" z="128.26262" h="100"/>
+            <point x="1221.0095" y="265.4238" z="132.6622" h="61"/>
+            <point x="1129.628" y="244.70953" z="133.125" h="27"/>
+            <point x="1105.6312" y="359.47842" z="133.0" h="92"/>
+            <point x="1027.1337" y="286.73672" z="149.875" h="19"/>
+            <point x="970.9598" y="359.02097" z="145.99617" h="63"/>
+            <point x="918.57495" y="262.76587" z="141.625" h="20"/>
+            <point x="864.1732" y="334.31702" z="141.94272" h="42"/>
+            <point x="856.4455" y="259.97296" z="142.38205" h="26"/>
+            <point x="787.3793" y="322.26184" z="142.98958" h="29"/>
+            <point x="786.97156" y="281.77063" z="143.28358" h="23"/>
+            <point x="693.3284" y="281.3685" z="142.03761" h="24"/>
+            <point x="751.7679" y="408.39093" z="142.02356" h="25"/>
+            <point x="848.0865" y="448.83456" z="145.48473" h="50"/>
+            <point x="787.2505" y="512.1933" z="143.625" h="28"/>
+            <point x="777.81775" y="652.1097" z="162.7117" h="23"/>
+            <point x="724.1433" y="713.45795" z="170.67484" h="28"/>
+            <point x="638.20966" y="768.1329" z="167.33557" h="23"/>
+            <point x="685.8414" y="856.9687" z="171.22675" h="3"/>
+            <point x="771.4692" y="837.5597" z="163.875" h="93"/>
+            <point x="805.65454" y="747.59296" z="164.41368" h="111"/>
+            <point x="917.5096" y="766.03564" z="177.75017" h="57"/>
+            <point x="869.0851" y="850.9031" z="168.13489" h="75"/>
+		</entry_points>
+		<spawns>
+			<spawn npc_id="283803" respawn_time="295">
+				<spot x="640.6297" y="221.22522" z="140.76411" h="4"/>
+				<spot x="755.64197" y="938.2819" z="157.55786" h="95"/>
+				<spot x="732.2013" y="940.296" z="157.71225" h="89"/>
+				<spot x="940.48944" y="868.58685" z="171.375" h="64"/>
+				<spot x="946.0575" y="856.3236" z="171.95955" h="65"/>
+				<spot x="975.8854" y="807.8225" z="161.16887" h="87"/>
+				<spot x="984.6478" y="763.0926" z="182.375" h="62"/>
+				<spot x="986.08716" y="747.45685" z="182.63144" h="61"/>
+				<spot x="597.99" y="851.4933" z="168.53021" h="105"/>
+				<spot x="608.8399" y="869.5457" z="170.83601" h="108"/>
+				<spot x="608.9116" y="745.1161" z="164.86156" h="11"/>
+				<spot x="622.7708" y="723.5974" z="164.6927" h="92"/>
+			</spawn>
+		<!--Барьеры запрета-->
+			<spawn npc_id="701000" respawn_time="1">
+				<spot x="612.0005" y="855.01526" z="171.375" h="50"/>
+				<spot x="627.49274" y="737.24976" z="166.2036" h="69"/>
+				<spot x="744.1302" y="946.51294" z="156.10107" h="30"/>
+				<spot x="742.557" y="923.26746" z="157.25" h="29"/>
+				<spot x="927.8632" y="857.85913" z="172.00854" h="7"/>
+				<spot x="1272.7191" y="847.6202" z="158.36467" h="24"/>
+				<spot x="1192.0406" y="882.06744" z="163.5086" h="30"/>
+				<spot x="971.5976" y="753.1556" z="182.5057" h="2"/>
+			</spawn>
+		<!--Иконки запрета-->
+			<spawn npc_id="702618" respawn_time="1">
+				<spot x="1126.743" y="444.63928" z="239.08246" h="2"/>
+				<spot x="1210.8755" y="429.08322" z="235.53351" h="116"/>
+				<spot x="1273.1587" y="387.2474" z="268.92737" h="106"/>
+				<spot x="1281.0394" y="329.00577" z="299.18338" h="87"/>
+				<spot x="1277.4148" y="262.72025" z="324.07114" h="89"/>
+				<spot x="1258.6604" y="194.38795" z="343.03674" h="83"/>
+				<spot x="1202.0692" y="159.4654" z="361.43713" h="65"/>
+				<spot x="1123.6682" y="184.37436" z="381.80566" h="61"/>
+				<spot x="1017.5488" y="181.19977" z="401.86823" h="56"/>
+				<spot x="910.07495" y="188.34573" z="427.12793" h="58"/>
+				<spot x="803.2367" y="197.54974" z="450.10233" h="58"/>
+				<spot x="705.34644" y="209.88533" z="454.96582" h="56"/>
+				<spot x="631.1216" y="237.03477" z="458.03638" h="45"/>
+				<spot x="615.2859" y="297.12897" z="458.06958" h="37"/>
+				<spot x="614.5824" y="364.59616" z="463.2194" h="27"/>
+				<spot x="624.577" y="409.7883" z="469.37436" h="24"/>
+				<spot x="641.79865" y="467.20456" z="478.59323" h="25"/>
+				<spot x="647.9909" y="516.1224" z="485.67224" h="29"/>
+				<spot x="644.76825" y="579.9623" z="494.01758" h="32"/>
+				<spot x="622.29926" y="646.8496" z="501.26706" h="39"/>
+				<spot x="589.36127" y="709.03723" z="507.19852" h="39"/>
+				<spot x="570.4509" y="756.5715" z="513.0071" h="32"/>
+				<spot x="566.72473" y="836.411" z="524.05347" h="29"/>
+				<spot x="580.21747" y="897.6834" z="532.66095" h="17"/>
+				<spot x="631.8189" y="955.6284" z="546.2272" h="13"/>
+				<spot x="715.98505" y="983.0414" z="556.78503" h="119"/>
+				<spot x="815.99896" y="972.1968" z="557.36206" h="116"/>
+				<spot x="905.4839" y="961.3464" z="554.6907" h="116"/>
+				<spot x="963.22394" y="912.09485" z="540.4133" h="102"/>
+				<spot x="989.64844" y="865.2694" z="528.0422" h="97"/>
+				<spot x="1011.4479" y="801.34235" z="511.0163" h="92"/>
+				<spot x="1008.65234" y="748.79266" z="496.8367" h="81"/>
+				<spot x="974.5741" y="684.74023" z="476.0634" h="79"/>
+				<spot x="937.7988" y="638.3718" z="458.18542" h="72"/>
+				<spot x="901.53436" y="599.74005" z="438.0681" h="89"/>
+				<spot x="918.6796" y="527.709" z="410.09436" h="99"/>
+				<spot x="945.82947" y="478.692" z="380.57352" h="99"/>
+				<spot x="973.2199" y="416.16034" z="380.3131" h="109"/>
+				<spot x="1055.5564" y="404.68726" z="373.42813" h="10"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<custom_event event_id="5203" world_id="220010000" instance_type="TVT" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Mix Night 2" announce="Запущен ивент: Mix Night 2" dialog="Карта: Святилище Атраксы. В этой локации ваша группа из 2 человек будет сражаться против вражеских групп. Преместиться?"/>
+			<description language="ENGLISH" name="Mix Night 2" announce="Event started: Mix Night 2" dialog="Map: Transidium Annex. In this location, your group of 2 people will fight against enemy groups. Prestitious?"/>
+			<description language="CHINA" name="Mix Fight 2" announce="打开通往Mix Fight 2位置的门户" dialog="在这个位置，您的2个人组成的团体将与敌人的团体作战。放纵？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290924" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290924" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 15,18 ? * *" duration="55" schedule_type="RANDOM_MIX_FIGHT_2"/>
+		</schedule_group>
+		<registration_properties entry_type="MIX_FIGHT" players_required="2" teams_required="1" max_players_required="false" remove_group="false" start_delay="0" no_same_classes="true" no_same_classes_custom="false" spawn_personal_registrator="false" spawn_common_registrator="true" unique_classes="GLADIATOR,TEMPLAR"/>
+		<entry_points>
+            <point x="816.54364" y="1748.9219" z="263.2119" h="5"/>
+            <point x="935.7485" y="1589.9948" z="282.2974" h="34"/>
+            <point x="973.2743" y="1776.0555" z="260.5" h="93"/>
+            <point x="1099.6173" y="1714.1715" z="267.625" h="39"/>
+            <point x="1019.4762" y="1636.4498" z="257.0969" h="46"/>
+            <point x="1099.208" y="1815.0072" z="267.5016" h="65"/>
+            <point x="1037.1715" y="1867.2059" z="255.625" h="55"/>
+            <point x="947.14453" y="1856.8168" z="254.06073" h="14"/>
+            <point x="963.8324" y="1910.2423" z="256.30396" h="51"/>
+            <point x="898.6095" y="1919.4133" z="255.00406" h="2"/>
+            <point x="952.29877" y="1959.9357" z="259.68503" h="56"/>
+            <point x="822.97705" y="1951.6454" z="262.90002" h="20"/>
+            <point x="880.50385" y="2029.3203" z="262.42603" h="95"/>
+            <point x="950.1566" y="2034.4575" z="254.67252" h="10"/>
+            <point x="1015.0719" y="2081.6743" z="252.80801" h="27"/>
+            <point x="1084.334" y="2055.9944" z="253.125" h="27"/>
+            <point x="1061.7078" y="2129.1936" z="254.51627" h="23"/>
+            <point x="1130.9818" y="2114.9885" z="251.0" h="36"/>
+            <point x="1206.5046" y="2138.1794" z="262.40442" h="47"/>
+            <point x="1175.2273" y="2190.9062" z="256.04828" h="52"/>
+            <point x="1145.2024" y="2270.361" z="259.27057" h="72"/>
+            <point x="1095.542" y="2204.9163" z="251.875" h="88"/>
+            <point x="1004.2436" y="2181.997" z="252.53027" h="117"/>
+            <point x="917.3735" y="2145.0771" z="256.44443" h="13"/>
+            <point x="927.9528" y="2221.5562" z="259.00296" h="76"/>
+            <point x="962.4982" y="2283.48" z="265.03342" h="79"/>
+            <point x="842.4809" y="2216.047" z="266.53006" h="4"/>
+            <point x="1030.279" y="1738.7252" z="258.0" h="64"/>
+            <point x="889.8577" y="1678.2758" z="268.13388" h="4"/>
+		</entry_points>
+		<spawns>
+			<spawn npc_id="283803" respawn_time="295">
+				<spot x="815.3999" y="2185.4993" z="261.09357" h="77"/>
+				<spot x="802.9174" y="2201.3594" z="263.29562" h="9"/>
+			</spawn>
+		<!--Барьеры запрета-->
+			<spawn npc_id="701000" respawn_time="1">
+				<spot x="892.1454" y="1568.9359" z="281.5" h="60"/>
+				<spot x="735.93616" y="1758.3159" z="257.0935" h="66"/>
+				<spot x="794.6241" y="2178.5833" z="258.91144" h="68"/>
+			</spawn>
+			<spawn npc_id="283803" respawn_time="1">
+				<spot x="783.0761" y="2178.4385" z="258.02448" h="6"/>
+				<spot x="785.8725" y="2171.9958" z="257.85907" h="13"/>
+				<spot x="789.9912" y="2164.8086" z="258.72174" h="10"/>
+				<spot x="882.51404" y="1574.2526" z="281.625" h="3"/>
+				<spot x="884.0164" y="1563.8331" z="281.91776" h="2"/>
+				<spot x="883.06714" y="1552.987" z="287.01147" h="2"/>
+				<spot x="719.3715" y="1766.0135" z="258.62753" h="4"/>
+				<spot x="721.95966" y="1757.033" z="257.75" h="4"/>
+				<spot x="726.6493" y="1748.6335" z="258.63123" h="8"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<custom_event event_id="5300" world_id="400030000" instance_type="TVT" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Mix Night 2" announce="Запущен ивент: Mix Night 2" dialog="Карта: Святилище Атраксы. В этой локации ваша группа из 2 человек будет сражаться против вражеских групп. Преместиться?"/>
+			<description language="ENGLISH" name="Mix Night 2" announce="Event started: Mix Night 2" dialog="Map: Transidium Annex. In this location, your group of 2 people will fight against enemy groups. Prestitious?"/>
+			<description language="CHINA" name="Mix Fight 2" announce="打开通往Mix Fight 2位置的门户" dialog="在这个位置，您的2个人组成的团体将与敌人的团体作战。放纵？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290948" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290948" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 15,18 ? * *" duration="55" schedule_type="RANDOM_MIX_FIGHT_2"/>
+		</schedule_group>
+		<registration_properties entry_type="MIX_FIGHT" players_required="2" teams_required="1" max_players_required="false" remove_group="false" start_delay="0" no_same_classes="true" no_same_classes_custom="false" spawn_personal_registrator="false" spawn_common_registrator="true" unique_classes="GLADIATOR,TEMPLAR"/>
+		<entry_points>
+            <point x="509.8545" y="334.50238" z="683.0075" h="29"/>
+            <point x="336.29837" y="512.57526" z="683.0149" h="0"/>
+            <point x="507.9477" y="695.714" z="683.0075" h="89"/>
+            <point x="640.06915" y="644.30237" z="688.869" h="74"/>
+            <point x="508.00092" y="695.98956" z="683.0075" h="90"/>
+            <point x="371.5847" y="650.39026" z="688.8765" h="104"/>
+            <point x="372.75244" y="376.94534" z="688.8765" h="15"/>
+            <point x="645.44354" y="377.18616" z="688.8765" h="45"/>
+            <point x="479.57904" y="588.1072" z="677.63684" h="75"/>
+            <point x="438.08618" y="543.35974" z="677.7846" h="93"/>
+            <point x="436.53073" y="484.6611" z="677.4716" h="99"/>
+            <point x="479.3193" y="443.10965" z="677.8144" h="2"/>
+            <point x="541.968" y="439.97" z="677.2774" h="11"/>
+            <point x="581.4276" y="479.38556" z="677.79596" h="30"/>
+            <point x="582.20776" y="543.95465" z="677.3409" h="40"/>
+            <point x="541.7603" y="583.36664" z="677.7547" h="68"/>
+            <point x="540.63885" y="512.8214" z="674.97894" h="58"/>
+            <point x="478.02655" y="512.7196" z="674.9762" h="119"/>
+            <point x="509.60263" y="480.08154" z="674.9705" h="31"/>
+            <point x="509.7123" y="543.60297" z="674.9798" h="89"/>
+		</entry_points>
+	</custom_event>
+	<custom_event event_id="5301" world_id="301120000" instance_type="TVT" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Mix Night 2" announce="Запущен ивент: Mix Night 2" dialog="Карта: Святилище Атраксы. В этой локации ваша группа из 2 человек будет сражаться против вражеских групп. Преместиться?"/>
+			<description language="ENGLISH" name="Mix Night 2" announce="Event started: Mix Night 2" dialog="Map: Transidium Annex. In this location, your group of 2 people will fight against enemy groups. Prestitious?"/>
+			<description language="CHINA" name="Mix Fight 2" announce="打开通往Mix Fight 2位置的门户" dialog="在这个位置，您的2个人组成的团体将与敌人的团体作战。放纵？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290948" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290948" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 15,18 ? * *" duration="55" schedule_type="RANDOM_MIX_FIGHT_2"/>
+		</schedule_group>
+		<registration_properties entry_type="MIX_FIGHT" players_required="2" teams_required="1" max_players_required="false" remove_group="false" start_delay="0" no_same_classes="true" no_same_classes_custom="false" spawn_personal_registrator="false" spawn_common_registrator="true" unique_classes="GLADIATOR,TEMPLAR"/>
+		<entry_points>
+            <point x="1504.3425" y="1554.8828" z="610.7626" h="72"/>
+            <point x="1565.3146" y="1396.6553" z="597.0351" h="47"/>
+            <point x="1448.9026" y="1352.8654" z="604.3209" h="42"/>
+            <point x="1454.417" y="1378.522" z="604.3741" h="70"/>
+            <point x="1423.6952" y="1356.5945" z="604.3741" h="25"/>
+            <point x="1398.9536" y="1355.7598" z="598.5797" h="12"/>
+            <point x="1457.4526" y="1400.2258" z="598.5798" h="73"/>
+            <point x="1416.2191" y="1242.2034" z="586.5966" h="52"/>
+            <point x="1317.2828" y="1282.511" z="593.75" h="10"/>
+            <point x="1395.0209" y="1302.5464" z="594.48566" h="69"/>
+            <point x="1237.4418" y="1371.3743" z="611.2505" h="10"/>
+            <point x="1320.1777" y="1670.0457" z="599.01355" h="67"/>
+            <point x="1281.8837" y="1689.1499" z="593.6512" h="61"/>
+            <point x="1185.2332" y="1607.1155" z="598.625" h="7"/>
+            <point x="1196.2279" y="1653.1157" z="593.6512" h="2"/>
+            <point x="1275.7947" y="1596.7888" z="587.0757" h="101"/>
+            <point x="1364.8864" y="1467.9037" z="599.7256" h="40"/>
+            <point x="1315.4141" y="1536.4427" z="594.4299" h="102"/>
+		</entry_points>
+	</custom_event>
+</custom_events>

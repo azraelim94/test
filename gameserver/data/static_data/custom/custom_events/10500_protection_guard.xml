@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custom_events xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="custom_events.xsd">
+
+	<custom_event event_id="10500" world_id="210050000" instance_type="TVT" permanent_instance="false" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions fly="true" ride="true" goodstones="true" windstream="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Защита Хранителя 12х12" announce="Запущен ивент: Защита хранителя 12х12" dialog="Зарегистрироваться на Защиту хранителя?"/>
+			<description language="ENGLISH" name="Keeper’s Protection 12х12" announce="Event started: Keeper’s Protection 12х12" dialog="Register on Keeper’s Protection?"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290949" x="1550.9321" y="1526.6652" z="565.8589" h="61"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290949" x="1266.35" y="1345.1237" z="204.42004" h="90"/>
+		</registrators>	
+		<schedule_group>
+			<schedule start="0 10 21 ? * *" duration="39" schedule_type="SELF_EXPRESSION"/>
+		</schedule_group>
+		<registration_properties entry_type="COMBO_TVT" teleport_type="NORMAL" players_required="2" teams_required="1" max_players_required="false" start_delay="1" spawn_personal_registrator="false" spawn_common_registrator="true"/>
+		<entry_points>
+			<point x="588.0936" y="187.00261" z="534.2341" h="13"/>
+			<point x="1271.2601" y="193.71042" z="597.0617" h="16"/>
+		</entry_points>
+		<spawns>
+			<spawn npc_id="216516"> <!-- Босс -->
+				<spot x="648.13293" y="256.87177" z="527.6795" h="0"/>
+			</spawn>
+			<spawn npc_id="701799" respawn_time="10"> <!-- Иконка защитников GREEN TEAM -->
+				<spot x="588.0936" y="187.00261" z="534.2341" h="13"/>
+			</spawn>
+			<spawn npc_id="701800" respawn_time="10"> <!-- Иконка захватчиков BLUE TEAM --> 				
+				<spot x="1271.2601" y="193.71042" z="597.0617" h="16"/>
+			</spawn>
+		</spawns>
+		<npc_templates>
+			<npc_template npc_id="216516" level="55" name="omega" name_id="321647" height="16.5555" group_drop="GOLEM" rank="EXPERT" rating="LEGENDARY" tribe="GUARD_DARK" ai="racegeneral" srange="20" arange="2" adelay="3019" arate="1000" hpgauge="26">
+				<stats maxHp="6563425" maxXp="6385391" main_hand_attack="2874" main_hand_accuracy="2492" pdef="1180" mresist="1820" power="1008" evasion="2783" accuracy="1896" boost_mskill_resist="761" phys_crit_resist="297">
+					<speeds walk="3" group_walk="3" run="6" run_fight="35" group_run_fight="8"/>
+				</stats>
+				<bound_radius front="4.225" side="3.25" upper="16.5555"/>
+			</npc_template>
+			<npc_template npc_id="701800" level="60" name="asmodian territory" name_id="389903" rank="DISCIPLINED" rating="NORMAL" tribe="GUARD" type="FLAG" group_drop="NONE" height="2" ai="following" adelay="2000" hpgauge="3">
+				<stats maxHp="23691" maxXp="6006" main_hand_attack="675" main_hand_accuracy="1308" pdef="1280" mresist="1308" power="560" evasion="1308" accuracy="1580">
+					<speeds walk="2" group_walk="2" run="8" run_fight="35" group_run_fight="8" />
+				</stats>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+			</npc_template>
+			<npc_template npc_id="701799" level="60" name="elyos territory" name_id="389902" rank="DISCIPLINED" rating="NORMAL" tribe="GUARD_DARK" type="FLAG" group_drop="NONE" height="2" ai="following" adelay="2000" hpgauge="3">
+				<stats maxHp="23691" maxXp="6006" main_hand_attack="675" main_hand_accuracy="1308" pdef="1280" mresist="1308" power="560" evasion="1308" accuracy="1580">
+					<speeds walk="2" group_walk="2" run="8" run_fight="35" group_run_fight="8" />
+				</stats>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+			</npc_template>
+		</npc_templates>
+	</custom_event>
+</custom_events>

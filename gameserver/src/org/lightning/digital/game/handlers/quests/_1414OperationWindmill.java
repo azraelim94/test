@@ -1,0 +1,89 @@
+/*
+ * This file is part of aion-unique <aion-unique.org>.
+ *
+ *  aion-unique is free software: you can redistribute it and/or modify
+ *  it under the terms of the GNU General Public License as published by
+ *  the Free Software Foundation, either version 3 of the License, or
+ *  (at your option) any later version.
+ *
+ *  aion-unique is distributed in the hope that it will be useful,
+ *  but WITHOUT ANY WARRANTY; without even the implied warranty of
+ *  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ *  GNU General Public License for more details.
+ *
+ *  You should have received a copy of the GNU General Public License
+ *  along with aion-unique.  If not, see <http://www.gnu.org/licenses/>.
+ */
+package org.lightning.digital.game.handlers.quests;
+
+import org.lightning.digital.game.engines.quests.handler.QuestHandler;
+import org.lightning.digital.game.engines.quests.handler.QuestID;
+import org.lightning.digital.game.engines.quests.models.QuestEnv;
+import org.lightning.digital.game.engines.quests.models.QuestState;
+import org.lightning.digital.game.engines.quests.models.QuestStatus;
+import org.lightning.digital.game.model.DialogAction;
+import org.lightning.digital.game.model.gameobjects.Npc;
+import org.lightning.digital.game.model.gameobjects.player.Player;
+
+/**
+ * @author Xitanium
+ */
+@QuestID(1414)
+public class _1414OperationWindmill extends QuestHandler {
+
+	private final static int questId = 1414;
+
+	public _1414OperationWindmill() {
+		super(questId);
+	}
+
+	@Override
+	public void register() {
+		qe.registerQuestNpc(203989).addOnQuestStart(questId); // Tumblusen
+		qe.registerQuestNpc(203989).addOnTalkEvent(questId);
+		qe.registerQuestNpc(700175).addOnTalkEvent(questId); // Old Gear
+	}
+
+	@Override
+	public boolean onDialogEvent(final QuestEnv env) {
+		final Player player = env.getPlayer();
+		int targetId = 0;
+		if (env.getVisibleObject() instanceof Npc)
+			targetId = ((Npc) env.getVisibleObject()).getNpcId();
+		final QuestState qs = player.getQuestStateList().getQuestState(questId);
+		if (qs == null || qs.getStatus() == QuestStatus.NONE) {
+			if (targetId == 203989) // Tumblusen
+			{
+				if (env.getDialog() == DialogAction.QUEST_SELECT)
+					return sendQuestDialog(env, 1011);
+				else if (env.getDialogId() == DialogAction.QUEST_ACCEPT_1.id()) {
+					if (giveQuestItem(env, 182201349, 1))
+						return sendQuestStartDialog(env);
+					else
+						return true;
+				}
+				else
+					return sendQuestStartDialog(env);
+			}
+
+		}
+		else if (qs != null && qs.getStatus() == QuestStatus.REWARD) {
+			return sendQuestEndDialog(env);
+		}
+
+		else if (qs != null && qs.getStatus() == QuestStatus.START && qs.getQuestVarById(0) == 0) {
+			switch (targetId) {
+				case 700175: { // Old Gear
+					if (qs.getQuestVarById(0) == 0 && env.getDialog() == DialogAction.USE_OBJECT) {
+						qs.setQuestVar(1);
+						qs.setStatus(QuestStatus.REWARD);
+						updateQuestStatus(env);
+						removeQuestItem(env, 182201349, 1);
+						return true;
+					}
+				}
+			}
+		}
+		return false;
+	}
+}

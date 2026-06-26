@@ -1,0 +1,4171 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<item_templates>
+	<item_template id="121019213" name="Реликтовое ожерелье саппорта Анурати" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="NECKLACE" drop="true" item_type="NORMAL" quality="EPIC" price="13436515" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1901985" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="20"/>
+			<add name="PARRY" value="25"/>
+			<add name="EVASION" value="31"/>
+			<add name="BLOCK" value="25"/>
+			<add name="MAGICAL_RESIST" value="246"/>
+			<add name="PHYSICAL_DEFENSE" value="41"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="121"/>
+			<add name="MAXHP" value="471" bonus="true"/>
+			<add name="FLY_TIME" value="33" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="59" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="60" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="49" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="81" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="23" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="121009113" price="1"/>
+			<tradein_item id="186000325" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="120019213" name="Реликтовая серьга саппорта Девилькарима" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="EARRING" item_type="NORMAL" quality="EPIC" price="10077387" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1901987" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="15"/>
+			<add name="PARRY" value="19"/>
+			<add name="EVASION" value="23"/>
+			<add name="BLOCK" value="19"/>
+			<add name="MAGICAL_RESIST" value="184"/>
+			<add name="PHYSICAL_DEFENSE" value="30"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="91"/>
+			<add name="MAXHP" value="353" bonus="true"/>
+			<add name="FLY_TIME" value="24" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="44" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="45" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="37" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="61" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="17" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="120009113" price="1"/>
+			<tradein_item id="186000325" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="122019213" name="Реликтовое кольцо саппорта Анурати" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="RING" item_type="NORMAL" quality="EPIC" price="6718258" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1901989" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="10"/>
+			<add name="PARRY" value="12"/>
+			<add name="EVASION" value="15"/>
+			<add name="BLOCK" value="12"/>
+			<add name="MAGICAL_RESIST" value="123"/>
+			<add name="PHYSICAL_DEFENSE" value="20"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="60"/>
+			<add name="MAXHP" value="236" bonus="true"/>
+			<add name="FLY_TIME" value="16" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="29" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="30" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="24" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="40" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="11" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="122009113" price="1"/>
+			<tradein_item id="186000325" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="123019213" name="Реликтовый пояс саппорта Девилькарима" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="BELT" drop="true" item_type="NORMAL" quality="EPIC" price="1074921" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1901991" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="9"/>
+			<add name="PARRY" value="12"/>
+			<add name="EVASION" value="15"/>
+			<add name="BLOCK" value="12"/>
+			<add name="MAGICAL_RESIST" value="121"/>
+			<add name="PHYSICAL_DEFENSE" value="20"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="60"/>
+			<add name="MAXHP" value="208" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="30" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="25" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="32" bonus="true"/>
+			<add name="BLOCK" value="70" bonus="true"/>
+			<add name="EVASION" value="35" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="123009113" price="1"/>
+			<tradein_item id="186000325" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="121019313" name="Призрачное ожерелье саппорта Анурати" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="NECKLACE" drop="true" item_type="NORMAL" quality="MYTHIC" price="13436515" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1901993" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="20"/>
+			<add name="PARRY" value="25"/>
+			<add name="EVASION" value="31"/>
+			<add name="BLOCK" value="25"/>
+			<add name="MAGICAL_RESIST" value="246"/>
+			<add name="PHYSICAL_DEFENSE" value="41"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="121"/>
+			<add name="MAXHP" value="518" bonus="true"/>
+			<add name="FLY_TIME" value="36" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="65" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="66" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="54" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="89" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950019" count="4"/>
+	</item_template>
+	<item_template id="120019313" name="Призрачная серьга саппорта Девилькарима" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="EARRING" item_type="NORMAL" quality="MYTHIC" price="10077387" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1901995" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="15"/>
+			<add name="PARRY" value="19"/>
+			<add name="EVASION" value="23"/>
+			<add name="BLOCK" value="19"/>
+			<add name="MAGICAL_RESIST" value="184"/>
+			<add name="PHYSICAL_DEFENSE" value="30"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="91"/>
+			<add name="MAXHP" value="388" bonus="true"/>
+			<add name="FLY_TIME" value="26" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="48" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="50" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="41" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="67" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="19" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950019" count="3"/>
+	</item_template>
+	<item_template id="122019313" name="Призрачное кольцо саппорта Анурати" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="RING" item_type="NORMAL" quality="MYTHIC" price="6718258" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1901997" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="10"/>
+			<add name="PARRY" value="12"/>
+			<add name="EVASION" value="15"/>
+			<add name="BLOCK" value="12"/>
+			<add name="MAGICAL_RESIST" value="123"/>
+			<add name="PHYSICAL_DEFENSE" value="20"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="60"/>
+			<add name="MAXHP" value="260" bonus="true"/>
+			<add name="FLY_TIME" value="18" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="32" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="33" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="26" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="44" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="12" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950019" count="2"/>
+	</item_template>
+	<item_template id="123019313" name="Призрачный пояс саппорта Девилькарима" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="BELT" drop="true" item_type="NORMAL" quality="MYTHIC" price="1074921" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1901999" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="9"/>
+			<add name="PARRY" value="12"/>
+			<add name="EVASION" value="15"/>
+			<add name="BLOCK" value="12"/>
+			<add name="MAGICAL_RESIST" value="121"/>
+			<add name="PHYSICAL_DEFENSE" value="20"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="60"/>
+			<add name="MAXHP" value="229" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="33" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="28" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="35" bonus="true"/>
+			<add name="BLOCK" value="77" bonus="true"/>
+			<add name="EVASION" value="39" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950019" count="2"/>
+	</item_template>
+	<item_template id="121009301" name="Бесподобное боевое ожерелье призрака" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="NECKLACE" drop="true" item_type="ABYSS" quality="MYTHIC" price="11197096" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897501" max_tampering="5">
+		<modifiers>
+			<add name="PHYSICAL_ACCURACY" value="28"/>
+			<add name="PARRY" value="23"/>
+			<add name="EVASION" value="28"/>
+			<add name="BLOCK" value="23"/>
+			<add name="MAGICAL_RESIST" value="229"/>
+			<add name="PHYSICAL_DEFENSE" value="38"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="113"/>
+			<add name="MAXHP" value="310" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL" value="50" bonus="true"/>
+			<add name="PHYSICAL_ACCURACY" value="102" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="44" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="54" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="15" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="49" bonus="true"/>
+			<add name="MAXHP" value="168" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="40" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="28" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="23" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="2" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950017" count="4"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="120009301" name="Бесподобная боевая серьга призрака" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="EARRING" item_type="ABYSS" quality="MYTHIC" price="8397822" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897503" max_tampering="5">
+		<modifiers>
+			<add name="PHYSICAL_ACCURACY" value="21"/>
+			<add name="PARRY" value="17"/>
+			<add name="EVASION" value="21"/>
+			<add name="BLOCK" value="17"/>
+			<add name="MAGICAL_RESIST" value="171"/>
+			<add name="PHYSICAL_DEFENSE" value="28"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="84"/>
+			<add name="MAXHP" value="246" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL" value="37" bonus="true"/>
+			<add name="PHYSICAL_ACCURACY" value="77" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="33" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="41" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="11" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="36" bonus="true"/>
+			<add name="MAXHP" value="118" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="30" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="23" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="18" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="2" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950017" count="3"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="54102" price2="108204"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="122009301" name="Бесподобное боевое кольцо призрака" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="RING" item_type="ABYSS" quality="MYTHIC" price="5598548" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897505" max_tampering="5">
+		<modifiers>
+			<add name="PHYSICAL_ACCURACY" value="14"/>
+			<add name="PARRY" value="11"/>
+			<add name="EVASION" value="14"/>
+			<add name="BLOCK" value="11"/>
+			<add name="MAGICAL_RESIST" value="114"/>
+			<add name="PHYSICAL_DEFENSE" value="19"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="56"/>
+			<add name="MAXHP" value="184" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL" value="24" bonus="true"/>
+			<add name="PHYSICAL_ACCURACY" value="51" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="22" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="26" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="8" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="24" bonus="true"/>
+			<add name="MAXHP" value="68" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="20" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="13" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="2" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950017" count="2"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="123009301" name="Бесподобный боевой пояс призрака" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="BELT" drop="true" item_type="ABYSS" quality="MYTHIC" price="5598548" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897507" max_tampering="5">
+		<modifiers>
+			<add name="PHYSICAL_ACCURACY" value="14"/>
+			<add name="PARRY" value="11"/>
+			<add name="EVASION" value="14"/>
+			<add name="BLOCK" value="11"/>
+			<add name="MAGICAL_RESIST" value="114"/>
+			<add name="PHYSICAL_DEFENSE" value="19"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="56"/>
+			<add name="MAXHP" value="184" bonus="true"/>
+			<add name="PHYSICAL_ATTACK" value="11" bonus="true"/>
+			<add name="PHYSICAL_ACCURACY" value="51" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="22" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="51" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="24" bonus="true"/>
+			<add name="BLOCK" value="58" bonus="true"/>
+			<add name="PARRY" value="44" bonus="true"/>
+			<add name="MAXHP" value="68" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="20" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="3" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="10" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950017" count="2"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="121009302" name="Бесподобное магическое ожерелье призрака" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="NECKLACE" drop="true" item_type="ABYSS" quality="MYTHIC" price="11197096" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897509" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="19"/>
+			<add name="PARRY" value="23"/>
+			<add name="EVASION" value="28"/>
+			<add name="BLOCK" value="23"/>
+			<add name="MAGICAL_RESIST" value="229"/>
+			<add name="PHYSICAL_DEFENSE" value="38"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="113"/>
+			<add name="MAXHP" value="310" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="14" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="61" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="43" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="54" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="15" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="49" bonus="true"/>
+			<add name="MAXHP" value="168" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="20" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="8" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="11" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="23" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950017" count="4"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="120009302" name="Бесподобная магическая серьга призрака" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="EARRING" item_type="ABYSS" quality="MYTHIC" price="8397822" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897511" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="14"/>
+			<add name="PARRY" value="17"/>
+			<add name="EVASION" value="21"/>
+			<add name="BLOCK" value="17"/>
+			<add name="MAGICAL_RESIST" value="171"/>
+			<add name="PHYSICAL_DEFENSE" value="28"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="84"/>
+			<add name="MAXHP" value="246" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="11" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="45" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="32" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="41" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="11" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="36" bonus="true"/>
+			<add name="MAXHP" value="118" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="15" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="8" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="8" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="18" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950017" count="3"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="54102" price2="108204"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="122009302" name="Бесподобное магическое кольцо призрака" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="RING" item_type="ABYSS" quality="MYTHIC" price="5598548" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897513" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="9"/>
+			<add name="PARRY" value="11"/>
+			<add name="EVASION" value="14"/>
+			<add name="BLOCK" value="11"/>
+			<add name="MAGICAL_RESIST" value="114"/>
+			<add name="PHYSICAL_DEFENSE" value="19"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="56"/>
+			<add name="MAXHP" value="184" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="7" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="30" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="21" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="26" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="8" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="24" bonus="true"/>
+			<add name="MAXHP" value="68" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="10" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="8" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="6" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="13" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950017" count="2"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="123009302" name="Бесподобный магический пояс призрака" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="BELT" drop="true" item_type="ABYSS" quality="MYTHIC" price="5598548" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897515" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="9"/>
+			<add name="PARRY" value="11"/>
+			<add name="EVASION" value="14"/>
+			<add name="BLOCK" value="11"/>
+			<add name="MAGICAL_RESIST" value="114"/>
+			<add name="PHYSICAL_DEFENSE" value="19"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="56"/>
+			<add name="MAXHP" value="184" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="33" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="21" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="22" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="51" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="24" bonus="true"/>
+			<add name="BLOCK" value="58" bonus="true"/>
+			<add name="EVASION" value="30" bonus="true"/>
+			<add name="MAXHP" value="68" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="10" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="1" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="10" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950017" count="2"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="121009313" name="Бесподобное ожерелье саппорта-призрака" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="NECKLACE" drop="true" item_type="NORMAL" quality="MYTHIC" price="13436515" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897517" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="20"/>
+			<add name="PARRY" value="25"/>
+			<add name="EVASION" value="31"/>
+			<add name="BLOCK" value="25"/>
+			<add name="MAGICAL_RESIST" value="246"/>
+			<add name="PHYSICAL_DEFENSE" value="41"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="121"/>
+			<add name="MAXHP" value="518" bonus="true"/>
+			<add name="FLY_TIME" value="36" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="65" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="66" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="54" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="89" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950019" count="4"/>
+	</item_template>
+	<item_template id="120009313" name="Бесподобная серьга саппорта-призрака" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="EARRING" item_type="NORMAL" quality="MYTHIC" price="10077387" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897519" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="15"/>
+			<add name="PARRY" value="19"/>
+			<add name="EVASION" value="23"/>
+			<add name="BLOCK" value="19"/>
+			<add name="MAGICAL_RESIST" value="184"/>
+			<add name="PHYSICAL_DEFENSE" value="30"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="91"/>
+			<add name="MAXHP" value="388" bonus="true"/>
+			<add name="FLY_TIME" value="26" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="48" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="50" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="41" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="67" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="19" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950019" count="3"/>
+	</item_template>
+	<item_template id="122009313" name="Бесподобное кольцо саппорта-призрака" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="RING" item_type="NORMAL" quality="MYTHIC" price="6718258" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897521" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="10"/>
+			<add name="PARRY" value="12"/>
+			<add name="EVASION" value="15"/>
+			<add name="BLOCK" value="12"/>
+			<add name="MAGICAL_RESIST" value="123"/>
+			<add name="PHYSICAL_DEFENSE" value="20"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="60"/>
+			<add name="MAXHP" value="260" bonus="true"/>
+			<add name="FLY_TIME" value="18" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="32" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="33" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="26" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="44" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="12" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950019" count="2"/>
+	</item_template>
+	<item_template id="123009313" name="Бесподобный пояс саппорта-призрака" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="BELT" drop="true" item_type="NORMAL" quality="MYTHIC" price="1074921" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897523" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="9"/>
+			<add name="PARRY" value="12"/>
+			<add name="EVASION" value="15"/>
+			<add name="BLOCK" value="12"/>
+			<add name="MAGICAL_RESIST" value="121"/>
+			<add name="PHYSICAL_DEFENSE" value="20"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="60"/>
+			<add name="MAXHP" value="229" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="33" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="28" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="35" bonus="true"/>
+			<add name="BLOCK" value="77" bonus="true"/>
+			<add name="EVASION" value="39" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950019" count="2"/>
+	</item_template>
+	<item_template id="121009201" name="Священное боевое ожерелье генерала" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="NECKLACE" drop="true" item_type="ABYSS" quality="EPIC" price="11197096" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897477" max_tampering="5">
+		<modifiers>
+			<add name="PHYSICAL_ACCURACY" value="28"/>
+			<add name="PARRY" value="23"/>
+			<add name="EVASION" value="28"/>
+			<add name="BLOCK" value="23"/>
+			<add name="MAGICAL_RESIST" value="229"/>
+			<add name="PHYSICAL_DEFENSE" value="38"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="113"/>
+			<add name="MAXHP" value="282" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL" value="45" bonus="true"/>
+			<add name="PHYSICAL_ACCURACY" value="93" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="40" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="49" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="14" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="49" bonus="true"/>
+			<add name="MAXHP" value="168" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="40" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="28" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="23" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="2" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="121009101" price="1"/>
+			<tradein_item id="186000177" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="120009201" name="Священная боевая серьга генерала" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="EARRING" item_type="ABYSS" quality="EPIC" price="8397822" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897479" max_tampering="5">
+		<modifiers>
+			<add name="PHYSICAL_ACCURACY" value="21"/>
+			<add name="PARRY" value="17"/>
+			<add name="EVASION" value="21"/>
+			<add name="BLOCK" value="17"/>
+			<add name="MAGICAL_RESIST" value="171"/>
+			<add name="PHYSICAL_DEFENSE" value="28"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="84"/>
+			<add name="MAXHP" value="224" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL" value="34" bonus="true"/>
+			<add name="PHYSICAL_ACCURACY" value="70" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="30" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="37" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="10" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="36" bonus="true"/>
+			<add name="MAXHP" value="118" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="30" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="23" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="18" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="2" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="120009101" price="1"/>
+			<tradein_item id="186000177" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="54102" price2="108204"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="122009201" name="Священное боевое кольцо генерала" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="RING" item_type="ABYSS" quality="EPIC" price="5598548" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897481" max_tampering="5">
+		<modifiers>
+			<add name="PHYSICAL_ACCURACY" value="14"/>
+			<add name="PARRY" value="11"/>
+			<add name="EVASION" value="14"/>
+			<add name="BLOCK" value="11"/>
+			<add name="MAGICAL_RESIST" value="114"/>
+			<add name="PHYSICAL_DEFENSE" value="19"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="56"/>
+			<add name="MAXHP" value="167" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL" value="22" bonus="true"/>
+			<add name="PHYSICAL_ACCURACY" value="46" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="20" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="24" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="7" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="24" bonus="true"/>
+			<add name="MAXHP" value="68" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="20" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="13" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="2" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="122009101" price="1"/>
+			<tradein_item id="186000177" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="123009201" name="Священный боевой пояс генерала" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="BELT" drop="true" item_type="ABYSS" quality="EPIC" price="5598548" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897483" max_tampering="5">
+		<modifiers>
+			<add name="PHYSICAL_ACCURACY" value="14"/>
+			<add name="PARRY" value="11"/>
+			<add name="EVASION" value="14"/>
+			<add name="BLOCK" value="11"/>
+			<add name="MAGICAL_RESIST" value="114"/>
+			<add name="PHYSICAL_DEFENSE" value="19"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="56"/>
+			<add name="MAXHP" value="167" bonus="true"/>
+			<add name="PHYSICAL_ATTACK" value="10" bonus="true"/>
+			<add name="PHYSICAL_ACCURACY" value="46" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="20" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="46" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="24" bonus="true"/>
+			<add name="BLOCK" value="53" bonus="true"/>
+			<add name="PARRY" value="40" bonus="true"/>
+			<add name="MAXHP" value="68" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="20" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="3" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="10" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="123009101" price="1"/>
+			<tradein_item id="186000177" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="121009202" name="Священное магическое ожерелье генерала" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="NECKLACE" drop="true" item_type="ABYSS" quality="EPIC" price="11197096" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897485" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="19"/>
+			<add name="PARRY" value="23"/>
+			<add name="EVASION" value="28"/>
+			<add name="BLOCK" value="23"/>
+			<add name="MAGICAL_RESIST" value="229"/>
+			<add name="PHYSICAL_DEFENSE" value="38"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="113"/>
+			<add name="MAXHP" value="282" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="13" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="55" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="39" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="49" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="14" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="49" bonus="true"/>
+			<add name="MAXHP" value="168" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="20" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="8" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="11" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="23" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="121009102" price="1"/>
+			<tradein_item id="186000177" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="120009202" name="Священная магическая серьга генерала" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="EARRING" item_type="ABYSS" quality="EPIC" price="8397822" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897487" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="14"/>
+			<add name="PARRY" value="17"/>
+			<add name="EVASION" value="21"/>
+			<add name="BLOCK" value="17"/>
+			<add name="MAGICAL_RESIST" value="171"/>
+			<add name="PHYSICAL_DEFENSE" value="28"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="84"/>
+			<add name="MAXHP" value="224" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="10" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="41" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="29" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="37" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="10" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="36" bonus="true"/>
+			<add name="MAXHP" value="118" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="15" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="8" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="8" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="18" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="120009102" price="1"/>
+			<tradein_item id="186000177" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="54102" price2="108204"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="122009202" name="Священное магическое кольцо генерала" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="RING" item_type="ABYSS" quality="EPIC" price="5598548" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897489" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="9"/>
+			<add name="PARRY" value="11"/>
+			<add name="EVASION" value="14"/>
+			<add name="BLOCK" value="11"/>
+			<add name="MAGICAL_RESIST" value="114"/>
+			<add name="PHYSICAL_DEFENSE" value="19"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="56"/>
+			<add name="MAXHP" value="167" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="6" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="27" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="19" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="24" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="7" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="24" bonus="true"/>
+			<add name="MAXHP" value="68" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="10" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="8" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="6" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="13" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="122009102" price="1"/>
+			<tradein_item id="186000177" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="123009202" name="Священный магический пояс генерала" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="BELT" drop="true" item_type="ABYSS" quality="EPIC" price="5598548" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897491" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="9"/>
+			<add name="PARRY" value="11"/>
+			<add name="EVASION" value="14"/>
+			<add name="BLOCK" value="11"/>
+			<add name="MAGICAL_RESIST" value="114"/>
+			<add name="PHYSICAL_DEFENSE" value="19"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="56"/>
+			<add name="MAXHP" value="167" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="30" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="19" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="20" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="46" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="24" bonus="true"/>
+			<add name="BLOCK" value="53" bonus="true"/>
+			<add name="EVASION" value="27" bonus="true"/>
+			<add name="MAXHP" value="68" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="10" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="1" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="10" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="123009102" price="1"/>
+			<tradein_item id="186000177" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="121009213" name="Реликтовое ожерелье саппорта-генерала" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="NECKLACE" drop="true" item_type="NORMAL" quality="EPIC" price="13436515" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897493" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="20"/>
+			<add name="PARRY" value="25"/>
+			<add name="EVASION" value="31"/>
+			<add name="BLOCK" value="25"/>
+			<add name="MAGICAL_RESIST" value="246"/>
+			<add name="PHYSICAL_DEFENSE" value="41"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="121"/>
+			<add name="MAXHP" value="471" bonus="true"/>
+			<add name="FLY_TIME" value="33" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="59" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="60" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="49" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="81" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="23" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="121009113" price="1"/>
+			<tradein_item id="186000325" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="120009213" name="Реликтовая серьга саппорта-генерала" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="EARRING" item_type="NORMAL" quality="EPIC" price="10077387" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897495" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="15"/>
+			<add name="PARRY" value="19"/>
+			<add name="EVASION" value="23"/>
+			<add name="BLOCK" value="19"/>
+			<add name="MAGICAL_RESIST" value="184"/>
+			<add name="PHYSICAL_DEFENSE" value="30"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="91"/>
+			<add name="MAXHP" value="353" bonus="true"/>
+			<add name="FLY_TIME" value="24" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="44" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="45" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="37" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="61" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="17" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="120009113" price="1"/>
+			<tradein_item id="186000325" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="122009213" name="Реликтовое кольцо саппорта-генерала" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="RING" item_type="NORMAL" quality="EPIC" price="6718258" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897497" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="10"/>
+			<add name="PARRY" value="12"/>
+			<add name="EVASION" value="15"/>
+			<add name="BLOCK" value="12"/>
+			<add name="MAGICAL_RESIST" value="123"/>
+			<add name="PHYSICAL_DEFENSE" value="20"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="60"/>
+			<add name="MAXHP" value="236" bonus="true"/>
+			<add name="FLY_TIME" value="16" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="29" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="30" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="24" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="40" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="11" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="122009113" price="1"/>
+			<tradein_item id="186000325" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="123009213" name="Реликтовый пояс саппорта-генерала" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="BELT" drop="true" item_type="NORMAL" quality="EPIC" price="1074921" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897499" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="9"/>
+			<add name="PARRY" value="12"/>
+			<add name="EVASION" value="15"/>
+			<add name="BLOCK" value="12"/>
+			<add name="MAGICAL_RESIST" value="121"/>
+			<add name="PHYSICAL_DEFENSE" value="20"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="60"/>
+			<add name="MAXHP" value="208" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="30" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="25" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="32" bonus="true"/>
+			<add name="BLOCK" value="70" bonus="true"/>
+			<add name="EVASION" value="35" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="123009113" price="1"/>
+			<tradein_item id="186000325" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="187003200" name="Священные крылья генерала" level="65" cName="custom_item" mask="4680" max_stack_count="1" item_group="WING" item_type="ABYSS" quality="EPIC" price="20154773" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897473">
+		<modifiers>
+			<add name="MAXHP" value="321" bonus="true"/>
+			<add name="FLY_TIME" value="90" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="72" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="19" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="4" bonus="true"/>
+			<add name="MAXHP" value="179" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="12" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="20" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="22" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL_RESIST" value="11" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="16" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="2"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="187003100" price="1"/>
+			<tradein_item id="186000325" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="24" burn_defend="8" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="187003300" name="Бесподобные крылья призрака" level="65" cName="custom_item" mask="4680" max_stack_count="1" item_group="WING" item_type="ABYSS" quality="MYTHIC" price="20154773" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897475">
+		<modifiers>
+			<add name="MAXHP" value="353" bonus="true"/>
+			<add name="FLY_TIME" value="99" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="79" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="21" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="5" bonus="true"/>
+			<add name="MAXHP" value="197" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="13" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="22" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="24" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL_RESIST" value="12" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="16" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="2"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<improve way="2" level="2" burn_attack="24" burn_defend="8" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="125009400" name="Бесподобный боевой латный шлем призрака" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="MYTHIC" price="11197096" race="PC_ALL" restrict="0,65,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0" desc="1897447" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="100"/>
+			<add name="MAGICAL_RESIST" value="56"/>
+			<add name="PHYSICAL_DEFENSE" value="187"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="22"/>
+			<add name="MAXHP" value="292" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="176" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="32" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="40" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="101" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PARALYZE_RESISTANCE" value="16" bonus="true"/>
+			<add name="SILENCE_RESISTANCE" value="0" bonus="true"/>
+			<add name="MAXHP" value="196" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="12" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="36" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="5" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="6" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_RESIST" value="20" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950017" count="4"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="125009401" name="Бесподобный боевой кожаный шлем призрака" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="MYTHIC" price="11197096" race="PC_ALL" restrict="0,0,0,0,65,65,0,0,0,0,0,0,0,0,65,0,0" desc="1897449" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="118"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="124"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="82"/>
+			<add name="MAXHP" value="292" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="176" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="32" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="40" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="101" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PARALYZE_RESISTANCE" value="16" bonus="true"/>
+			<add name="SILENCE_RESISTANCE" value="0" bonus="true"/>
+			<add name="MAXHP" value="196" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="12" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="36" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="5" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="6" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_RESIST" value="20" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950017" count="4"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="48" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="125009402" name="Бесподобная магическая кожаная шапка призрака" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="MYTHIC" price="11197096" race="PC_ALL" restrict="0,0,0,0,65,65,0,0,0,0,0,0,0,0,65,0,0" desc="1897451" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="118"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="124"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="82"/>
+			<add name="MAXHP" value="292" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="64" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="32" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="40" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="101" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PARALYZE_RESISTANCE" value="16" bonus="true"/>
+			<add name="SILENCE_RESISTANCE" value="0" bonus="true"/>
+			<add name="MAXHP" value="196" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="6" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="36" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="41" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="3" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_RESIST" value="20" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950017" count="4"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="48" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="125009403" name="Бесподобный боевой кольчужный шлем призрака" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="MYTHIC" price="11197096" race="PC_ALL" restrict="0,0,0,0,0,0,0,0,0,0,65,65,0,65,0,0,0" desc="1897453" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="105"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="156"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="45"/>
+			<add name="MAXHP" value="292" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="176" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="3" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="40" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="101" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PARALYZE_RESISTANCE" value="16" bonus="true"/>
+			<add name="SILENCE_RESISTANCE" value="0" bonus="true"/>
+			<add name="MAXHP" value="196" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="12" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="36" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="5" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="6" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_RESIST" value="20" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950017" count="4"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="48" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="125009404" name="Бесподобный магический кольчужный шлем призрака" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="MYTHIC" price="11197096" race="PC_ALL" restrict="0,0,0,0,0,0,0,0,0,0,65,65,0,65,0,0,0" desc="1897455" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="105"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="156"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="45"/>
+			<add name="MAXHP" value="292" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="64" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="32" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="40" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="101" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PARALYZE_RESISTANCE" value="16" bonus="true"/>
+			<add name="SILENCE_RESISTANCE" value="0" bonus="true"/>
+			<add name="MAXHP" value="196" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="6" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="36" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="41" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="3" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_RESIST" value="20" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950017" count="4"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="48" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="125009405" name="Бесподобный тканый обруч призрака" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="MYTHIC" price="11197096" race="PC_ALL" restrict="0,0,0,0,0,0,0,65,65,0,0,0,0,0,0,0,65" desc="1897457" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="110"/>
+			<add name="MAGICAL_RESIST" value="66"/>
+			<add name="PHYSICAL_DEFENSE" value="93"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="85"/>
+			<add name="MAXMP" value="432" bonus="true"/>
+			<add name="MAXHP" value="292" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="64" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="32" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="40" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="101" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PARALYZE_RESISTANCE" value="16" bonus="true"/>
+			<add name="SILENCE_RESISTANCE" value="0" bonus="true"/>
+			<add name="MAXHP" value="196" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="6" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="36" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="41" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="3" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_RESIST" value="20" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950017" count="4"/>
+		<improve way="2" level="2" burn_attack="2" burn_defend="70" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="125009406" name="Призрачная диадема верховного отряда (Блок щитом)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="MYTHIC" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897459" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="110"/>
+			<add name="MAGICAL_RESIST" value="60"/>
+			<add name="PHYSICAL_DEFENSE" value="201"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="26"/>
+			<add name="MAXHP" value="401" bonus="true"/>
+			<add name="BLOCK" value="154" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="171" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="76" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="106" bonus="true"/>
+			<add name="PHYSICAL_ATTACK" value="6" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950019" count="4"/>
+	</item_template>
+	<item_template id="125009407" name="Призрачная диадема верховного отряда (Защита от стихий)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="MYTHIC" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897461" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="WIND_RESISTANCE" value="81" bonus="true"/>
+			<add name="WATER_RESISTANCE" value="81" bonus="true"/>
+			<add name="EARTH_RESISTANCE" value="81" bonus="true"/>
+			<add name="FIRE_RESISTANCE" value="81" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="172" bonus="true"/>
+			<add name="MAXHP" value="149" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="70" bonus="true"/>
+			<add name="EVASION" value="90" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950019" count="4"/>
+	</item_template>
+	<item_template id="125009408" name="Призрачная диадема верховного отряда (Сила исцеления)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="MYTHIC" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897463" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="115"/>
+			<add name="MAGICAL_RESIST" value="65"/>
+			<add name="PHYSICAL_DEFENSE" value="167"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="49"/>
+			<add name="MAXHP" value="411" bonus="true"/>
+			<add name="HEAL_BOOST" value="11" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="171" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="76" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="106" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="110" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950019" count="4"/>
+	</item_template>
+	<item_template id="125009409" name="Призрачная диадема верховного отряда (Маг. защита)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="MYTHIC" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897465" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="120"/>
+			<add name="MAGICAL_RESIST" value="199"/>
+			<add name="PHYSICAL_DEFENSE" value="100"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="88"/>
+			<add name="MAXMP" value="480" bonus="true"/>
+			<add name="MAXHP" value="411" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="4" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="171" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="76" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="106" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="106" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950019" count="4"/>
+	</item_template>
+	<item_template id="125009410" name="Призрачная диадема верховного отряда (Отмена магии)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="MYTHIC" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897467" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="120"/>
+			<add name="MAGICAL_RESIST" value="70"/>
+			<add name="PHYSICAL_DEFENSE" value="100"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="133"/>
+			<add name="MAXMP" value="480" bonus="true"/>
+			<add name="MAXHP" value="411" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="4" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="171" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="76" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="106" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="110" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950019" count="4"/>
+	</item_template>
+	<item_template id="125009411" name="Призрачная диадема верховного отряда (Концентрация)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="MYTHIC" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897469" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="120"/>
+			<add name="MAGICAL_RESIST" value="70"/>
+			<add name="PHYSICAL_DEFENSE" value="100"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="88"/>
+			<add name="MAXMP" value="480" bonus="true"/>
+			<add name="MAXHP" value="411" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="4" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="171" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="76" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="106" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="110" bonus="true"/>
+			<add name="CONCENTRATION" value="132" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950019" count="4"/>
+	</item_template>
+	<item_template id="125009412" name="Призрачная диадема верховного отряда (Сила магии)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="MYTHIC" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897471" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="120"/>
+			<add name="MAGICAL_RESIST" value="70"/>
+			<add name="PHYSICAL_DEFENSE" value="100"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="88"/>
+			<add name="MAXMP" value="480" bonus="true"/>
+			<add name="MAXHP" value="411" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="4" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="171" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="76" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="106" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="167" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="30"/>
+		<disposition id="188950019" count="4"/>
+	</item_template>
+	<item_template id="125009300" name="Священный боевой латный шлем генерала" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="EPIC" price="11197096" race="PC_ALL" restrict="0,65,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0" desc="1897421" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="100"/>
+			<add name="MAGICAL_RESIST" value="56"/>
+			<add name="PHYSICAL_DEFENSE" value="187"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="22"/>
+			<add name="MAXHP" value="265" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="160" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="29" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="36" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="92" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PARALYZE_RESISTANCE" value="15" bonus="true"/>
+			<add name="SILENCE_RESISTANCE" value="0" bonus="true"/>
+			<add name="MAXHP" value="196" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="12" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="36" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="5" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="6" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_RESIST" value="20" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="125009200" price="1"/>
+			<tradein_item id="186000177" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="125009301" name="Священный боевой кожаный шлем генерала" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="EPIC" price="11197096" race="PC_ALL" restrict="0,0,0,0,65,65,0,0,0,0,0,0,0,0,65,0,0" desc="1897423" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="118"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="124"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="82"/>
+			<add name="MAXHP" value="265" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="160" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="29" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="36" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="92" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PARALYZE_RESISTANCE" value="15" bonus="true"/>
+			<add name="SILENCE_RESISTANCE" value="0" bonus="true"/>
+			<add name="MAXHP" value="196" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="12" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="36" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="5" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="6" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_RESIST" value="20" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="125009201" price="1"/>
+			<tradein_item id="186000177" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="48" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="125009302" name="Священная магическая кожаная шапка генерала" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="EPIC" price="11197096" race="PC_ALL" restrict="0,0,0,0,65,65,0,0,0,0,0,0,0,0,65,0,0" desc="1897425" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="118"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="124"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="82"/>
+			<add name="MAXHP" value="265" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="58" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="29" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="36" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="92" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PARALYZE_RESISTANCE" value="15" bonus="true"/>
+			<add name="SILENCE_RESISTANCE" value="0" bonus="true"/>
+			<add name="MAXHP" value="196" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="6" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="36" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="41" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="3" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_RESIST" value="20" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="125009202" price="1"/>
+			<tradein_item id="186000177" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="48" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="125009303" name="Священный боевой кольчужный шлем генерала" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="EPIC" price="11197096" race="PC_ALL" restrict="0,0,0,0,0,0,0,0,0,0,65,65,0,65,0,0,0" desc="1897427" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="105"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="156"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="45"/>
+			<add name="MAXHP" value="265" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="160" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="29" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="36" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="92" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PARALYZE_RESISTANCE" value="15" bonus="true"/>
+			<add name="SILENCE_RESISTANCE" value="0" bonus="true"/>
+			<add name="MAXHP" value="196" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="12" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="36" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="5" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="6" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_RESIST" value="20" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="125009203" price="1"/>
+			<tradein_item id="186000177" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="48" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="125009304" name="Священный магический кольчужный шлем генерала" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="EPIC" price="11197096" race="PC_ALL" restrict="0,0,0,0,0,0,0,0,0,0,65,65,0,65,0,0,0" desc="1897429" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="105"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="156"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="45"/>
+			<add name="MAXHP" value="265" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="58" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="29" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="36" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="92" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PARALYZE_RESISTANCE" value="15" bonus="true"/>
+			<add name="SILENCE_RESISTANCE" value="0" bonus="true"/>
+			<add name="MAXHP" value="196" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="6" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="36" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="41" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="3" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_RESIST" value="20" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="125009204" price="1"/>
+			<tradein_item id="186000177" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="48" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="125009305" name="Священный тканый обруч генерала" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="EPIC" price="11197096" race="PC_ALL" restrict="0,0,0,0,0,0,0,65,65,0,0,0,0,0,0,0,65" desc="1897431" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="110"/>
+			<add name="MAGICAL_RESIST" value="66"/>
+			<add name="PHYSICAL_DEFENSE" value="93"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="85"/>
+			<add name="MAXMP" value="393" bonus="true"/>
+			<add name="MAXHP" value="265" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="58" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="29" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="36" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="92" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PARALYZE_RESISTANCE" value="15" bonus="true"/>
+			<add name="SILENCE_RESISTANCE" value="0" bonus="true"/>
+			<add name="MAXHP" value="196" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="6" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="36" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="41" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="3" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_RESIST" value="20" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="125009205" price="1"/>
+			<tradein_item id="186000177" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="2" burn_defend="70" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="125009306" name="Реликтовая диадема избранного отряда (Блок щитом)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="EPIC" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897433" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="110"/>
+			<add name="MAGICAL_RESIST" value="60"/>
+			<add name="PHYSICAL_DEFENSE" value="201"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="26"/>
+			<add name="MAXHP" value="374" bonus="true"/>
+			<add name="BLOCK" value="140" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="155" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="69" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="96" bonus="true"/>
+			<add name="PHYSICAL_ATTACK" value="5" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="125009206" price="1"/>
+			<tradein_item id="186000325" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009307" name="Реликтовая диадема избранного отряда (Защита от стихий)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="EPIC" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897435" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="WIND_RESISTANCE" value="74" bonus="true"/>
+			<add name="WATER_RESISTANCE" value="74" bonus="true"/>
+			<add name="EARTH_RESISTANCE" value="74" bonus="true"/>
+			<add name="FIRE_RESISTANCE" value="74" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="160" bonus="true"/>
+			<add name="MAXHP" value="135" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="64" bonus="true"/>
+			<add name="EVASION" value="82" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="125009207" price="1"/>
+			<tradein_item id="186000325" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009308" name="Реликтовая диадема избранного отряда (Сила исцеления)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="EPIC" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897437" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="115"/>
+			<add name="MAGICAL_RESIST" value="65"/>
+			<add name="PHYSICAL_DEFENSE" value="167"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="49"/>
+			<add name="MAXHP" value="374" bonus="true"/>
+			<add name="HEAL_BOOST" value="10" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="155" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="69" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="96" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="100" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="125009208" price="1"/>
+			<tradein_item id="186000325" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009309" name="Реликтовая диадема избранного отряда (Маг. защита)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="EPIC" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897439" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="120"/>
+			<add name="MAGICAL_RESIST" value="181"/>
+			<add name="PHYSICAL_DEFENSE" value="100"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="88"/>
+			<add name="MAXMP" value="436" bonus="true"/>
+			<add name="MAXHP" value="374" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="3" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="155" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="69" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="96" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="100" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="125009209" price="1"/>
+			<tradein_item id="186000325" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009310" name="Реликтовая диадема избранного отряда (Отмена магии)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="EPIC" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897441" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="120"/>
+			<add name="MAGICAL_RESIST" value="70"/>
+			<add name="PHYSICAL_DEFENSE" value="100"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="121"/>
+			<add name="MAXMP" value="436" bonus="true"/>
+			<add name="MAXHP" value="374" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="3" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="155" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="69" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="96" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="100" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="125009210" price="1"/>
+			<tradein_item id="186000325" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009311" name="Реликтовая диадема избранного отряда (Концентрация)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="EPIC" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897443" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="120"/>
+			<add name="MAGICAL_RESIST" value="70"/>
+			<add name="PHYSICAL_DEFENSE" value="100"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="88"/>
+			<add name="MAXMP" value="436" bonus="true"/>
+			<add name="MAXHP" value="374" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="3" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="155" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="69" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="96" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="100" bonus="true"/>
+			<add name="CONCENTRATION" value="120" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="125009211" price="1"/>
+			<tradein_item id="186000325" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009312" name="Реликтовая диадема избранного отряда (Сила магии)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="EPIC" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897445" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="120"/>
+			<add name="MAGICAL_RESIST" value="70"/>
+			<add name="PHYSICAL_DEFENSE" value="100"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="88"/>
+			<add name="MAXMP" value="436" bonus="true"/>
+			<add name="MAXHP" value="374" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="3" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="155" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="69" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="96" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="152" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="9" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="125009212" price="1"/>
+			<tradein_item id="186000325" price="1000"/>
+			<tradein_item id="166030005" price="10"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="187003100" name="Святые крылья сержанта" level="65" cName="custom_item" mask="4680" max_stack_count="1" item_group="WING" item_type="ABYSS" quality="UNIQUE" price="20154773" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897019">
+		<modifiers>
+			<add name="MAXHP" value="304" bonus="true"/>
+			<add name="FLY_TIME" value="85" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="68" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="18" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="3" bonus="true"/>
+			<add name="MAXHP" value="170" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="11" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="19" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="20" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL_RESIST" value="10" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="15" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="2"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="1000"/>
+			<tradein_item id="186000177" price="1000"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="24" burn_defend="8" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="125009200" name="Святой боевой латный шлем сержанта" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="UNIQUE" price="11197096" race="PC_ALL" restrict="0,65,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0" desc="1896993" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="100"/>
+			<add name="MAGICAL_RESIST" value="56"/>
+			<add name="PHYSICAL_DEFENSE" value="187"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="22"/>
+			<add name="MAXHP" value="396" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="139" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="44" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="51" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="85" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000177" price="500"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009201" name="Святой боевой кожаный шлем сержанта" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="UNIQUE" price="11197096" race="PC_ALL" restrict="0,0,0,0,65,65,0,0,0,0,0,0,0,0,65,0,0" desc="1896995" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="118"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="124"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="82"/>
+			<add name="MAXHP" value="396" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="139" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="44" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="51" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="85" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000177" price="500"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009202" name="Святая магическая кожаная шапка сержанта" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="UNIQUE" price="11197096" race="PC_ALL" restrict="0,0,0,0,65,65,0,0,0,0,0,0,0,0,65,0,0" desc="1896997" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="118"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="124"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="82"/>
+			<add name="MAXHP" value="396" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="76" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="44" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="51" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="85" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000177" price="500"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009203" name="Святой боевой кольчужный шлем сержанта" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="UNIQUE" price="11197096" race="PC_ALL" restrict="0,0,0,0,0,0,0,0,0,0,65,65,0,65,0,0,0" desc="1896999" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="105"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="156"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="45"/>
+			<add name="MAXHP" value="396" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="139" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="44" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="51" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="85" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000177" price="500"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009204" name="Святой магический кольчужный шлем сержанта" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="UNIQUE" price="11197096" race="PC_ALL" restrict="0,0,0,0,0,0,0,0,0,0,65,65,0,65,0,0,0" desc="1897001" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="105"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="156"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="45"/>
+			<add name="MAXHP" value="396" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="76" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="44" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="51" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="85" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000177" price="500"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009205" name="Святой магический тканый обруч сержанта" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="UNIQUE" price="11197096" race="PC_ALL" restrict="0,0,0,0,0,0,0,65,65,0,0,0,0,0,0,0,65" desc="1897003" max_enchant_bonus="0" max_tampering="5">
+		<modifiers>
+			<add name="EVASION" value="110"/>
+			<add name="MAGICAL_RESIST" value="66"/>
+			<add name="PHYSICAL_DEFENSE" value="93"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="85"/>
+			<add name="MAXMP" value="393" bonus="true"/>
+			<add name="MAXHP" value="396" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="76" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="49" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="46" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="85" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000177" price="500"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009206" name="Мифическая диадема отряда Атреи (Блок. щитом)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="UNIQUE" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897005" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="104"/>
+			<add name="MAGICAL_RESIST" value="57"/>
+			<add name="PHYSICAL_DEFENSE" value="190"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="24"/>
+			<add name="MAXHP" value="355" bonus="true"/>
+			<add name="BLOCK" value="133" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="147" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="65" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="91" bonus="true"/>
+			<add name="PHYSICAL_ATTACK" value="4" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="8" bonus="true"/>		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000325" price="500"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009207" name="Мифическая диадема отряда Атреи (Защита от стихий)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="UNIQUE" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897007" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="WIND_RESISTANCE" value="70" bonus="true"/>
+			<add name="WATER_RESISTANCE" value="70" bonus="true"/>
+			<add name="EARTH_RESISTANCE" value="70" bonus="true"/>
+			<add name="FIRE_RESISTANCE" value="70" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="152" bonus="true"/>
+			<add name="MAXHP" value="128" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="60" bonus="true"/>
+			<add name="EVASION" value="77" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="8" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000325" price="500"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009208" name="Мифическая диадема отряда Атреи (Сила исцеления)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="UNIQUE" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897009" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="109"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="158"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="46"/>
+			<add name="MAXHP" value="355" bonus="true"/>
+			<add name="HEAL_BOOST" value="9" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="147" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="65" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="91" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="95" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="8" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000325" price="500"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009209" name="Мифическая диадема отряда Атреи (Маг. защита)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="UNIQUE" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897011" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="114"/>
+			<add name="MAGICAL_RESIST" value="171"/>
+			<add name="PHYSICAL_DEFENSE" value="95"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="83"/>
+			<add name="MAXMP" value="414" bonus="true"/>
+			<add name="MAXHP" value="355" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="2" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="147" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="65" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="91" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="95" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="8" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000325" price="500"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009210" name="Мифическая диадема отряда Атреи (Отмена магии)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="UNIQUE" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897013" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="114"/>
+			<add name="MAGICAL_RESIST" value="66"/>
+			<add name="PHYSICAL_DEFENSE" value="95"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="114"/>
+			<add name="MAXMP" value="414" bonus="true"/>
+			<add name="MAXHP" value="355" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="2" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="147" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="65" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="91" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="95" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="8" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000325" price="500"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009211" name="Мифическая диадема отряда Атреи (Концентрация)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="UNIQUE" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897015" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="114"/>
+			<add name="MAGICAL_RESIST" value="66"/>
+			<add name="PHYSICAL_DEFENSE" value="95"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="83"/>
+			<add name="MAXMP" value="414" bonus="true"/>
+			<add name="MAXHP" value="355" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="2" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="147" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="65" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="91" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="95" bonus="true"/>
+			<add name="CONCENTRATION" value="114" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="8" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000325" price="500"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="125009212" name="Мифическая диадема отряда Атреи (Сила магии)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="UNIQUE" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1897017" max_enchant_bonus="0" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="114"/>
+			<add name="MAGICAL_RESIST" value="66"/>
+			<add name="PHYSICAL_DEFENSE" value="95"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="83"/>
+			<add name="MAXMP" value="414" bonus="true"/>
+			<add name="MAXHP" value="355" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="2" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="147" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="65" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="91" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="144" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="8" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000325" price="500"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="121009101" name="Святое боевое ожерелье сержанта" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="NECKLACE" drop="true" item_type="ABYSS" quality="UNIQUE" price="11197096" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896967" max_tampering="5">
+		<modifiers>
+			<add name="PHYSICAL_ACCURACY" value="28"/>
+			<add name="PARRY" value="23"/>
+			<add name="EVASION" value="28"/>
+			<add name="BLOCK" value="23"/>
+			<add name="MAGICAL_RESIST" value="229"/>
+			<add name="PHYSICAL_DEFENSE" value="38"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="113"/>
+			<add name="MAXHP" value="254" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL" value="41" bonus="true"/>
+			<add name="PHYSICAL_ACCURACY" value="84" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="36" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="45" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="13" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="47" bonus="true"/>
+			<add name="MAXHP" value="168" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="40" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="28" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="23" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="2" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000177" price="500"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="120009101" name="Святая боевая серьга сержанта" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="EARRING" item_type="ABYSS" quality="UNIQUE" price="8397822" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896969" max_tampering="5">
+		<modifiers>
+			<add name="PHYSICAL_ACCURACY" value="21"/>
+			<add name="PARRY" value="17"/>
+			<add name="EVASION" value="21"/>
+			<add name="BLOCK" value="17"/>
+			<add name="MAGICAL_RESIST" value="171"/>
+			<add name="PHYSICAL_DEFENSE" value="28"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="84"/>
+			<add name="MAXHP" value="202" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL" value="31" bonus="true"/>
+			<add name="PHYSICAL_ACCURACY" value="63" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="27" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="34" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="9" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="35" bonus="true"/>
+			<add name="MAXHP" value="118" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="30" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="23" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="18" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="2" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000177" price="500"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="54102" price2="108204"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="122009101" name="Святое боевое кольцо сержанта" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="RING" item_type="ABYSS" quality="UNIQUE" price="5598548" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896971" max_tampering="5">
+		<modifiers>
+			<add name="PHYSICAL_ACCURACY" value="14"/>
+			<add name="PARRY" value="11"/>
+			<add name="EVASION" value="14"/>
+			<add name="BLOCK" value="11"/>
+			<add name="MAGICAL_RESIST" value="114"/>
+			<add name="PHYSICAL_DEFENSE" value="19"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="56"/>
+			<add name="MAXHP" value="151" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL" value="20" bonus="true"/>
+			<add name="PHYSICAL_ACCURACY" value="42" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="22" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="6" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="23" bonus="true"/>
+			<add name="MAXHP" value="68" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="20" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="13" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="2" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000177" price="500"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="123009101" name="Святой боевой пояс сержанта" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="BELT" drop="true" item_type="ABYSS" quality="UNIQUE" price="5598548" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896973" max_tampering="5">
+		<modifiers>
+			<add name="PHYSICAL_ACCURACY" value="14"/>
+			<add name="PARRY" value="11"/>
+			<add name="EVASION" value="14"/>
+			<add name="BLOCK" value="11"/>
+			<add name="MAGICAL_RESIST" value="114"/>
+			<add name="PHYSICAL_DEFENSE" value="19"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="56"/>
+			<add name="MAXHP" value="151" bonus="true"/>
+			<add name="PHYSICAL_ATTACK" value="9" bonus="true"/>
+			<add name="PHYSICAL_ACCURACY" value="42" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="42" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="23" bonus="true"/>
+			<add name="BLOCK" value="48" bonus="true"/>
+			<add name="PARRY" value="36" bonus="true"/>
+			<add name="MAXHP" value="68" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="20" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="3" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="10" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000177" price="500"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="121009102" name="Святое магическое ожерелье сержанта" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="NECKLACE" drop="true" item_type="ABYSS" quality="UNIQUE" price="11197096" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896975" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="19"/>
+			<add name="PARRY" value="23"/>
+			<add name="EVASION" value="28"/>
+			<add name="BLOCK" value="23"/>
+			<add name="MAGICAL_RESIST" value="229"/>
+			<add name="PHYSICAL_DEFENSE" value="38"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="113"/>
+			<add name="MAXHP" value="254" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="12" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="50" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="36" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="45" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="13" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="47" bonus="true"/>
+			<add name="MAXHP" value="168" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="20" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="8" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="11" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="23" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000177" price="500"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="120009102" name="Святая магическая серьга сержанта" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="EARRING" item_type="ABYSS" quality="UNIQUE" price="8397822" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896977" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="14"/>
+			<add name="PARRY" value="17"/>
+			<add name="EVASION" value="21"/>
+			<add name="BLOCK" value="17"/>
+			<add name="MAGICAL_RESIST" value="171"/>
+			<add name="PHYSICAL_DEFENSE" value="28"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="84"/>
+			<add name="MAXHP" value="202" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="9" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="37" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="27" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="34" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="9" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="35" bonus="true"/>
+			<add name="MAXHP" value="118" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="15" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="8" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="8" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="18" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000177" price="500"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="54102" price2="108204"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="122009102" name="Святое магическое кольцо сержанта" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="RING" item_type="ABYSS" quality="UNIQUE" price="5598548" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896979" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="9"/>
+			<add name="PARRY" value="11"/>
+			<add name="EVASION" value="14"/>
+			<add name="BLOCK" value="11"/>
+			<add name="MAGICAL_RESIST" value="114"/>
+			<add name="PHYSICAL_DEFENSE" value="19"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="56"/>
+			<add name="MAXHP" value="151" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="5" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="25" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="18" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="22" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="6" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="23" bonus="true"/>
+			<add name="MAXHP" value="68" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="10" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="8" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="6" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="13" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000177" price="500"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="123009102" name="Святой магический пояс сержанта" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="BELT" drop="true" item_type="ABYSS" quality="UNIQUE" price="5598548" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896981" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="9"/>
+			<add name="PARRY" value="11"/>
+			<add name="EVASION" value="14"/>
+			<add name="BLOCK" value="11"/>
+			<add name="MAGICAL_RESIST" value="114"/>
+			<add name="PHYSICAL_DEFENSE" value="19"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="56"/>
+			<add name="MAXHP" value="151" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="27" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="18" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="42" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="23" bonus="true"/>
+			<add name="BLOCK" value="48" bonus="true"/>
+			<add name="EVASION" value="25" bonus="true"/>
+			<add name="MAXHP" value="68" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="10" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="1" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="10" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000177" price="500"/>
+		</tradein_list>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="121009113" name="Мифическое ожерелье саппорта-сержанта" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="NECKLACE" drop="true" item_type="NORMAL" quality="UNIQUE" price="13436515" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896983" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="20"/>
+			<add name="PARRY" value="25"/>
+			<add name="EVASION" value="31"/>
+			<add name="BLOCK" value="25"/>
+			<add name="MAGICAL_RESIST" value="246"/>
+			<add name="PHYSICAL_DEFENSE" value="41"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="121"/>
+			<add name="MAXHP" value="424" bonus="true"/>
+			<add name="FLY_TIME" value="30" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="54" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="54" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="45" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="73" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="21" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000325" price="500"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="120009113" name="Мифическая серьга саппорта-сержанта" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="EARRING" item_type="NORMAL" quality="UNIQUE" price="10077387" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896985" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="15"/>
+			<add name="PARRY" value="19"/>
+			<add name="EVASION" value="23"/>
+			<add name="BLOCK" value="19"/>
+			<add name="MAGICAL_RESIST" value="184"/>
+			<add name="PHYSICAL_DEFENSE" value="30"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="91"/>
+			<add name="MAXHP" value="318" bonus="true"/>
+			<add name="FLY_TIME" value="22" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="40" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="41" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="34" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="55" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="16" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000325" price="500"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="122009113" name="Мифическое кольцо саппорта-сержанта" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="RING" item_type="NORMAL" quality="UNIQUE" price="6718258" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896987" max_tampering="5">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="10"/>
+			<add name="PARRY" value="12"/>
+			<add name="EVASION" value="15"/>
+			<add name="BLOCK" value="12"/>
+			<add name="MAGICAL_RESIST" value="123"/>
+			<add name="PHYSICAL_DEFENSE" value="20"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="60"/>
+			<add name="MAXHP" value="213" bonus="true"/>
+			<add name="FLY_TIME" value="15" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="27" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="27" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="22" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="36" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="10" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000325" price="500"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="123009113" name="Мифический пояс саппорта-сержанта" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="BELT" drop="true" item_type="NORMAL" quality="UNIQUE" price="1074921" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896989" max_tampering="5" temp_exchange_time="10">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="9"/>
+			<add name="PARRY" value="12"/>
+			<add name="EVASION" value="15"/>
+			<add name="BLOCK" value="12"/>
+			<add name="MAGICAL_RESIST" value="121"/>
+			<add name="PHYSICAL_DEFENSE" value="20"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="60"/>
+			<add name="MAXHP" value="188" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="27" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="23" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="29" bonus="true"/>
+			<add name="BLOCK" value="64" bonus="true"/>
+			<add name="EVASION" value="32" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="500"/>
+			<tradein_item id="186000325" price="500"/>
+		</tradein_list>
+	</item_template>
+	<item_template id="121009001" name="Боевое ожерелье солдата" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="NECKLACE" drop="true" item_type="ABYSS" quality="UNIQUE" price="11197096" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896705" max_tampering="0">
+		<modifiers>
+			<add name="PHYSICAL_ACCURACY" value="28"/>
+			<add name="PARRY" value="23"/>
+			<add name="EVASION" value="28"/>
+			<add name="BLOCK" value="23"/>
+			<add name="MAGICAL_RESIST" value="229"/>
+			<add name="PHYSICAL_DEFENSE" value="38"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="113"/>
+			<add name="MAXHP" value="254" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL" value="41" bonus="true"/>
+			<add name="PHYSICAL_ACCURACY" value="84" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="36" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="45" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="13" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="72" bonus="true"/>
+			<add name="MAXHP" value="168" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="40" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="28" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="23" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="2" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="1000"/>
+		<disposition id="188950017" count="4"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="120009001" name="Боевая серьга солдата" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="EARRING" item_type="ABYSS" quality="UNIQUE" price="8397822" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896707" max_tampering="0">
+		<modifiers>
+			<add name="PHYSICAL_ACCURACY" value="21"/>
+			<add name="PARRY" value="17"/>
+			<add name="EVASION" value="21"/>
+			<add name="BLOCK" value="17"/>
+			<add name="MAGICAL_RESIST" value="171"/>
+			<add name="PHYSICAL_DEFENSE" value="28"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="84"/>
+			<add name="MAXHP" value="202" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL" value="31" bonus="true"/>
+			<add name="PHYSICAL_ACCURACY" value="63" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="27" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="34" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="9" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="60" bonus="true"/>
+			<add name="MAXHP" value="118" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="30" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="23" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="18" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="2" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="1000"/>
+		<disposition id="188950017" count="3"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="54102" price2="108204"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="122009001" name="Боевое кольцо солдата" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="RING" item_type="ABYSS" quality="UNIQUE" price="5598548" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896709" max_tampering="0">
+		<modifiers>
+			<add name="PHYSICAL_ACCURACY" value="14"/>
+			<add name="PARRY" value="11"/>
+			<add name="EVASION" value="14"/>
+			<add name="BLOCK" value="11"/>
+			<add name="MAGICAL_RESIST" value="114"/>
+			<add name="PHYSICAL_DEFENSE" value="19"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="56"/>
+			<add name="MAXHP" value="151" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL" value="20" bonus="true"/>
+			<add name="PHYSICAL_ACCURACY" value="42" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="22" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="6" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="23" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="31" bonus="true"/>
+			<add name="MAXHP" value="68" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="20" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="13" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="2" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="1000"/>
+		<disposition id="188950017" count="2"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="123009001" name="Боевой пояс солдата" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="BELT" drop="true" item_type="ABYSS" quality="UNIQUE" price="5598548" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896711" max_tampering="0">
+		<modifiers>
+			<add name="PHYSICAL_ACCURACY" value="14"/>
+			<add name="PARRY" value="11"/>
+			<add name="EVASION" value="14"/>
+			<add name="BLOCK" value="11"/>
+			<add name="MAGICAL_RESIST" value="114"/>
+			<add name="PHYSICAL_DEFENSE" value="19"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="56"/>
+			<add name="MAXHP" value="151" bonus="true"/>
+			<add name="PHYSICAL_ATTACK" value="9" bonus="true"/>
+			<add name="PHYSICAL_ACCURACY" value="42" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="42" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="23" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="31" bonus="true"/>
+			<add name="BLOCK" value="48" bonus="true"/>
+			<add name="PARRY" value="36" bonus="true"/>
+			<add name="MAXHP" value="68" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ACCURACY" value="20" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL" value="3" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_ATTACK" value="10" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="1000"/>
+		<disposition id="188950017" count="2"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="121009002" name="Магическое ожерелье солдата" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="NECKLACE" drop="true" item_type="ABYSS" quality="UNIQUE" price="11197096" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896713" max_tampering="0">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="19"/>
+			<add name="PARRY" value="23"/>
+			<add name="EVASION" value="28"/>
+			<add name="BLOCK" value="23"/>
+			<add name="MAGICAL_RESIST" value="229"/>
+			<add name="PHYSICAL_DEFENSE" value="38"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="113"/>
+			<add name="MAXHP" value="254" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="12" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="50" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="36" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="45" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="13" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="72" bonus="true"/>
+			<add name="MAXHP" value="168" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="20" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="8" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="11" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="23" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="1000"/>
+		<disposition id="188950017" count="4"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="72136" price2="144272"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="120009002" name="Магическая серьга солдата" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="EARRING" item_type="ABYSS" quality="UNIQUE" price="8397822" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896715" max_tampering="0">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="14"/>
+			<add name="PARRY" value="17"/>
+			<add name="EVASION" value="21"/>
+			<add name="BLOCK" value="17"/>
+			<add name="MAGICAL_RESIST" value="171"/>
+			<add name="PHYSICAL_DEFENSE" value="28"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="84"/>
+			<add name="MAXHP" value="202" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="9" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="37" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="27" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="34" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="9" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="60" bonus="true"/>
+			<add name="MAXHP" value="118" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="15" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="8" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="8" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="18" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="1000"/>
+		<disposition id="188950017" count="3"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="54102" price2="108204"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="122009002" name="Магическое кольцо солдата" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="RING" item_type="ABYSS" quality="UNIQUE" price="5598548" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896717" max_tampering="0">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="9"/>
+			<add name="PARRY" value="11"/>
+			<add name="EVASION" value="14"/>
+			<add name="BLOCK" value="11"/>
+			<add name="MAGICAL_RESIST" value="114"/>
+			<add name="PHYSICAL_DEFENSE" value="19"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="56"/>
+			<add name="MAXHP" value="151" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="5" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="25" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="18" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="22" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="6" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="23" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="31" bonus="true"/>
+			<add name="MAXHP" value="68" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="10" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="8" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="6" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="13" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="1000"/>
+		<disposition id="188950017" count="2"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="123009002" name="Магический пояс солдата" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="BELT" drop="true" item_type="ABYSS" quality="UNIQUE" price="5598548" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896719" max_tampering="0">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="9"/>
+			<add name="PARRY" value="11"/>
+			<add name="EVASION" value="14"/>
+			<add name="BLOCK" value="11"/>
+			<add name="MAGICAL_RESIST" value="114"/>
+			<add name="PHYSICAL_DEFENSE" value="19"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="56"/>
+			<add name="MAXHP" value="151" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="27" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="18" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="42" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="23" bonus="true"/>
+			<add name="BLOCK" value="48" bonus="true"/>
+			<add name="EVASION" value="25" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="31" bonus="true"/>
+			<add name="MAXHP" value="68" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_ACCURACY" value="10" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="18" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL" value="1" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="BOOST_MAGICAL_SKILL" value="10" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="4" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="1000"/>
+		<disposition id="188950017" count="2"/>
+		<improve way="2" level="2" burn_attack="4" burn_defend="28" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="121009013" name="Ожерелье саппорта-солдата" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="NECKLACE" drop="true" item_type="NORMAL" quality="UNIQUE" price="13436515" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896721" max_tampering="0">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="20"/>
+			<add name="PARRY" value="25"/>
+			<add name="EVASION" value="31"/>
+			<add name="BLOCK" value="25"/>
+			<add name="MAGICAL_RESIST" value="246"/>
+			<add name="PHYSICAL_DEFENSE" value="41"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="121"/>
+			<add name="MAXHP" value="424" bonus="true"/>
+			<add name="FLY_TIME" value="30" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="54" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="54" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="45" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="73" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="21" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="1000"/>
+		<disposition id="188950019" count="4"/>
+	</item_template>
+	<item_template id="120009013" name="Серьга саппорта-солдата" level="65" cName="custom_item" mask="69704" max_stack_count="1" item_group="EARRING" item_type="NORMAL" quality="UNIQUE" price="10077387" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896723" max_tampering="0">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="15"/>
+			<add name="PARRY" value="19"/>
+			<add name="EVASION" value="23"/>
+			<add name="BLOCK" value="19"/>
+			<add name="MAGICAL_RESIST" value="184"/>
+			<add name="PHYSICAL_DEFENSE" value="30"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="91"/>
+			<add name="MAXHP" value="318" bonus="true"/>
+			<add name="FLY_TIME" value="22" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="40" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="41" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="34" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="55" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="16" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="1000"/>
+		<disposition id="188950019" count="3"/>
+	</item_template>
+	<item_template id="122009013" name="Кольцо саппорта-солдата" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="RING" item_type="NORMAL" quality="UNIQUE" price="6718258" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896725" max_tampering="0">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="10"/>
+			<add name="PARRY" value="12"/>
+			<add name="EVASION" value="15"/>
+			<add name="BLOCK" value="12"/>
+			<add name="MAGICAL_RESIST" value="123"/>
+			<add name="PHYSICAL_DEFENSE" value="20"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="60"/>
+			<add name="MAXHP" value="213" bonus="true"/>
+			<add name="FLY_TIME" value="15" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="27" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="27" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="22" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="36" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="31" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="10" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="1000"/>
+		<disposition id="188950019" count="2"/>
+	</item_template>
+	<item_template id="123009013" name="Пояс саппорта-солдата" level="65" cName="custom_item" mask="65608" max_stack_count="1" item_group="BELT" drop="true" item_type="NORMAL" quality="UNIQUE" price="1074921" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896727" max_tampering="0" temp_exchange_time="10">
+		<modifiers>
+			<add name="MAGICAL_ACCURACY" value="9"/>
+			<add name="PARRY" value="12"/>
+			<add name="EVASION" value="15"/>
+			<add name="BLOCK" value="12"/>
+			<add name="MAGICAL_RESIST" value="121"/>
+			<add name="PHYSICAL_DEFENSE" value="20"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="60"/>
+			<add name="MAXHP" value="188" bonus="true"/>
+			<add name="MAGICAL_ACCURACY" value="27" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="23" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="29" bonus="true"/>
+			<add name="BLOCK" value="64" bonus="true"/>
+			<add name="EVASION" value="32" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="31" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="1"/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="1000"/>
+		<disposition id="188950019" count="2"/>
+	</item_template>
+	<item_template id="187003000" name="Крылья солдата" level="65" cName="custom_item" mask="4680" max_stack_count="1" item_group="WING" item_type="ABYSS" quality="UNIQUE" price="20154773" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896759">
+		<modifiers>
+			<add name="MAXHP" value="304" bonus="true"/>
+			<add name="FLY_TIME" value="85" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="68" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="18" bonus="true"/>
+			<add name="MAGICAL_CRITICAL_RESIST" value="3" bonus="true"/>
+			<add name="MAXHP" value="170" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="11" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="19" bonus="true">
+				<conditions>
+					<charge value="1"/>
+				</conditions>
+			</add>
+			<add name="PHYSICAL_CRITICAL_RESIST" value="20" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="MAGICAL_CRITICAL_RESIST" value="10" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+			<add name="PVP_ATTACK_RATIO" value="15" bonus="true">
+				<conditions>
+					<charge value="2"/>
+				</conditions>
+			</add>
+		</modifiers>
+		<actions>
+			<remodel type="2"/>
+		</actions>
+		<acquisition type="ABYSS" item="186000242" count="284" ap="2748060"/>
+		<improve way="2" level="2" burn_attack="24" burn_defend="8" price1="36068" price2="72136"/>
+		<uselimits rank_min="9" purchable_rank_min="9"/>
+	</item_template>
+	<item_template id="187103000" name="+5 Перо солдата (Физ. атака)" level="65" cName="custom_item" mask="4158" max_stack_count="1" item_group="PLUME" item_type="NORMAL" quality="COMMON" price="5000" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1896755" enchant_name="TSHIRT_TEST1" max_enchant="10">
+		<modifiers>
+			<add name="PHYSICAL_ATTACK" value="21" bonus="true"/>
+			<add name="MAXHP" value="750" bonus="true"/>
+		</modifiers>
+	</item_template>
+	<item_template id="187103001" name="+5 Перо солдата (Маг. атака)" level="55" cName="custom_item" mask="4158" max_stack_count="1" item_group="PLUME" item_type="NORMAL" quality="COMMON" price="100000" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1896757" enchant_name="TSHIRT_TEST2" max_enchant="10">
+		<modifiers>
+			<add name="BOOST_MAGICAL_SKILL" value="105" bonus="true"/>
+			<add name="MAXHP" value="750" bonus="true"/>
+		</modifiers>
+	</item_template>
+	<item_template id="125009900" name="Боевой латный шлем солдата" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="UNIQUE" price="11197096" race="PC_ALL" restrict="0,65,65,0,0,0,0,0,0,0,0,0,0,0,0,0,0" desc="1896729" max_enchant_bonus="0" max_tampering="0">
+		<modifiers>
+			<add name="EVASION" value="100"/>
+			<add name="MAGICAL_RESIST" value="56"/>
+			<add name="PHYSICAL_DEFENSE" value="187"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="22"/>
+			<add name="MAXHP" value="396" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="139" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="44" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="51" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="85" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+	</item_template>
+	<item_template id="125009901" name="Боевой кожаный шлем солдата" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="UNIQUE" price="11197096" race="PC_ALL" restrict="0,0,0,0,65,65,0,0,0,0,0,0,0,0,65,0,0" desc="1896731" max_enchant_bonus="0" max_tampering="0">
+		<modifiers>
+			<add name="EVASION" value="118"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="124"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="82"/>
+			<add name="MAXHP" value="396" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="139" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="44" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="51" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="85" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+	</item_template>
+	<item_template id="125009902" name="Магическая кожаная шапка солдата" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="UNIQUE" price="11197096" race="PC_ALL" restrict="0,0,0,0,65,65,0,0,0,0,0,0,0,0,65,0,0" desc="1896733" max_enchant_bonus="0" max_tampering="0">
+		<modifiers>
+			<add name="EVASION" value="118"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="124"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="82"/>
+			<add name="MAXHP" value="396" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="76" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="44" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="51" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="85" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+	</item_template>
+	<item_template id="125009903" name="Боевой кольчужный шлем солдата" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="UNIQUE" price="11197096" race="PC_ALL" restrict="0,0,0,0,0,0,0,0,0,0,65,65,0,65,0,0,0" desc="1896735" max_enchant_bonus="0" max_tampering="0">
+		<modifiers>
+			<add name="EVASION" value="105"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="156"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="45"/>
+			<add name="MAXHP" value="396" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="139" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="44" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="51" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="85" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+	</item_template>
+	<item_template id="125009904" name="Магический кольчужный шлем солдата" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="UNIQUE" price="11197096" race="PC_ALL" restrict="0,0,0,0,0,0,0,0,0,0,65,65,0,65,0,0,0" desc="1896737" max_enchant_bonus="0" max_tampering="0">
+		<modifiers>
+			<add name="EVASION" value="105"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="156"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="45"/>
+			<add name="MAXHP" value="396" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="76" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="44" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="51" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="85" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+	</item_template>
+	<item_template id="125009905" name="Магический тканый обруч солдата" level="65" cName="custom_item" mask="102984" max_stack_count="1" item_group="HEAD" item_type="ABYSS" quality="UNIQUE" price="11197096" race="PC_ALL" restrict="0,0,0,0,0,0,0,65,65,0,0,0,0,0,0,0,65" desc="1896739" max_enchant_bonus="0" max_tampering="0">
+		<modifiers>
+			<add name="EVASION" value="110"/>
+			<add name="MAGICAL_RESIST" value="66"/>
+			<add name="PHYSICAL_DEFENSE" value="93"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="85"/>
+			<add name="MAXMP" value="393" bonus="true"/>
+			<add name="MAXHP" value="396" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="76" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="49" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="46" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="85" bonus="true"/>
+			<rate name="FLY_SPEED" value="10" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="25" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+	</item_template>
+	<item_template id="125009906" name="Диадема защиты младшего отряда Атреи (Блок. щитом)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="UNIQUE" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896741" max_enchant_bonus="0" max_tampering="0" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="104"/>
+			<add name="MAGICAL_RESIST" value="57"/>
+			<add name="PHYSICAL_DEFENSE" value="190"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="24"/>
+			<add name="MAXHP" value="355" bonus="true"/>
+			<add name="BLOCK" value="133" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="147" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="65" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="91" bonus="true"/>
+			<add name="PHYSICAL_ATTACK" value="4" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="8" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+	</item_template>
+	<item_template id="125009907" name="Диадема защиты младшего отряда Атреи (Защита от стихий)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="UNIQUE" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896743" max_enchant_bonus="0" max_tampering="0" temp_exchange_time="10">
+		<modifiers>
+			<add name="WIND_RESISTANCE" value="70" bonus="true"/>
+			<add name="WATER_RESISTANCE" value="70" bonus="true"/>
+			<add name="EARTH_RESISTANCE" value="70" bonus="true"/>
+			<add name="FIRE_RESISTANCE" value="70" bonus="true"/>
+			<add name="MAGICAL_RESIST" value="152" bonus="true"/>
+			<add name="MAXHP" value="128" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="60" bonus="true"/>
+			<add name="EVASION" value="77" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="8" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+	</item_template>
+	<item_template id="125009908" name="Диадема защиты младшего отряда Атреи (Сила исцеления)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="UNIQUE" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896745" max_enchant_bonus="0" max_tampering="0" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="109"/>
+			<add name="MAGICAL_RESIST" value="61"/>
+			<add name="PHYSICAL_DEFENSE" value="158"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="46"/>
+			<add name="MAXHP" value="355" bonus="true"/>
+			<add name="HEAL_BOOST" value="9" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="147" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="65" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="91" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="95" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="8" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+	</item_template>
+	<item_template id="125009909" name="Диадема защиты младшего отряда Атреи (Маг. защита)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="UNIQUE" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896747" max_enchant_bonus="0" max_tampering="0" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="114"/>
+			<add name="MAGICAL_RESIST" value="171"/>
+			<add name="PHYSICAL_DEFENSE" value="95"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="83"/>
+			<add name="MAXMP" value="414" bonus="true"/>
+			<add name="MAXHP" value="355" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="2" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="147" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="65" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="91" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="95" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="8" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+	</item_template>
+	<item_template id="125009910" name="Диадема защиты младшего отряда Атреи (Отмена магии)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="UNIQUE" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896749" max_enchant_bonus="0" max_tampering="0" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="114"/>
+			<add name="MAGICAL_RESIST" value="66"/>
+			<add name="PHYSICAL_DEFENSE" value="95"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="114"/>
+			<add name="MAXMP" value="414" bonus="true"/>
+			<add name="MAXHP" value="355" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="2" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="147" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="65" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="91" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="95" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="8" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+	</item_template>
+	<item_template id="125009911" name="Диадема защиты младшего отряда Атреи (Концентрация)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="UNIQUE" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896751" max_enchant_bonus="0" max_tampering="0" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="114"/>
+			<add name="MAGICAL_RESIST" value="66"/>
+			<add name="PHYSICAL_DEFENSE" value="95"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="83"/>
+			<add name="MAXMP" value="414" bonus="true"/>
+			<add name="MAXHP" value="355" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="2" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="147" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="65" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="91" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="95" bonus="true"/>
+			<add name="CONCENTRATION" value="114" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="8" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+	</item_template>
+	<item_template id="125009912" name="Диадема защиты младшего отряда Атреи (Сила магии)" level="65" cName="custom_item" mask="37452" max_stack_count="1" item_group="HEAD" item_type="NORMAL" quality="UNIQUE" price="2149842" race="PC_ALL" restrict="65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65,65" desc="1896753" max_enchant_bonus="0" max_tampering="0" temp_exchange_time="10">
+		<modifiers>
+			<add name="EVASION" value="114"/>
+			<add name="MAGICAL_RESIST" value="66"/>
+			<add name="PHYSICAL_DEFENSE" value="95"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="83"/>
+			<add name="MAXMP" value="414" bonus="true"/>
+			<add name="MAXHP" value="355" bonus="true"/>
+			<add name="MAGICAL_CRITICAL" value="2" bonus="true"/>
+			<add name="PHYSICAL_DEFENSE" value="147" bonus="true"/>
+			<add name="MAGIC_SKILL_BOOST_RESIST" value="65" bonus="true"/>
+			<add name="PHYSICAL_CRITICAL_DAMAGE_REDUCE" value="91" bonus="true"/>
+			<add name="BOOST_MAGICAL_SKILL" value="144" bonus="true"/>
+			<add name="PVP_DEFEND_RATIO" value="8" bonus="true"/>
+			<add name="PVP_ATTACK_RATIO" value="25" bonus="true"/>
+		</modifiers>
+		<actions>
+			<remodel type="0"/>
+		</actions>
+	</item_template>
+ </item_templates>

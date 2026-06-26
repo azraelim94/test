@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<npc_trade_list>
+	<tradelist_template npc_id="299117" npc_type="REWARD">
+		<tradelist id="6379"/>
+		<tradelist id="6380"/>
+		<tradelist id="6381"/>
+		<tradelist id="6382"/>
+		<tradelist id="6383"/>
+		<tradelist id="6384"/>
+	</tradelist_template>
+	<tradelist_template npc_id="299116" npc_type="REWARD">
+		<tradelist id="6356"/>
+		<tradelist id="6357"/>
+		<tradelist id="6358"/>
+		<tradelist id="6359"/>
+		<tradelist id="6360"/>
+		<tradelist id="6376"/>
+		<tradelist id="6377"/>
+	</tradelist_template>
+
+	<tradelist_template npc_id="299115" npc_type="REWARD">
+		<tradelist id="6351"/>
+		<tradelist id="6352"/>
+		<tradelist id="6353"/>
+		<tradelist id="6354"/>
+		<tradelist id="6355"/>
+	</tradelist_template>
+	<tradelist_template npc_id="299218" npc_type="REWARD">
+		<tradelist id="6343"/>
+		<tradelist id="6344"/>
+		<tradelist id="6345"/>
+		<tradelist id="6346"/>
+		<tradelist id="6347"/>
+		<tradelist id="6348"/>
+	</tradelist_template>
+	<tradelist_template npc_id="299217" npc_type="REWARD">
+		<tradelist id="6338"/>
+		<tradelist id="6339"/>
+		<tradelist id="6340"/>
+		<tradelist id="6341"/>
+		<tradelist id="6342"/>
+	</tradelist_template>
+	<tradelist_template npc_id="299114" npc_type="REWARD">
+		<tradelist id="6334"/>
+		<tradelist id="6335"/>
+		<tradelist id="6336"/>
+		<tradelist id="6337"/>
+	</tradelist_template>
+	<tradelist_template npc_id="299216" npc_type="REWARD">
+		<tradelist id="6333"/>
+		<tradelist id="6349"/>
+		<tradelist id="6350"/>
+	</tradelist_template>
+	<tradelist_template npc_id="299215" npc_type="REWARD">
+		<tradelist id="6328"/>
+		<tradelist id="6329"/>
+		<tradelist id="6330"/>
+		<tradelist id="6331"/>
+		<tradelist id="6332"/>
+	</tradelist_template>
+	<tradelist_template npc_id="299113" npc_type="REWARD">
+		<tradelist id="6324"/>
+		<tradelist id="6325"/>
+		<tradelist id="6326"/>
+		<tradelist id="6327"/>
+	</tradelist_template>
+	<tradelist_template npc_id="299112" npc_type="REWARD">
+		<tradelist id="6319"/>
+		<tradelist id="6318"/>
+		<tradelist id="6320"/>
+		<tradelist id="6321"/>
+		<tradelist id="6322"/>
+	</tradelist_template>
+	<tradelist_template npc_id="299111" npc_type="REWARD">
+		<tradelist id="6313"/>
+		<tradelist id="6314"/>
+		<tradelist id="6315"/>
+		<tradelist id="6316"/>
+		<tradelist id="6317"/>
+	</tradelist_template>
+	<tradelist_template npc_id="299214" npc_type="REWARD">
+		<tradelist id="6307"/>
+		<tradelist id="6306"/>
+		<tradelist id="6309"/>
+		<tradelist id="6308"/>
+		<tradelist id="6310"/>
+		<tradelist id="6311"/>
+	</tradelist_template>
+	<tradelist_template npc_id="299213" npc_type="REWARD">
+		<tradelist id="6300"/>
+		<tradelist id="6301"/>
+		<tradelist id="6302"/>
+		<tradelist id="6305"/>
+		<tradelist id="6304"/>
+		<tradelist id="6385"/>
+		<tradelist id="6378"/>
+	</tradelist_template>
+	<tradelist_template npc_id="299212" npc_type="REWARD">
+		<tradelist id="6300"/>
+		<tradelist id="6301"/>
+		<tradelist id="6302"/>
+		<tradelist id="6305"/>
+		<tradelist id="6303"/>
+		<tradelist id="6385"/>
+		<tradelist id="6378"/>
+	</tradelist_template>
+	<tradelist_template npc_id="299211" npc_type="REWARD">
+		<tradelist id="6217"/>
+		<tradelist id="6218"/>
+		<tradelist id="6219"/>
+		<tradelist id="6220"/>
+		<tradelist id="6221"/>
+		<tradelist id="6312"/>
+	</tradelist_template>
+	<tradelist_template npc_id="290804" npc_type="REWARD">
+		<tradelist id="6217"/>
+		<tradelist id="6218"/>
+		<tradelist id="6219"/>
+		<tradelist id="6220"/>
+		<tradelist id="6221"/>
+	</tradelist_template>
+</npc_trade_list>

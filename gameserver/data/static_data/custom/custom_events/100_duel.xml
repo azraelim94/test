@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custom_events xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="custom_events.xsd">
+	<!-- DUEL -->
+	<custom_event event_id="100" world_id="120080000" instance_type="PEACE" permanent_instance="true" is_enabled="true" run_at_startup="true" allowed_classes="ALL">
+		<restrictions fly="true" ride="true" goodstones="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Дуэль локация" announce="" dialog="Переместиться в зону для дуэлей?"/>
+			<description language="ENGLISH" name="Duel Square" announce="" dialog="Move to the duel zone?"/>
+			<description language="CHINA" name="决斗地点" announce="" dialog="移到决斗区域？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="206247" x="1547.4161" y="1479.334" z="565.97534" h="46"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="206247" x="1305.8735" y="1342.4606" z="204.42003" h="61"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 7 ? * *" duration="14440" schedule_type="SELF_EXPRESSION"/>
+		</schedule_group>
+		<registration_properties entry_type="SINGLE" teleport_type="NORMAL" players_required="1" teams_required="0" max_players_required="false" remove_group="false" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true"/>
+			<entry_points>
+				<point x="370.19513" y="426.47043" z="19.875" h="66"/>
+			</entry_points>
+		<spawns>
+        <spawn npc_id="701000" respawn_time="295">
+            <spot x="377.99445" y="527.2796" z="19.875" h="30"/>
+            <spot x="474.0929" y="539.95337" z="19.875" h="26"/>
+            <spot x="584.1127" y="544.37054" z="19.875" h="28"/>
+            <spot x="563.03375" y="540.9216" z="19.875" h="31"/>
+            <spot x="635.4058" y="539.3434" z="19.875" h="29"/>
+        </spawn>
+        <spawn npc_id="206247" respawn_time="295">
+            <spot x="351.07745" y="431.611" z="20.408346" h="112"/>
+            <spot x="490.71213" y="507.80908" z="19.875" h="88"/>
+            <spot x="426.30286" y="507.87738" z="19.875" h="90"/>
+            <spot x="546.7256" y="508.1956" z="19.875" h="91"/>
+            <spot x="422.07977" y="344.936" z="19.875" h="7"/>
+            <spot x="428.06458" y="265.38092" z="19.875" h="1"/>
+            <spot x="503.21588" y="226.35126" z="19.875" h="33"/>
+        </spawn>
+        <spawn npc_id="229717" respawn_time="295">
+            <spot x="547.7965" y="248.99301" z="19.875" h="44"/>
+        </spawn>
+        <spawn npc_id="203711" respawn_time="295">
+            <spot x="353.4363" y="437.61255" z="20.445461" h="112"/>
+        </spawn>
+        <spawn npc_id="204061" respawn_time="295">
+            <spot x="347.6424" y="426.27222" z="20.289364" h="106"/>
+        </spawn>
+        <spawn npc_id="203750" respawn_time="295">
+            <spot x="347.52005" y="408.44974" z="19.875" h="16"/>
+        </spawn>
+        <spawn npc_id="204072" respawn_time="295">
+            <spot x="350.88986" y="404.23074" z="19.403843" h="16"/>
+        </spawn>
+        <spawn npc_id="700571" respawn_time="295">
+            <spot x="379.57718" y="490.41333" z="19.875" h="89"/>
+            <spot x="414.32382" y="490.89615" z="19.875" h="90"/>
+            <spot x="452.21802" y="490.85596" z="19.875" h="90"/>
+            <spot x="488.25122" y="490.63223" z="19.875" h="89"/>
+            <spot x="528.80164" y="490.07468" z="19.875" h="74"/>
+            <spot x="570.34064" y="490.21393" z="19.875" h="87"/>
+        </spawn>
+		</spawns>
+		<npc_templates>
+			<npc_template npc_id="206247" level="80" name="Duel Master" name_id="477065" height="3.24" title_id="466595" group_drop="DRAKANSCOUTF" rank="EXPERT" rating="ELITE" race="BROWNIE" tribe="FIELD_OBJECT_ALL" type="GENERAL" ai="instructor_nagiba" srange="12" arange="2" adelay="2100" arate="1000" hpgauge="13">
+				<stats maxHp="155778" maxXp="6019" main_hand_attack="1417" main_hand_accuracy="2595" pdef="1280" mresist="1700" power="1008" evasion="2838" accuracy="1896" phys_crit_resist="281">
+					<speeds walk="1.92" group_walk="2.9" run="9" run_fight="9" group_run_fight="11.25"/>
+				</stats>
+				<equipment>
+					<item>125003781</item>
+					<item>110900440</item>
+					<item>102001080</item>
+				</equipment>
+				<bound_radius front="0.45" side="0.225" upper="3.24"/>
+				<talk_info distance="10" is_dialog="false"/>
+			</npc_template>
+			<npc_template npc_id="229717" level="65" name="Ремонт" name_id="467133" height="4" group_drop="TREASUREBOX2" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_ALL" type="GENERAL" ai="chest" adelay="2000" hpgauge="3">
+				<stats maxHp="1" maxXp="5419" main_hand_attack="577" main_hand_accuracy="2347" pdef="1160" mresist="1433" power="452" evasion="2268" accuracy="1322" phys_crit_resist="122"/>
+				<bound_radius front="0.5" side="0.7" upper="4"/>
+				<talk_info distance="5" delay="3" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="700571" level="1" name="training dummy" name_id="371520" height="2" group_drop="NONE" rank="NOVICE" rating="NORMAL" tribe="DUMMY" type="MONSTER" ai="noaction" adelay="2000" hpgauge="2">
+				<stats maxHp="99999999" maxXp="5012" main_hand_attack="10" main_hand_accuracy="43" pdef="100" mresist="224" power="2" evasion="40" accuracy="93" phys_crit_resist="2"/>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+			</npc_template>
+			<npc_template npc_id="203711" level="80" name="Stigmas master" name_id="351215" height="2" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="10" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="9426" maxXp="4015" main_hand_attack="375" main_hand_accuracy="1739" pdef="880" mresist="1114" power="300" evasion="1680" accuracy="920" phys_crit_resist="90">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900855</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="4 125" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="204061" level="80" name="Stigmas master" name_id="352310" height="2" title_id="466595" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="9426" maxXp="4015" main_hand_attack="375" main_hand_accuracy="1739" pdef="880" mresist="1114" power="300" evasion="1680" accuracy="920" phys_crit_resist="90">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900778</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="4 125" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="203750" level="80" name="Warehouse" name_id="351242" height="2" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="10" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="1392" maxXp="1015" main_hand_attack="75" main_hand_accuracy="434" pdef="280" mresist="430" power="60" evasion="420" accuracy="230" phys_crit_resist="23">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900955</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="26" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="204072" level="80" name="Warehouse" name_id="352314" height="2" title_id="466595" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="1392" maxXp="1015" main_hand_attack="75" main_hand_accuracy="434" pdef="280" mresist="430" power="60" evasion="420" accuracy="230" phys_crit_resist="23">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900955</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="26" can_talk_invisible="false"/>
+			</npc_template>	
+		</npc_templates>
+	</custom_event>
+</custom_events>

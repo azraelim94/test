@@ -1,0 +1,373 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custom_events xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="custom_events.xsd">
+	<!-- Арака -->
+	<custom_event event_id="2560" world_id="300250000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="false" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" leave_group="true" leave_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="BG Survivor 12x12" announce="Запущен ивент: BG Survivor 12x12" dialog="BG Survivor 12x12: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="BG Survivor 12x12" announce="Event started: BG Survivor 12x12" dialog="BG Survivor 12x12: Register?"/>
+			<description language="CHINA" name="BG Survivor 12x12" announce="活动启动： BG Survivor 12x12" dialog="BG Survivor 12x12: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290924" x="110.856285" y="1622.1348" z="295.8338" h="0"/>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290924" x="112.91397" y="1871.7837" z="295.2438" h="2"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+			<schedule start="0 30 20 ? * *" duration="25" schedule_type="RANDOM_BG_AFTER_SIEGE"/>
+		</schedule_group>
+		<registration_properties entry_type="COMBO_TVT" players_required="24" teams_required="2" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="874.87885" y="952.54596" z="348.625" h="76"/>
+            <point x="716.2894" y="888.7838" z="349.125" h="3"/>
+		</entry_points>
+		<spawns>
+			<spawn npc_id="701000">
+				<spot x="908.0116" y="866.20856" z="336.13586" h="4"/>
+				<spot x="909.4662" y="899.5019" z="330.0" h="112"/>
+				<spot x="935.322" y="951.8395" z="331.1329" h="118"/>
+			</spawn>
+			<spawn npc_id="283803" respawn_time="1">
+				<spot x="789.7522" y="996.4746" z="362.55032" h="90"/>
+				<spot x="794.2753" y="996.12006" z="362.55032" h="90"/>
+				<spot x="785.2865" y="996.2215" z="362.55032" h="92"/>
+				<spot x="917.3384" y="855.3839" z="334.98956" h="67"/>
+				<spot x="916.3357" y="863.15936" z="334.43707" h="58"/>
+				<spot x="919.23206" y="846.48834" z="335.96948" h="58"/>
+				<spot x="914.6428" y="872.8592" z="334.53558" h="59"/>
+				<spot x="910.3888" y="885.05206" z="334.77066" h="60"/>
+				<spot x="919.40063" y="898.14087" z="329.1162" h="60"/>
+				<spot x="923.60443" y="909.02686" z="328.625" h="51"/>
+				<spot x="931.9852" y="914.9861" z="328.62152" h="50"/>
+				<spot x="935.3301" y="925.64136" z="330.30713" h="39"/>
+				<spot x="931.8718" y="848.2188" z="333.86368" h="62"/>
+				<spot x="930.79144" y="857.44916" z="333.14438" h="62"/>
+				<spot x="929.8728" y="867.39404" z="332.20947" h="53"/>
+				<spot x="930.6645" y="876.9681" z="331.02295" h="58"/>
+				<spot x="931.7561" y="890.3784" z="329.97635" h="58"/>
+				<spot x="944.58954" y="966.9334" z="330.5" h="59"/>
+				<spot x="944.3632" y="958.2101" z="330.6023" h="59"/>
+				<spot x="944.0241" y="949.3061" z="330.99548" h="59"/>
+				<spot x="941.2559" y="932.20105" z="330.5465" h="51"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<!-- Гнездо владыки песка -->
+	<custom_event event_id="2561" world_id="300380000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="false" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" leave_group="true" leave_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="BG Survivor 12x12" announce="Запущен ивент: BG Survivor 12x12" dialog="BG Survivor 12x12: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="BG Survivor 12x12" announce="Event started: BG Survivor 12x12" dialog="BG Survivor 12x12: Register?"/>
+			<description language="CHINA" name="BG Survivor 12x12" announce="活动启动： BG Survivor 12x12" dialog="BG Survivor 12x12: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290924" x="110.856285" y="1622.1348" z="295.8338" h="0"/>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290924" x="112.91397" y="1871.7837" z="295.2438" h="2"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+			<schedule start="0 30 20 ? * *" duration="25" schedule_type="RANDOM_BG_AFTER_SIEGE"/>
+		</schedule_group>
+		<registration_properties entry_type="COMBO_TVT" players_required="24" teams_required="2" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="545.5196" y="570.53296" z="105.35882" h="77"/>
+            <point x="486.43893" y="497.32977" z="105.47977" h="16"/>
+		</entry_points>
+	</custom_event>
+	<!--Эншар -->
+	<custom_event event_id="2562" world_id="220080000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="false" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" leave_group="true" leave_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="BG Survivor 12x12" announce="Запущен ивент: BG Survivor 12x12" dialog="BG Survivor 12x12: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="BG Survivor 12x12" announce="Event started: BG Survivor 12x12" dialog="BG Survivor 12x12: Register?"/>
+			<description language="CHINA" name="BG Survivor 12x12" announce="活动启动： BG Survivor 12x12" dialog="BG Survivor 12x12: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290924" x="110.856285" y="1622.1348" z="295.8338" h="0"/>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290924" x="112.91397" y="1871.7837" z="295.2438" h="2"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+			<schedule start="0 30 20 ? * *" duration="25" schedule_type="RANDOM_BG_AFTER_SIEGE"/>
+		</schedule_group>
+		<registration_properties entry_type="COMBO_TVT" players_required="24" teams_required="2" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="1624.0347" y="1092.1953" z="132.63881" h="54"/>
+            <point x="1542.0348" y="1119.4434" z="132.63708" h="114"/>
+		</entry_points>
+		<spawns>
+			<spawn npc_id="701000" respawn_time="295" difficult_id="0" custom="true">
+				<spot x="1615.0251" y="975.1186" z="134.55194" h="100"/>
+				<spot x="1474.6034" y="1041.5995" z="132.40002" h="71"/>
+			</spawn>
+			<spawn npc_id="283803" respawn_time="295" difficult_id="0" custom="true">
+				<spot x="1456.9344" y="1046.1637" z="133.82683" h="10"/>
+				<spot x="1464.6989" y="1035.5293" z="132.375" h="12"/>
+				<spot x="1470.5303" y="1025.6992" z="133.46008" h="9"/>
+				<spot x="1614.6138" y="963.1892" z="135.36127" h="40"/>
+				<spot x="1621.4852" y="967.5086" z="134.22006" h="40"/>
+				<spot x="1629.1803" y="972.346" z="133.77162" h="40"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<!-- Око Тиамаранты -->
+	<custom_event event_id="2570" world_id="600040000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="false" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" leave_group="true" leave_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="BG Survivor 24x24" announce="Запущен ивент: BG Survivor 24x24" dialog="BG Survivor 24x24: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="BG Survivor 24x24" announce="Event started: BG Survivor 24x24" dialog="BG Survivor 24x24: Register?"/>
+			<description language="CHINA" name="BG Survivor 24x24" announce="活动启动： BG Survivor 24x24" dialog="BG Survivor 24x24: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="false" world_id="600030000" npc_id="290925" x="110.856285" y="1622.1348" z="295.8338" h="0"/>
+			<registrator_spawn is_enabled="false" world_id="600030000" npc_id="290925" x="112.91397" y="1871.7837" z="295.2438" h="2"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+			<schedule start="0 30 20 ? * *" duration="25" schedule_type="RANDOM_BG_AFTER_SIEGE"/>
+		</schedule_group>
+		<registration_properties entry_type="COMBO_TVT" players_required="48" teams_required="2" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="847.88275" y="766.8071" z="1220.8229" h="60"/>
+            <point x="671.66254" y="766.3694" z="1220.1736" h="0"/>
+		</entry_points>
+		<spawns>
+			<spawn npc_id="283803" respawn_time="1">
+				<spot x="589.8154" y="781.7927" z="1226.53" h="119"/>
+				<spot x="588.55145" y="776.51013" z="1226.5044" h="118"/>
+				<spot x="587.96204" y="771.51074" z="1226.4835" h="118"/>
+				<spot x="587.8531" y="766.9906" z="1226.5177" h="118"/>
+				<spot x="587.5894" y="761.95807" z="1226.4365" h="118"/>
+				<spot x="587.6931" y="757.2925" z="1226.4001" h="2"/>
+				<spot x="588.33136" y="751.759" z="1226.3999" h="2"/>
+				<spot x="926.01495" y="750.8187" z="1226.2726" h="59"/>
+				<spot x="926.2986" y="756.0227" z="1226.3218" h="59"/>
+				<spot x="926.5439" y="760.692" z="1226.3405" h="58"/>
+				<spot x="926.9175" y="765.6714" z="1226.3464" h="58"/>
+				<spot x="926.9189" y="770.3634" z="1226.3197" h="59"/>
+				<spot x="926.73773" y="775.3261" z="1226.2898" h="60"/>
+				<spot x="926.10626" y="780.5948" z="1226.3015" h="63"/>
+			</spawn>
+			<spawn npc_id="701000">
+				<spot x="602.568" y="766.75024" z="1226.5035" h="61"/>
+				<spot x="604.83246" y="766.639" z="1226.5038" h="61"/>
+				<spot x="911.88135" y="766.5967" z="1226.5034" h="0"/>
+				<spot x="907.9349" y="766.424" z="1226.3523" h="0"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<!-- Пристанище Тиамат -->
+	<custom_event event_id="2600" world_id="300520000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="false" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" leave_group="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="BG Kill Count 2x2" announce="Запущен ивент: BG Kill Count 2x2" dialog="BG Kill Count 2x2: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="BG Kill Count 2x2" announce="Event started: BG Kill Count 2x2" dialog="BG Kill Count 2x2: Register?"/>
+			<description language="CHINA" name="BG Kill Count 2x2" announce="活动启动： BG Kill Count 2x2" dialog="BG Kill Count 2x2: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290926" x="110.856285" y="1622.1348" z="295.8338" h="0"/>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290926" x="112.91397" y="1871.7837" z="295.2438" h="2"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+			<schedule start="0 30 20 ? * *" duration="25" schedule_type="RANDOM_BG_AFTER_SIEGE"/>
+		</schedule_group>
+		<registration_properties entry_type="COMBO_TVT" players_required="4" teams_required="2" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="470.39594" y="557.96735" z="417.40436" h="102"/>
+            <point x="537.1574" y="471.3672" z="417.40436" h="43"/>
+		</entry_points>
+	</custom_event>
+	<!-- Гнездо владыки песка -->
+	<custom_event event_id="2601" world_id="300380000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="false" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" leave_group="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="BG Kill Count 2x2" announce="Запущен ивент: BG Kill Count 2x2" dialog="BG Kill Count 2x2: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="BG Kill Count 2x2" announce="Event started: BG Kill Count 2x2" dialog="BG Kill Count 2x2: Register?"/>
+			<description language="CHINA" name="BG Kill Count 2x2" announce="活动启动： BG Kill Count 2x2" dialog="BG Kill Count 2x2: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290926" x="110.856285" y="1622.1348" z="295.8338" h="0"/>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290926" x="112.91397" y="1871.7837" z="295.2438" h="2"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+			<schedule start="0 30 20 ? * *" duration="25" schedule_type="RANDOM_BG_AFTER_SIEGE"/>
+		</schedule_group>
+		<registration_properties entry_type="COMBO_TVT" players_required="4" teams_required="2" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="545.5196" y="570.53296" z="105.35882" h="77"/>
+            <point x="486.43893" y="497.32977" z="105.47977" h="16"/>
+		</entry_points>
+	</custom_event>
+	<!-- Эншар -->
+	<custom_event event_id="2602" world_id="220080000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="false" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" leave_group="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="BG Kill Count 2x2" announce="Запущен ивент: BG Kill Count 2x2" dialog="BG Kill Count 2x2: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="BG Kill Count 2x2" announce="Event started: BG Kill Count 2x2" dialog="BG Kill Count 2x2: Register?"/>
+			<description language="CHINA" name="BG Kill Count 2x2" announce="活动启动： BG Kill Count 2x2" dialog="BG Kill Count 2x2: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290926" x="110.856285" y="1622.1348" z="295.8338" h="0"/>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290926" x="112.91397" y="1871.7837" z="295.2438" h="2"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+			<schedule start="0 30 20 ? * *" duration="25" schedule_type="RANDOM_BG_AFTER_SIEGE"/>
+		</schedule_group>
+		<registration_properties entry_type="COMBO_TVT" players_required="4" teams_required="2" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="1624.0347" y="1092.1953" z="132.63881" h="54"/>
+            <point x="1542.0348" y="1119.4434" z="132.63708" h="114"/>
+		</entry_points>
+		<spawns>
+			<spawn npc_id="701000" respawn_time="295" difficult_id="0" custom="true">
+				<spot x="1615.0251" y="975.1186" z="134.55194" h="100"/>
+				<spot x="1474.6034" y="1041.5995" z="132.40002" h="71"/>
+			</spawn>
+			<spawn npc_id="283803" respawn_time="295" difficult_id="0" custom="true">
+				<spot x="1456.9344" y="1046.1637" z="133.82683" h="10"/>
+				<spot x="1464.6989" y="1035.5293" z="132.375" h="12"/>
+				<spot x="1470.5303" y="1025.6992" z="133.46008" h="9"/>
+				<spot x="1614.6138" y="963.1892" z="135.36127" h="40"/>
+				<spot x="1621.4852" y="967.5086" z="134.22006" h="40"/>
+				<spot x="1629.1803" y="972.346" z="133.77162" h="40"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<!-- Кровавая арена 1х1 -->	
+	<custom_event event_id="3000" world_id="302310000" instance_type="FFA" hide_info="false" permanent_instance="false" is_enabled="false" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" group_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="30" count="10" premium_count="15"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Bloody Arena 1x1" announce="Запущен ивент: Bloody Arena 1x1" dialog="Bloody Arena 1x1: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="Bloody Arena 1x1" announce="Event started: Bloody Arena 1x1" dialog="Bloody Arena 1x1: Register?"/>
+			<description language="CHINA" name="Bloody Arena 1x1" announce="活动启动： Bloody Arena 1x1" dialog="Bloody Arena 1x1: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290946" x="111.04753" y="1602.019" z="295.8338" h="0"/>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290946" x="113.06176" y="1851.9551" z="295.2438" h="0"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+			<schedule start="0 30 20 ? * *" duration="25" schedule_type="RANDOM_BG_AFTER_SIEGE"/>
+		</schedule_group>
+		<registration_properties entry_type="COMBO_TVT" players_required="2" teams_required="2" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true"/>
+		<entry_points>
+            <point x="255.99977" y="292.5566" z="74.00548" h="90"/>
+            <point x="256.12183" y="219.50378" z="73.99652" h="29"/>
+		</entry_points>
+	</custom_event>
+	<!-- Кровавая арена 3х3 -->
+	<custom_event event_id="3100" world_id="302310000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="false" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" leave_group="true"/>
+		<cooldown_settings type="ACCOUNT" time="30" count="10" premium_count="15"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Bloody Arena 3x3" announce="Запущен ивент: Bloody Arena 3x3" dialog="Bloody Arena 3x3: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="Bloody Arena 3x3" announce="Event started: Bloody Arena 3x3" dialog="Bloody Arena 3x3: Register?"/>
+			<description language="CHINA" name="Bloody Arena 3x3" announce="活动启动： Bloody Arena 3x3" dialog="Bloody Arena 3x3: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290945" x="110.856285" y="1622.1348" z="295.8338" h="0"/>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290945" x="112.91397" y="1871.7837" z="295.2438" h="2"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+			<schedule start="0 30 20 ? * *" duration="25" schedule_type="RANDOM_BG_AFTER_SIEGE"/>
+		</schedule_group>
+		<registration_properties entry_type="COMBO_TVT" players_required="6" teams_required="2" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="255.99977" y="292.5566" z="74.00548" h="90"/>
+            <point x="256.12183" y="219.50378" z="73.99652" h="29"/>
+		</entry_points>
+	</custom_event>
+	<!-- Пристанище -->
+	<custom_event event_id="2550" world_id="300520000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="false" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" leave_group="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="BG Survivor 6x6" announce="Запущен ивент: BG Survivor 6x6" dialog="BG Survivor 6x6: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="BG Survivor 6x6" announce="Event started: BG Survivor 6x6" dialog="BG Survivor 6x6: Register?"/>
+			<description language="CHINA" name="BG Survivor 6x6" announce="活动启动： BG Survivor 6x6" dialog="BG Survivor 6x6: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="700010000" npc_id="290910" x="1297.0093" y="1845.379" z="97.25" h="41"/>
+			<registrator_spawn is_enabled="true" world_id="710010000" npc_id="290910" x="1039.0896" y="1551.9453" z="97.75342" h="93"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+			<schedule start="0 30 20 ? * *" duration="25" schedule_type="RANDOM_BG_AFTER_SIEGE"/>
+		</schedule_group>
+		<registration_properties entry_type="COMBO_TVT" players_required="12" teams_required="2" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="531.24927" y="550.28564" z="417.40436" h="77"/>
+            <point x="475.83972" y="478.02597" z="417.40436" h="17"/>
+		</entry_points>
+	</custom_event>
+	<!-- Гнездо -->
+	<custom_event event_id="2551" world_id="300380000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="false" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" leave_group="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="BG Survivor 6x6" announce="Запущен ивент: BG Survivor 6x6" dialog="BG Survivor 6x6: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="BG Survivor 6x6" announce="Event started: BG Survivor 6x6" dialog="BG Survivor 6x6: Register?"/>
+			<description language="CHINA" name="BG Survivor 6x6" announce="活动启动： BG Survivor 6x6" dialog="BG Survivor 6x6: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="700010000" npc_id="290910" x="1297.0093" y="1845.379" z="97.25" h="41"/>
+			<registrator_spawn is_enabled="true" world_id="710010000" npc_id="290910" x="1039.0896" y="1551.9453" z="97.75342" h="93"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+			<schedule start="0 30 20 ? * *" duration="25" schedule_type="RANDOM_BG_AFTER_SIEGE"/>
+		</schedule_group>
+		<registration_properties entry_type="COMBO_TVT" players_required="12" teams_required="2" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="560.1773" y="555.86017" z="105.52572" h="69"/>
+            <point x="469.9951" y="506.3294" z="105.22522" h="9"/>
+		</entry_points>
+		<spawns>
+        <spawn npc_id="283803" respawn_time="295">
+            <spot x="463.66992" y="588.58185" z="116.234276" h="102"/>
+        </spawn>
+		</spawns>
+	</custom_event>
+	<!--Падмарашка -->
+	<custom_event event_id="2552" world_id="320150000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="false" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" leave_group="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="BG Survivor 6x6" announce="Запущен ивент: BG Survivor 6x6" dialog="BG Survivor 6x6: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="BG Survivor 6x6" announce="Event started: BG Survivor 6x6" dialog="BG Survivor 6x6: Register?"/>
+			<description language="CHINA" name="BG Survivor 6x6" announce="活动启动： BG Survivor 6x6" dialog="BG Survivor 6x6: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="700010000" npc_id="290910" x="1297.0093" y="1845.379" z="97.25" h="41"/>
+			<registrator_spawn is_enabled="true" world_id="710010000" npc_id="290910" x="1039.0896" y="1551.9453" z="97.75342" h="93"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+			<schedule start="0 30 20 ? * *" duration="25" schedule_type="RANDOM_BG_AFTER_SIEGE"/>
+		</schedule_group>
+		<registration_properties entry_type="COMBO_TVT" players_required="12" teams_required="2" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="620.3543" y="226.94441" z="66.18403" h="60"/>
+            <point x="513.0012" y="189.917" z="66.25" h="6"/>
+		</entry_points>
+		<spawns>
+        <spawn npc_id="283803" respawn_time="295">
+            <spot x="474.6589" y="342.70932" z="74.95712" h="2"/>
+            <spot x="492.43622" y="368.12564" z="66.15227" h="102"/>
+            <spot x="523.1529" y="376.30032" z="77.55699" h="85"/>
+        </spawn>
+		</spawns>
+	</custom_event>
+</custom_events>

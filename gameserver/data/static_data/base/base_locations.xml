@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<base_locations xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="base_locations.xsd">
+	<!-- Eltnen -->
+	<base_location id="2120" world="210020000"/>
+	<base_location id="2121" world="210020000"/>
+	<!-- Heiron -->
+	<base_location id="2140" world="210040000"/>
+	<base_location id="2141" world="210040000"/>
+	<!-- Morheim -->
+	<base_location id="2220" world="220020000"/>
+	<base_location id="2221" world="220020000"/>
+	<!-- Beluslan -->
+	<base_location id="2240" world="220040000"/>
+	<base_location id="2241" world="220040000"/>
+	<!-- Kaldor -->
+	<base_location id="6090" world="600090000"/>
+	<base_location id="6091" world="600090000"/>
+	<!-- Levinshor -->
+	<base_location id="6101" world="600100000"/>
+	<base_location id="6102" world="600100000"/>
+	<base_location id="6103" world="600100000"/>
+	<base_location id="6104" world="600100000"/>
+	<base_location id="6105" world="600100000"/>
+	<base_location id="6106" world="600100000"/>
+	<base_location id="6107" world="600100000"/>
+	<base_location id="6108" world="600100000"/>
+	<base_location id="6109" world="600100000"/>
+	<base_location id="6110" world="600100000"/>
+	<base_location id="6111" world="600100000"/>
+	<base_location id="6112" world="600100000"/>
+	<base_location id="6113" world="600100000"/>
+</base_locations>

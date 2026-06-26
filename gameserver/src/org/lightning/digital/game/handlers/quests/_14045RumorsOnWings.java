@@ -1,0 +1,149 @@
+/*
+ *	This file is part of aion-lightning <aion-lightning.com>.
+ *
+ *  aion-lightning is free software: you can redistribute it and/or modify
+ *  it under the terms of the GNU General Public License as published by
+ *  the Free Software Foundation, either version 3 of the License, or
+ *  (at your option) any later version.
+ *
+ *  aion-lightning is distributed in the hope that it will be useful,
+ *  but WITHOUT ANY WARRANTY; without even the implied warranty of
+ *  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ *  GNU General Public License for more details.
+ *
+ *  You should have received a copy of the GNU General Public License
+ *  along with aion-lightning.  If not, see <http://www.gnu.org/licenses/>.
+ */
+package org.lightning.digital.game.handlers.quests;
+
+import org.lightning.digital.game.engines.quests.handler.QuestHandler;
+import org.lightning.digital.game.engines.quests.handler.QuestID;
+import org.lightning.digital.game.engines.quests.models.QuestEnv;
+import org.lightning.digital.game.engines.quests.models.QuestState;
+import org.lightning.digital.game.engines.quests.models.QuestStatus;
+import org.lightning.digital.game.model.DialogAction;
+import org.lightning.digital.game.model.EmotionType;
+import org.lightning.digital.game.model.gameobjects.player.Player;
+import org.lightning.digital.game.model.gameobjects.state.CreatureState;
+import org.lightning.digital.game.network.aion.serverpackets.SM_DIALOG_WINDOW;
+import org.lightning.digital.game.network.aion.serverpackets.SM_EMOTION;
+import org.lightning.digital.game.utils.PacketSendUtility;
+
+/**
+ * @author Artur
+ * @Modified Majka
+ */
+@QuestID(14045)
+public class _14045RumorsOnWings extends QuestHandler {
+
+	private final static int questId = 14045;
+
+	public _14045RumorsOnWings() {
+		super(questId);
+	}
+
+	@Override
+	public void register() {
+		int[] npcs = {278506, 279023, 279006, 279009};
+		qe.registerOnEnterZoneMissionEnd(questId);
+		qe.registerOnLevelUp(questId);
+		for (int npc : npcs) {
+			qe.registerQuestNpc(npc).addOnTalkEvent(questId);
+		}
+	}
+
+	@Override
+	public boolean onDialogEvent(QuestEnv env) {
+		Player player = env.getPlayer();
+		QuestState qs = player.getQuestStateList().getQuestState(questId);
+		if (qs == null) {
+			return false;
+		}
+		int var = qs.getQuestVarById(0);
+		int targetId = env.getTargetId();
+		DialogAction dialog = env.getDialog();
+
+		if (qs.getStatus() == QuestStatus.START) {
+			switch (targetId) {
+				case 278506: { // Tellus
+					switch (dialog) {
+						case QUEST_SELECT: {
+							if (var == 0) {
+								return sendQuestDialog(env, 1011);
+							}
+						}
+						case SELECT_ACTION_1013: {
+							playQuestMovie(env, 272);
+							break;
+						}
+						case SETPRO1: {
+							return defaultCloseDialog(env, 0, 1); // 1
+						}
+					}
+					break;
+				}
+				case 279023: { // Agemonerk
+					switch (dialog) {
+						case QUEST_SELECT: {
+							if (var == 1) {
+								return sendQuestDialog(env, 1352);
+							}
+						}
+						case SETPRO2: {
+							changeQuestStep(env, 1, 2, false); // 2
+							PacketSendUtility.sendPacket(player, new SM_DIALOG_WINDOW(env.getVisibleObject().getObjectId(), 0));
+							player.setState(CreatureState.FLIGHT_TELEPORT);
+							player.unsetState(CreatureState.ACTIVE);
+							player.setFlightTeleportId(57001);
+							PacketSendUtility.broadcastPacketAndReceive(player, new SM_EMOTION(player, EmotionType.START_FLYTELEPORT, 57001, 0));
+							return closeDialogWindow(env);
+						}
+					}
+					break;
+				}
+				case 279006: { // Garkbinerk
+					switch (dialog) {
+						case QUEST_SELECT: {
+							if (var == 2) {
+								return sendQuestDialog(env, 1693);
+							}
+						}
+						case SETPRO3: {
+								qs.setQuestVarById(0, 12);
+								qs.setStatus(QuestStatus.REWARD);
+								updateQuestStatus(env);
+								PacketSendUtility.sendPacket(player, new SM_DIALOG_WINDOW(env.getVisibleObject().getObjectId(), 0));
+								player.setState(CreatureState.FLIGHT_TELEPORT);
+								player.unsetState(CreatureState.ACTIVE);
+								player.setFlightTeleportId(58001);
+								PacketSendUtility.broadcastPacketAndReceive(player, new SM_EMOTION(player, EmotionType.START_FLYTELEPORT, 58001, 0));
+							return closeDialogWindow(env);
+							}
+						}
+					break;
+				}
+			}
+		}
+		else if (qs.getStatus() == QuestStatus.REWARD) {
+			if (targetId == 279023) { // Agemonerk
+				if (dialog == DialogAction.USE_OBJECT) {
+					return sendQuestDialog(env, 10002);
+				}
+					return sendQuestEndDialog(env);
+			}
+		}
+		return false;
+	}
+
+	@Override
+	public boolean onZoneMissionEndEvent(QuestEnv env) {
+		return defaultOnZoneMissionEndEvent(env, 14041);
+	}
+
+	@Override
+	public boolean onLvlUpEvent(QuestEnv env) {
+		int[] quests = {14040, 14041};
+		return defaultOnLvlUpEvent(env, quests, false);
+	}
+
+}

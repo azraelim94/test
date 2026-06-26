@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<xs:schema version="1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:element name="translation_templates">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="translation_template" type="TranslationTemplate" minOccurs="0" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:complexType name="TranslationTemplate">
+		<xs:sequence>
+			<xs:element name="message_language" type="MessageLanguage" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="id" type="xs:int"/>
+		<xs:attribute name="color" type="xs:string"/>
+		<xs:attribute name="message_type" type="xs:string"/>
+	</xs:complexType>
+	<xs:complexType name="MessageLanguage">
+		<xs:attribute name="language" type="xs:string"/>
+		<xs:attribute name="message" type="xs:string"/>
+	</xs:complexType>
+</xs:schema>

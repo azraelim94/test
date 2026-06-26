@@ -1,0 +1,648 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<skill_data> 
+	<skill_template skill_id="10244" name="Fireproof Increase" nameId="1496527" stack="ITEM_FX_FIRE" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="30131" e="1" noresist="true">
+				<change stat="MAGICAL_RESIST" func="ADD" value="10"/>
+				<change stat="WIND_RESISTANCE" func="ADD" value="10"/>
+				<change stat="EARTH_RESISTANCE" func="ADD" value="10"/>
+				<change stat="WATER_RESISTANCE" func="ADD" value="10"/>
+				<change stat="FIRE_RESISTANCE" func="ADD" value="10"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="10245" name="Waterproof Increase" nameId="1496529" stack="ITEM_FX_WATER" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="30131" e="1" noresist="true">
+				<change stat="MAGICAL_RESIST" func="ADD" value="10"/>
+				<change stat="WIND_RESISTANCE" func="ADD" value="10"/>
+				<change stat="EARTH_RESISTANCE" func="ADD" value="10"/>
+				<change stat="WATER_RESISTANCE" func="ADD" value="10"/>
+				<change stat="FIRE_RESISTANCE" func="ADD" value="10"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="10246" name="Earthproof Increase" nameId="1496531" stack="ITEM_FX_EARTH" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="30131" e="1" noresist="true">
+				<change stat="MAGICAL_RESIST" func="ADD" value="10"/>
+				<change stat="WIND_RESISTANCE" func="ADD" value="10"/>
+				<change stat="EARTH_RESISTANCE" func="ADD" value="10"/>
+				<change stat="WATER_RESISTANCE" func="ADD" value="10"/>
+				<change stat="FIRE_RESISTANCE" func="ADD" value="10"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="10247" name="Windproof Increase" nameId="1496533" stack="ITEM_FX_AIR" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="30131" e="1" noresist="true">
+				<change stat="MAGICAL_RESIST" func="ADD" value="10"/>
+				<change stat="WIND_RESISTANCE" func="ADD" value="10"/>
+				<change stat="EARTH_RESISTANCE" func="ADD" value="10"/>
+				<change stat="WATER_RESISTANCE" func="ADD" value="10"/>
+				<change stat="FIRE_RESISTANCE" func="ADD" value="10"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="10248" name="Magic Resistance Increase" nameId="1496535" stack="ITEM_FX_ALLRESIST" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="30131" e="1" noresist="true">
+				<change stat="MAGICAL_RESIST" func="ADD" value="10"/>
+				<change stat="WIND_RESISTANCE" func="ADD" value="10"/>
+				<change stat="EARTH_RESISTANCE" func="ADD" value="10"/>
+				<change stat="WATER_RESISTANCE" func="ADD" value="10"/>
+				<change stat="FIRE_RESISTANCE" func="ADD" value="10"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="8973" name="Blessing of Wind Effect" nameId="4572781" stack="CH_N_IMBUEPOWER_PROC" lvl="1" skilltype="MAGICAL" skillsubtype="ATTACK" tslot="NONE" activation="PROVOKED" cooldown="0" duration="0">
+		<properties first_target="TARGET" first_target_range="1" target_relation="ENEMY" target_type="ONLYONE"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<spellatk checktime="100" value="196" duration2="1" effectid="113582" e="1" basiclvl="100" noresist="true"/>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="8974" name="Blessing of Wind Effect" nameId="4572781" stack="CH_N_IMBUEPOWER_PROC" lvl="1" skilltype="MAGICAL" skillsubtype="ATTACK" tslot="NONE" activation="PROVOKED" cooldown="0" duration="0">
+		<properties first_target="TARGET" first_target_range="1" target_relation="ENEMY" target_type="ONLYONE"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<spellatk checktime="100" value="218" duration2="1" effectid="113582" e="1" basiclvl="100" noresist="true"/>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="8975" name="Blessing of Wind Effect" nameId="4572781" stack="CH_N_IMBUEPOWER_PROC" lvl="1" skilltype="MAGICAL" skillsubtype="ATTACK" tslot="NONE" activation="PROVOKED" cooldown="0" duration="0">
+		<properties first_target="TARGET" first_target_range="1" target_relation="ENEMY" target_type="ONLYONE"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<spellatk checktime="100" value="239" duration2="1" effectid="113582" e="1" basiclvl="100" noresist="true"/>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="8976" name="Blessing of Wind Effect" nameId="4572781" stack="CH_N_IMBUEPOWER_PROC" lvl="1" skilltype="MAGICAL" skillsubtype="ATTACK" tslot="NONE" activation="PROVOKED" cooldown="0" duration="0">
+		<properties first_target="TARGET" first_target_range="1" target_relation="ENEMY" target_type="ONLYONE"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<spellatk checktime="100" value="261" duration2="1" effectid="113582" e="1" basiclvl="100" noresist="true"/>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="8977" name="Blessing of Wind Effect" nameId="4572781" stack="CH_N_IMBUEPOWER_PROC" lvl="1" skilltype="MAGICAL" skillsubtype="ATTACK" tslot="NONE" activation="PROVOKED" cooldown="0" duration="0">
+		<properties first_target="TARGET" first_target_range="1" target_relation="ENEMY" target_type="ONLYONE"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<spellatk checktime="100" value="279" duration2="1" effectid="113582" e="1" basiclvl="100" noresist="true"/>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="8978" name="Blessing of Wind Effect" nameId="4572781" stack="CH_N_IMBUEPOWER_PROC" lvl="1" skilltype="MAGICAL" skillsubtype="ATTACK" tslot="NONE" activation="PROVOKED" cooldown="0" duration="0">
+		<properties first_target="TARGET" first_target_range="1" target_relation="ENEMY" target_type="ONLYONE"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<spellatk checktime="100" value="323" duration2="1" effectid="113582" e="1" basiclvl="100" noresist="true"/>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9098" name="Reroute Power" nameId="4573975" cooldownId="273" group="MA_GRAVITYCAGE" stack="MA_GRAVITYCAGE3" lvl="1" skilltype="MAGICAL" skillsubtype="ATTACK" tslot="DEBUFF" dispel_category="ALL" req_dispel_level="1" activation="ACTIVE" cooldown="1" duration="20" cancel_rate="20">
+		<properties first_target="TARGET" first_target_range="25" target_relation="ENEMY" target_type="ONLYONE"/>
+		<endconditions>
+			<mp value="205" delta="0"/>
+		</endconditions>
+		<effects>
+			<spellatk checktime="100" value="343" duration2="1" effectid="113582" e="1" basiclvl="100" noresist="true"/>
+		</effects>
+		<motion name="normalfire"/>
+	</skill_template>
+	<skill_template skill_id="9083" name="Apply Lethal Venom Effect" nameId="4574265" cooldownId="273" group="MA_GRAVITYCAGE" stack="MA_GRAVITYCAGE3" lvl="1" skilltype="MAGICAL" skillsubtype="ATTACK" tslot="DEBUFF" dispel_category="ALL" req_dispel_level="1" activation="ACTIVE" cooldown="1" duration="20" cancel_rate="20">
+		<properties first_target="TARGET" first_target_range="25" target_relation="ENEMY" target_type="ONLYONE"/>
+		<endconditions>
+			<mp value="205" delta="0"/>
+		</endconditions>
+		<effects>
+			<spellatk checktime="100" value="520" duration2="1" effectid="113582" e="1" basiclvl="100" noresist="true"/>
+		</effects>
+		<motion name="normalfire"/>
+	</skill_template>
+	<skill_template skill_id="9084" name="Apply Lethal Venom Effect" nameId="4574265" cooldownId="273" group="MA_GRAVITYCAGE" stack="MA_GRAVITYCAGE3" lvl="1" skilltype="MAGICAL" skillsubtype="ATTACK" tslot="DEBUFF" dispel_category="ALL" req_dispel_level="1" activation="ACTIVE" cooldown="1" duration="20" cancel_rate="20">
+		<properties first_target="TARGET" first_target_range="25" target_relation="ENEMY" target_type="ONLYONE"/>
+		<endconditions>
+			<mp value="205" delta="0"/>
+		</endconditions>
+		<effects>
+			<spellatk checktime="100" value="540" duration2="1" effectid="113582" e="1" basiclvl="100" noresist="true"/>
+		</effects>
+		<motion name="normalfire"/>
+	</skill_template>
+	<skill_template skill_id="9085" name="Apply Lethal Venom Effect" nameId="4574265" cooldownId="273" group="MA_GRAVITYCAGE" stack="MA_GRAVITYCAGE3" lvl="1" skilltype="MAGICAL" skillsubtype="ATTACK" tslot="DEBUFF" dispel_category="ALL" req_dispel_level="1" activation="ACTIVE" cooldown="1" duration="20" cancel_rate="20">
+		<properties first_target="TARGET" first_target_range="25" target_relation="ENEMY" target_type="ONLYONE"/>
+		<endconditions>
+			<mp value="205" delta="0"/>
+		</endconditions>
+		<effects>
+			<spellatk checktime="100" value="560" duration2="1" effectid="113582" e="1" basiclvl="100" noresist="true"/>
+		</effects>
+		<motion name="normalfire"/>
+	</skill_template>
+	<skill_template skill_id="9086" name="Apply Lethal Venom Effect" nameId="4574265" cooldownId="273" group="MA_GRAVITYCAGE" stack="MA_GRAVITYCAGE3" lvl="1" skilltype="MAGICAL" skillsubtype="ATTACK" tslot="DEBUFF" dispel_category="ALL" req_dispel_level="1" activation="ACTIVE" cooldown="1" duration="20" cancel_rate="20">
+		<properties first_target="TARGET" first_target_range="25" target_relation="ENEMY" target_type="ONLYONE"/>
+		<endconditions>
+			<mp value="205" delta="0"/>
+		</endconditions>
+		<effects>
+			<spellatk checktime="100" value="580" duration2="1" effectid="113582" e="1" basiclvl="100" noresist="true"/>
+		</effects>
+		<motion name="normalfire"/>
+	</skill_template>
+	<skill_template skill_id="9087" name="Apply Lethal Venom Effect" nameId="4574265" cooldownId="273" group="MA_GRAVITYCAGE" stack="MA_GRAVITYCAGE3" lvl="1" skilltype="MAGICAL" skillsubtype="ATTACK" tslot="DEBUFF" dispel_category="ALL" req_dispel_level="1" activation="ACTIVE" cooldown="1" duration="20" cancel_rate="20">
+		<properties first_target="TARGET" first_target_range="25" target_relation="ENEMY" target_type="ONLYONE"/>
+		<endconditions>
+			<mp value="205" delta="0"/>
+		</endconditions>
+		<effects>
+			<spellatk checktime="100" value="600" duration2="1" effectid="113582" e="1" basiclvl="100" noresist="true"/>
+		</effects>
+		<motion name="normalfire"/>
+	</skill_template>
+	<skill_template skill_id="9088" name="Apply Lethal Venom Effect" nameId="4574265" cooldownId="273" group="MA_GRAVITYCAGE" stack="MA_GRAVITYCAGE3" lvl="1" skilltype="MAGICAL" skillsubtype="ATTACK" tslot="DEBUFF" dispel_category="ALL" req_dispel_level="1" activation="ACTIVE" cooldown="1" duration="20" cancel_rate="20">
+		<properties first_target="TARGET" first_target_range="25" target_relation="ENEMY" target_type="ONLYONE"/>
+		<endconditions>
+			<mp value="205" delta="0"/>
+		</endconditions>
+		<effects>
+			<spellatk checktime="100" value="620" duration2="1" effectid="113582" e="1" basiclvl="100" noresist="true"/>
+		</effects>
+		<motion name="normalfire"/>
+	</skill_template>
+	<skill_template skill_id="9089" name="Apply Deadly Poison Effect" nameId="4574519" stack="AS_N_STUNINGINTENTION_PROC" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="DEBUFF" dispel_category="STUN" activation="PROVOKED" cooldown="0" duration="0">
+		<properties first_target="TARGET" first_target_range="1" target_relation="FRIEND" target_type="ONLYONE"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<stun duration2="3000" randomtime="2000" effectid="20000" e="1" noresist="true" element="FIRE" hoptype="SKILLLV" hopb="2334"/>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="19345" name="Inhuman Toughness" nameId="593893" cooldownId="1" stack="IDYUN_VASHARTI_SUM_IMMUNEPHYATK" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" first_target_range="1" target_relation="FRIEND" target_type="ONLYONE" target_maxcount="1"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<effects>
+			<statup duration2="86400000" effectid="10193451" e="1" noresist="true">
+			<change stat="PHYSICAL_DEFENSE" func="ADD" value="100000"/>
+			</statup>
+		</effects>
+		<motion name="normalfire" instant_skill="true"/>
+	</skill_template>
+	<skill_template skill_id="19346" name="Unconquerable Will" nameId="593899" cooldownId="2" stack="IDYUN_VASHARTI_SUM_IMMUNEMGCATK" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" first_target_range="1" target_relation="FRIEND" target_type="ONLYONE" target_maxcount="1"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<effects>
+			<statup duration2="86400000" effectid="10193461" e="1" noresist="true">
+			<change stat="MAGIC_SKILL_BOOST_RESIST" func="ADD" value="1000000"/>
+			<change stat="MAGICAL_DEFEND" func="ADD" value="1000000"/>
+			<change stat="MAGICAL_RESIST" func="ADD" value="1000000"/>
+			<change stat="WATER_RESISTANCE" func="ADD" value="1000000"/>
+			<change stat="WIND_RESISTANCE" func="ADD" value="1000000"/>
+			<change stat="FIRE_RESISTANCE" func="ADD" value="1000000"/>
+			<change stat="EARTH_RESISTANCE" func="ADD" value="1000000"/>
+			</statup>
+		</effects>
+		<motion name="normalfire" instant_skill="true"/>
+	</skill_template>
+	<skill_template skill_id="3780" name="Root of Enervation" nameId="4574953" cooldownId="1770" group="EL_SLOW" stack="EL_SLOW" lvl="1" skilltype="MAGICAL" skillsubtype="DEBUFF" tslot="DEBUFF" dispel_category="ALL" req_dispel_level="1" activation="ACTIVE" cooldown="100" duration="1000" cancel_rate="20">
+		<properties first_target="TARGET" first_target_range="25" target_relation="ENEMY" target_type="ONLYONE" target_maxcount="1" revision_distance="12"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<endconditions>
+			<mp value="244" delta="0"/>
+			<chargeweapon value="19"/>
+			<chargearmor value="13"/>
+			<polishchargeweapon value="145"/>
+		</endconditions>
+		<effects>
+				<slow duration2="30000" basiclvl="1" effectid="21008" e="1" accmod2="1000" element="FIRE" hoptype="SKILLLV" hopb="3025">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="20"/>
+			</slow>
+		</effects>
+		<motion name="debuff"/>
+	</skill_template>
+	<skill_template skill_id="3574" name="Shackle of Vulnerability" nameId="4574715" cooldownId="1663" group="EL_ENFEEBLEMENT" stack="EL_ENFEEBLEMENT" lvl="1" skilltype="MAGICAL" skillsubtype="DEBUFF" tslot="DEBUFF" dispel_category="ALL" req_dispel_level="1" activation="ACTIVE" cooldown="300" duration="1000" stigma="ADVANCED" cancel_rate="20">
+		<properties first_target="TARGET" first_target_range="25" target_relation="ENEMY" target_type="ONLYONE" revision_distance="12"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<endconditions>
+			<mp value="103" delta="-3"/>
+			<chargeweapon value="19"/>
+			<chargearmor value="13"/>
+			<polishchargeweapon value="145"/>
+		</endconditions>
+		<effects>
+			<slow duration2="30000" basiclvl="200" effectid="20008" e="1" accmod2="1000" element="FIRE" hoptype="SKILLLV" hopb="3025">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="50"/>
+			</slow>
+			<statdown duration2="60000" effectid="116632" e="2" noresist="true" accmod2="1000" element="FIRE" preeffect="1">
+				<change stat="WATER_RESISTANCE" func="ADD" value="-200"/>
+				<change stat="WIND_RESISTANCE" func="ADD" value="-200"/>
+				<change stat="FIRE_RESISTANCE" func="ADD" value="-200"/>
+				<change stat="EARTH_RESISTANCE" func="ADD" value="-200"/>
+			</statdown>
+			<boostskillcastingtime duration2="30000" effectid="116633" e="3" accmod2="1000" preeffect="1">
+				<change stat="BOOST_CASTING_TIME_SKILL" func="PERCENT" value="-50"/>
+			</boostskillcastingtime>
+		</effects>
+		<motion name="debuff"/>
+	</skill_template>
+	<skill_template skill_id="1556" name="Ascension Spell" nameId="4572661" cooldownId="1500" group="CH_IMPROVEDPOWERATTACK" stack="CH_IMPROVEDPOWERATTACK" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" req_dispel_level="1" activation="ACTIVE" cooldown="100" duration="0" cancel_rate="20">
+		<properties first_target="ME" first_target_range="1" target_relation="FRIEND" target_type="ONLYONE" target_maxcount="6"/>
+		<endconditions>
+			<mp value="136" delta="0"/>
+			<chargeweapon value="8"/>
+			<chargearmor value="8"/>
+			<polishchargeweapon value="59"/>
+		</endconditions>
+		<effects>
+			<statup duration2="120000" effectid="112231" e="1" basiclvl="350" noresist="true" hoptype="SKILLLV" hopb="22698">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="200"/>
+				<change stat="PARRY" func="ADD" value="300"/>
+			</statup>
+			<statup duration2="120000" effectid="112232" e="2" basiclvl="350" noresist="true" preeffect="1">
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="100"/>
+			</statup>
+			<statup duration2="120000" effectid="112233" e="3" basiclvl="350" noresist="true" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="PERCENT" value="20"/>
+			</statup>
+			<statup duration2="120000" effectid="112234" e="4" basiclvl="350" noresist="true" preeffect="1">
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="100"/>
+			</statup>
+		</effects>
+		<motion name="chdpatk" instant_skill="true"/>
+	</skill_template>
+	<skill_template skill_id="1907" name="Word of Instigation" nameId="4572967" cooldownId="1684" group="CH_PHYSICALENHANCEMENT" stack="CH_PHYSICALENHANCEMENT" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" req_dispel_level="1" activation="ACTIVE" cooldown="606" cooldown_delta_lv="-6" duration="0" cancel_rate="20">
+		<properties first_target="ME" first_target_range="1" target_relation="MYPARTY" target_type="PARTY" target_maxcount="6" effective_altitude="4" effective_range="20" target_species="PC"/>
+		<startconditions>
+			<target value="PC"/>
+		</startconditions>
+		<endconditions>
+			<mp value="297" delta="0"/>
+			<chargeweapon value="27"/>
+			<chargearmor value="29"/>
+			<polishchargeweapon value="211"/>
+		</endconditions>
+		<effects>
+			<statup duration2="60000" effectid="112231" e="1" basiclvl="210" noresist="true" hoptype="SKILLLV" hopb="432">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="130"/>
+			</statup>
+			<statup duration2="60000" effectid="112232" e="2" basiclvl="60" noresist="true" preeffect="1">
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="130"/>
+			</statup>
+			<statup duration2="60000" effectid="112233" e="3" basiclvl="60" noresist="true" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="PERCENT" value="20"/>
+			</statup>
+		</effects>
+		<motion name="buildbuff" instant_skill="true"/>
+	</skill_template>
+	<skill_template skill_id="1908" name="Word of Instigation" nameId="4572967" cooldownId="1684" group="CH_PHYSICALENHANCEMENT" stack="CH_PHYSICALENHANCEMENT" lvl="2" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" req_dispel_level="1" activation="ACTIVE" cooldown="606" cooldown_delta_lv="-6" duration="0" cancel_rate="20">
+		<properties first_target="ME" first_target_range="1" target_relation="MYPARTY" target_type="PARTY" target_maxcount="6" effective_altitude="4" effective_range="20" target_species="PC"/>
+		<startconditions>
+			<target value="PC"/>
+		</startconditions>
+		<endconditions>
+			<mp value="318" delta="0"/>
+			<chargeweapon value="27"/>
+			<chargearmor value="29"/>
+			<polishchargeweapon value="211"/>
+		</endconditions>
+		<effects>
+			<statup duration2="60000" effectid="112231" e="1" basiclvl="220" noresist="true" hoptype="SKILLLV" hopb="517">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="140"/>
+			</statup>
+			<statup duration2="60000" effectid="112232" e="2" basiclvl="80" noresist="true" preeffect="1">
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="140"/>
+			</statup>
+			<statup duration2="60000" effectid="112233" e="3" basiclvl="80" noresist="true" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="PERCENT" value="22"/>
+			</statup>
+		</effects>
+		<motion name="buildbuff" instant_skill="true"/>
+	</skill_template>
+	<skill_template skill_id="1909" name="Word of Instigation" nameId="4572967" cooldownId="1684" group="CH_PHYSICALENHANCEMENT" stack="CH_PHYSICALENHANCEMENT" lvl="3" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" req_dispel_level="1" activation="ACTIVE" cooldown="606" cooldown_delta_lv="-6" duration="0" cancel_rate="20">
+		<properties first_target="ME" first_target_range="1" target_relation="MYPARTY" target_type="PARTY" target_maxcount="6" effective_altitude="4" effective_range="20" target_species="PC"/>
+		<startconditions>
+			<target value="PC"/>
+		</startconditions>
+		<endconditions>
+			<mp value="334" delta="0"/>
+			<chargeweapon value="27"/>
+			<chargearmor value="29"/>
+			<polishchargeweapon value="211"/>
+		</endconditions>
+		<effects>
+			<statup duration2="60000" effectid="112231" e="1" basiclvl="230" noresist="true" hoptype="SKILLLV" hopb="628">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="150"/>
+			</statup>
+			<statup duration2="60000" effectid="112232" e="2" basiclvl="100" noresist="true" preeffect="1">
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="150"/>
+			</statup>
+			<statup duration2="60000" effectid="112233" e="3" basiclvl="100" noresist="true" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="PERCENT" value="25"/>
+			</statup>
+		</effects>
+		<motion name="buildbuff" instant_skill="true"/>
+	</skill_template>
+	<skill_template skill_id="1810" name="Word of Wind" nameId="4572935" cooldownId="1547" group="CH_PROVIDENCE" stack="CH_PROVIDENCE" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" req_dispel_level="1" activation="ACTIVE" cooldown="18000" duration="0" cancel_rate="20">
+		<properties first_target="ME" first_target_range="1" target_relation="MYPARTY" target_type="PARTY" target_maxcount="6" effective_altitude="4" effective_range="20"/>
+		<startconditions>
+			<dp value="2000"/>
+		</startconditions>
+		<endconditions>
+			<chargeweapon value="263"/>
+			<chargearmor value="281"/>
+			<polishchargeweapon value="2104"/>
+		</endconditions>
+		<effects>
+			<statup duration2="300000" effectid="113281" e="1" basiclvl="80" noresist="true" hoptype="SKILLLV" hopb="512">
+				<change stat="SPEED" func="PERCENT" value="20"/>
+			</statup>
+			<statup duration2="300000" effectid="113282" e="2" noresist="true" preeffect="1">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-20"/>
+			</statup>
+		</effects>
+		<actions>
+			<dpuse value="2000"/>
+		</actions>
+		<motion name="chchant3"/>
+	</skill_template>
+	<skill_template skill_id="1801" name="Acceleration Cheer" nameId="4572921" cooldownId="1545" group="CH_ENCOURAGERUN" stack="CH_ENCOURAGERUN" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" req_dispel_level="1" activation="ACTIVE" cooldown="909" cooldown_delta_lv="-9" duration="0" stigma="BASIC" cancel_rate="30">
+		<properties first_target="TARGET" first_target_range="25" target_relation="FRIEND" target_type="ONLYONE"/>
+		<endconditions>
+			<mp value="394" delta="0"/>
+			<chargeweapon value="14"/>
+			<chargearmor value="15"/>
+			<polishchargeweapon value="106"/>
+		</endconditions>
+		<effects>
+			<statup duration2="10000" effectid="113281" e="1" noresist="true" hoptype="SKILLLV" hopb="4002">
+				<change stat="SPEED" func="PERCENT" value="15"/>
+			</statup>
+		</effects>
+		<motion name="heal2" instant_skill="true"/>
+	</skill_template>
+	<skill_template skill_id="1802" name="Acceleration Cheer" nameId="4572921" cooldownId="1545" group="CH_ENCOURAGERUN" stack="CH_ENCOURAGERUN" lvl="2" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" req_dispel_level="1" activation="ACTIVE" cooldown="909" cooldown_delta_lv="-9" duration="0" stigma="BASIC" cancel_rate="30">
+		<properties first_target="TARGET" first_target_range="25" target_relation="FRIEND" target_type="ONLYONE"/>
+		<endconditions>
+			<mp value="446" delta="0"/>
+			<chargeweapon value="14"/>
+			<chargearmor value="15"/>
+			<polishchargeweapon value="106"/>
+		</endconditions>
+		<effects>
+			<statup duration2="10000" effectid="113281" e="1" basiclvl="10" noresist="true" hoptype="SKILLLV" hopb="4435">
+				<change stat="SPEED" func="PERCENT" value="16"/>
+			</statup>
+		</effects>
+		<motion name="heal2" instant_skill="true"/>
+	</skill_template>
+	<skill_template skill_id="1803" name="Acceleration Cheer" nameId="4572921" cooldownId="1545" group="CH_ENCOURAGERUN" stack="CH_ENCOURAGERUN" lvl="3" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" req_dispel_level="1" activation="ACTIVE" cooldown="909" cooldown_delta_lv="-9" duration="0" stigma="BASIC" cancel_rate="30">
+		<properties first_target="TARGET" first_target_range="25" target_relation="FRIEND" target_type="ONLYONE"/>
+		<endconditions>
+			<mp value="498" delta="0"/>
+			<chargeweapon value="14"/>
+			<chargearmor value="15"/>
+			<polishchargeweapon value="106"/>
+		</endconditions>
+		<effects>
+			<statup duration2="10000" effectid="113281" e="1" basiclvl="20" noresist="true" hoptype="SKILLLV" hopb="4896">
+				<change stat="SPEED" func="PERCENT" value="17"/>
+			</statup>
+		</effects>
+		<motion name="heal2" instant_skill="true"/>
+	</skill_template>
+	<skill_template skill_id="1804" name="Acceleration Cheer" nameId="4572921" cooldownId="1545" group="CH_ENCOURAGERUN" stack="CH_ENCOURAGERUN" lvl="4" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" req_dispel_level="1" activation="ACTIVE" cooldown="909" cooldown_delta_lv="-9" duration="0" stigma="BASIC" cancel_rate="30">
+		<properties first_target="TARGET" first_target_range="25" target_relation="FRIEND" target_type="ONLYONE"/>
+		<endconditions>
+			<mp value="550" delta="0"/>
+			<chargeweapon value="14"/>
+			<chargearmor value="15"/>
+			<polishchargeweapon value="106"/>
+		</endconditions>
+		<effects>
+			<statup duration2="10000" effectid="113281" e="1" basiclvl="30" noresist="true" hoptype="SKILLLV" hopb="5201">
+				<change stat="SPEED" func="PERCENT" value="18"/>
+			</statup>
+		</effects>
+		<motion name="heal2" instant_skill="true"/>
+	</skill_template>
+	<skill_template skill_id="1805" name="Acceleration Cheer" nameId="4572921" cooldownId="1545" group="CH_ENCOURAGERUN" stack="CH_ENCOURAGERUN" lvl="5" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" req_dispel_level="1" activation="ACTIVE" cooldown="909" cooldown_delta_lv="-9" duration="0" stigma="BASIC" cancel_rate="30">
+		<properties first_target="TARGET" first_target_range="25" target_relation="FRIEND" target_type="ONLYONE"/>
+		<endconditions>
+			<mp value="623" delta="0"/>
+			<chargeweapon value="14"/>
+			<chargearmor value="15"/>
+			<polishchargeweapon value="106"/>
+		</endconditions>
+		<effects>
+			<statup duration2="10000" effectid="113281" e="1" basiclvl="40" noresist="true" hoptype="SKILLLV" hopb="5763">
+				<change stat="SPEED" func="PERCENT" value="19"/>
+			</statup>
+		</effects>
+		<motion name="heal2" instant_skill="true"/>
+	</skill_template>
+	<skill_template skill_id="1806" name="Acceleration Cheer" nameId="4572921" cooldownId="1545" group="CH_ENCOURAGERUN" stack="CH_ENCOURAGERUN" lvl="6" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" req_dispel_level="1" activation="ACTIVE" cooldown="909" cooldown_delta_lv="-9" duration="0" stigma="BASIC" cancel_rate="30">
+		<properties first_target="TARGET" first_target_range="25" target_relation="FRIEND" target_type="ONLYONE"/>
+		<endconditions>
+			<mp value="708" delta="0"/>
+			<chargeweapon value="14"/>
+			<chargearmor value="15"/>
+			<polishchargeweapon value="106"/>
+		</endconditions>
+		<effects>
+			<statup duration2="10000" effectid="113281" e="1" basiclvl="50" noresist="true" hoptype="SKILLLV" hopb="6523">
+				<change stat="SPEED" func="PERCENT" value="20"/>
+			</statup>
+		</effects>
+		<motion name="heal2" instant_skill="true"/>
+	</skill_template>
+	<skill_template skill_id="1807" name="Acceleration Cheer" nameId="4572921" cooldownId="1545" group="CH_ENCOURAGERUN" stack="CH_ENCOURAGERUN" lvl="7" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" req_dispel_level="1" activation="ACTIVE" cooldown="909" cooldown_delta_lv="-9" duration="0" stigma="BASIC" cancel_rate="30">
+		<properties first_target="TARGET" first_target_range="25" target_relation="FRIEND" target_type="ONLYONE"/>
+		<endconditions>
+			<mp value="797" delta="0"/>
+			<chargeweapon value="14"/>
+			<chargearmor value="15"/>
+			<polishchargeweapon value="106"/>
+		</endconditions>
+		<effects>
+			<statup duration2="10000" effectid="113281" e="1" basiclvl="60" noresist="true" hoptype="SKILLLV" hopb="7215">
+				<change stat="SPEED" func="PERCENT" value="22"/>
+			</statup>
+		</effects>
+		<motion name="heal2" instant_skill="true"/>
+	</skill_template>
+	<skill_template skill_id="1808" name="Acceleration Cheer" nameId="4572921" cooldownId="1545" group="CH_ENCOURAGERUN" stack="CH_ENCOURAGERUN" lvl="8" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" req_dispel_level="1" activation="ACTIVE" cooldown="909" cooldown_delta_lv="-9" duration="0" stigma="BASIC" cancel_rate="30">
+		<properties first_target="TARGET" first_target_range="25" target_relation="FRIEND" target_type="ONLYONE"/>
+		<endconditions>
+			<mp value="892" delta="0"/>
+			<chargeweapon value="14"/>
+			<chargearmor value="15"/>
+			<polishchargeweapon value="106"/>
+		</endconditions>
+		<effects>
+			<statup duration2="10000" effectid="113281" e="1" basiclvl="70" noresist="true" hoptype="SKILLLV" hopb="8359">
+				<change stat="SPEED" func="PERCENT" value="25"/>
+			</statup>
+		</effects>
+		<motion name="heal2" instant_skill="true"/>
+	</skill_template>
+<!-- Стена защиты -->
+	<skill_template skill_id="22063" name="Command: Wall of Protection Earth" nameId="4574581" stack="EL_N_ORDER_ELEMENTALFIELD0_EARTH" lvl="1" skilltype="MAGICAL" skillsubtype="HEAL" tslot="NONE" dispel_category="BUFF" activation="ACTIVE" cooldown="0" duration="0" cancel_rate="10">
+		<properties first_target="ME" first_target_range="1" target_relation="FRIEND" target_type="AREA" target_maxcount="6" effective_altitude="4" effective_range="15" target_species="PC"/>
+		<startconditions>
+			<target value="PC"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<healinstant value="996" e="1" noresist="true" hoptype="SKILLLV" hopb="1"/>
+			<dispeldebuff dispel_level="1" power="40" value="1" e="2" noresist="true" preeffect="1"/>
+		</effects>
+		<motion name="pointfire"/>
+	</skill_template>
+	<skill_template skill_id="22064" name="Command: Hurricane Wall" nameId="4574575" stack="EL_N_ORDER_ELEMENTALFIELD1_AIR" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" activation="ACTIVE" cooldown="0" duration="0" cancel_rate="10">
+		<properties first_target="ME" first_target_range="1" target_relation="FRIEND" target_type="AREA" target_maxcount="6" effective_altitude="4" effective_range="15" target_species="PC"/>
+		<startconditions>
+			<target value="PC"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="30000" effectid="174311" e="1" basiclvl="80" noresist="true" hoptype="SKILLLV" hopb="1">
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="100"/>
+			</statup>
+			<statup duration2="30000" effectid="174312" e="2" basiclvl="80" noresist="true" preeffect="1">
+				<change stat="EVASION" func="ADD" value="270"/>
+			</statup>
+		</effects>
+		<motion name="pointfire"/>
+	</skill_template>
+	<skill_template skill_id="22065" name="Command: Scorching Shield" nameId="4574563" stack="EL_N_ORDER_ELEMENTALFIELD2_FIRE" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" activation="ACTIVE" cooldown="0" duration="0" cancel_rate="10">
+		<properties first_target="ME" first_target_range="1" target_relation="FRIEND" target_type="AREA" target_maxcount="6" effective_altitude="4" effective_range="15" target_species="PC"/>
+		<startconditions>
+			<target value="PC"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<reflector hitvalue="100" radius="15" value="0" duration2="60000" effectid="174311" e="1" basiclvl="80" noresist="true" hittype="EVERYHIT"/>
+			<statup duration2="60000" effectid="174292" e="2" basiclvl="80" noresist="true" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="PERCENT" value="18"/>
+			</statup>
+		</effects>
+		<motion name="pointfire"/>
+	</skill_template>
+	<skill_template skill_id="22066" name="Command: Tidal Shield" nameId="4574569" stack="EL_N_ORDER_ELEMENTALFIELD0_WATER" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" activation="ACTIVE" cooldown="0" duration="0" cancel_rate="10">
+		<properties first_target="ME" first_target_range="1" target_relation="FRIEND" target_type="AREA" target_maxcount="6" effective_altitude="4" effective_range="15" target_species="PC"/>
+		<startconditions>
+			<target value="PC"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="30000" effectid="174311" e="1" basiclvl="80" noresist="true" hoptype="SKILLLV" hopb="1">
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="100"/>
+			</statup>
+			<statup duration2="30000" effectid="174302" e="2" basiclvl="80" noresist="true" preeffect="1">
+				<change stat="MAGICAL_RESIST" func="ADD" value="260"/>
+			</statup>
+		</effects>
+		<motion name="pointfire"/>
+	</skill_template>
+	<skill_template skill_id="22067" name="Command: Wall of Protection Tempest" nameId="4574587" stack="EL_N_ORDER_ELEMENTALFIELD_TEMPEST" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" activation="ACTIVE" cooldown="0" duration="0" cancel_rate="10">
+		<properties first_target="ME" first_target_range="1" target_relation="FRIEND" target_type="AREA" target_maxcount="6" effective_altitude="4" effective_range="15" target_species="PC"/>
+		<startconditions>
+			<target value="PC"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="30000" effectid="174311" e="1" basiclvl="20" noresist="true" hoptype="SKILLLV" hopb="1">
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="100"/>
+			</statup>
+			<statup duration2="30000" effectid="176302" e="2" basiclvl="20" noresist="true" preeffect="1">
+				<change stat="EVASION" func="ADD" value="300"/>
+			</statup>
+			<statup duration2="30000" effectid="176303" e="3" noresist="true" preeffect="1">
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="100"/>
+			</statup>
+			<statup duration2="30000" effectid="176304" e="4" noresist="true" preeffect="1">
+				<change stat="MAGICAL_RESIST" func="ADD" value="250"/>
+			</statup>
+		</effects>
+		<motion name="pointfire"/>
+	</skill_template>
+	<skill_template skill_id="22068" name="Command: Lava Barrier" nameId="4574593" stack="EL_N_ORDER_ELEMENTALFIELD_MAGMA" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" activation="ACTIVE" cooldown="0" duration="0" cancel_rate="10">
+		<properties first_target="ME" first_target_range="1" target_relation="FRIEND" target_type="AREA" target_maxcount="6" effective_altitude="4" effective_range="15" target_species="PC"/>
+		<startconditions>
+			<target value="PC"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<healinstant value="1000" e="1" noresist="true" hoptype="SKILLLV" hopb="1"/>
+			<statup duration2="30000" effectid="174311" e="2" basiclvl="20" noresist="true" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="PERCENT" value="18"/>
+			</statup>
+		</effects>
+		<motion name="pointfire"/>
+	</skill_template>	
+</skill_data>

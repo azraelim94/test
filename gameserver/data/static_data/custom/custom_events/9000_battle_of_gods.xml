@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custom_events xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="custom_events.xsd">
+	<!-- Битва богов -->
+	<custom_event event_id="9000" world_id="220070000" instance_type="TVT" permanent_instance="false" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Battle of God 12x12" announce="Запущен ивент: Битва богов 12х12" dialog="Карта: Келькмарос. Ивент проходит в формате 12х12, Ваша задача помочь своему божеству победить. Переместиться?"/>
+			<description language="ENGLISH" name="Battle of God 12x12" announce="Event started: Battle of God 12x12" dialog="Map: Gelkmaros. Ивент проходит в формате 12х12, Ваша задача помочь своему божеству победить. Переместиться?"/>
+			<description language="CHINA" name="Battle of God 12x12" announce="Открыт портал на Битву богов." dialog="Map: Silentera.您的任务是帮助您赢得神灵。移动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290932" x="1550.9321" y="1526.6652" z="565.8589" h="61"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290932" x="1266.35" y="1345.1237" z="204.42004" h="90"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10 21 ? * *" duration="25" schedule_type="SELF_EXPRESSION"/>
+		</schedule_group>
+		<registration_properties entry_type="COMBO_TVT" teleport_type="NORMAL" players_required="2" teams_required="1" max_players_required="false" start_delay="1" spawn_personal_registrator="false" spawn_common_registrator="true"/>
+		<entry_points>
+			<point x="1801.1295" y="2938.1348" z="588.2924" h="91"/>
+			<point x="1763.0027" y="2920.498" z="588.2924" h="114"/>
+		</entry_points>
+		<spawns>
+      	<spawn npc_id="219488" respawn_time="8000">
+            <spot x="1871.047" y="2750.9722" z="531.9863" h="70"/>
+        </spawn>
+        <spawn npc_id="219491" respawn_time="8000">
+            <spot x="1863.7206" y="2747.328" z="531.9865" h="7"/>
+        </spawn>
+        <spawn npc_id="255542" respawn_time="60">
+            <spot x="1849.7975" y="2786.812" z="529.84326" h="99"/>
+        </spawn>
+              <spawn npc_id="701000" respawn_time="295">
+            <spot x="1695.5089" y="2679.6077" z="505.52914" h="74"/>
+            <spot x="1763.6934" y="2724.6892" z="534.77704" h="13"/>
+            <spot x="1955.1399" y="2809.161" z="534.8428" h="63"/>
+            <spot x="1952.3943" y="2809.1348" z="534.8432" h="3"/>
+            <spot x="1767.4829" y="2727.5088" z="535.20984" h="74"/>
+        </spawn>
+        <spawn npc_id="283803" respawn_time="295">
+            <spot x="1752.3071" y="2708.1252" z="530.17816" h="13"/>
+            <spot x="1744.8662" y="2717.3367" z="530.18463" h="13"/>
+            <spot x="1974.4678" y="2820.2893" z="528.72205" h="64"/>
+            <spot x="1976.8936" y="2809.689" z="528.6457" h="65"/>
+            <spot x="1784.8121" y="2743.7" z="597.70557" h="98"/>
+            <spot x="1764.3566" y="2724.899" z="602.95233" h="72"/>
+            <spot x="1760.9786" y="2732.0415" z="590.38354" h="11"/>
+            <spot x="1710.1298" y="2688.4153" z="595.8908" h="100"/>
+            <spot x="1679.7372" y="2668.9514" z="584.73413" h="100"/>
+            <spot x="1633.1763" y="2600.976" z="552.13574" h="79"/>
+        </spawn>
+		</spawns>
+		<npc_templates>
+			<npc_template npc_id="219488" level="60" name="Kaisinel" name_id="356083" height="15.05" title_id="370536" group_drop="NONE" rank="VETERAN" rating="LEGENDARY" race="ELYOS" tribe="GUARD" type="MONSTER" ai="gods76AI2" srange="60" arange="11" adelay="3000" arate="1000" hpgauge="27">
+				<stats maxHp="9238956" maxXp="113" main_hand_attack="2700" main_hand_accuracy="2745" pdef="1280" mresist="1962" power="1232" evasion="3105" accuracy="2370" boost_mskill_resist="261" phys_crit_resist="338">
+					<speeds walk="2" group_walk="2" run="10" run_fight="5.5" group_run_fight="10"/>
+				</stats>
+				<equipment>
+					<item>101501103</item>
+				</equipment>
+				<bound_radius front="5" side="4" upper="14"/>
+			</npc_template>
+			<npc_template npc_id="219491" level="60" name="Marcutan" name_id="356084" height="15.05" title_id="370537" group_drop="NONE" rank="VETERAN" rating="LEGENDARY" race="ASMODIANS" tribe="GUARD_DARK" type="MONSTER" ai="gods76AI2" srange="60" arange="11" adelay="3000" arate="1000" hpgauge="27">
+				<stats maxHp="9238956" maxXp="110" main_hand_attack="2700" main_hand_accuracy="2745" pdef="1280" mresist="1962" power="1232" evasion="3105" accuracy="2370" boost_mskill_resist="261" phys_crit_resist="338">
+					<speeds walk="2" group_walk="2" run="10" run_fight="5.5" group_run_fight="10"/>
+				</stats>
+				<equipment>
+					<item>101501104</item>
+				</equipment>
+				<bound_radius front="5.5" side="3.75" upper="13"/>
+			</npc_template>
+			<npc_template npc_id="255541" level="1" name="idle power generator" name_id="467147" height="2" title_id="466595" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="USEALL" type="GENERAL" ai="singleuseitem" adelay="2000" hpgauge="3">
+				<stats maxHp="132" maxXp="112" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2"/>
+				<bound_radius front="10" side="10" upper="2"/>
+				<talk_info distance="6" delay="5" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="255542" level="65" name="balaur power generator" name_id="467148" height="2" title_id="466595" group_drop="NONE" rank="EXPERT" rating="ELITE" tribe="USEALL" type="GENERAL" ai="singleuseitem" adelay="2100" hpgauge="13">
+				<stats maxHp="336633" maxXp="111" main_hand_attack="1601" main_hand_accuracy="2811" pdef="1380" mresist="1824" power="1089" evasion="3075" accuracy="2124" boost_mskill_resist="621" phys_crit_resist="304"/>
+				<bound_radius front="3.5" side="3.5" upper="2"/>
+				<talk_info distance="5" delay="30" can_talk_invisible="false"/>
+			</npc_template>
+		</npc_templates>
+		<npc_skill_templates>
+			<npcskills npcid="219488">
+			</npcskills>
+			<npcskills npcid="219491">
+			</npcskills>
+		</npc_skill_templates>
+	</custom_event>
+</custom_events>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<npc_language_templates xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="npc_language_templates.xsd">
+	<!--
+		System NPC rename in the language chosen by the player.
+	-->
+	<npc_language_template npc_id="299101" is_enabled="false">
+		<npc_language language="RUSSIAN" name="Торговец оружием сержанта"/>
+		<npc_language language="ENGLISH" name="Sergeant weapon seller"/>
+		<npc_language language="CHINA" name="军士武器销售员"/>
+	</npc_language_template>
+	<npc_language_template npc_id="299102" is_enabled="false">
+		<npc_language language="RUSSIAN" name="Торговец броней сержанта"/>
+		<npc_language language="ENGLISH" name="Sergeant armor seller"/>
+		<npc_language language="CHINA" name="军士盔甲卖家"/>
+	</npc_language_template>
+	<npc_language_template npc_id="299201" is_enabled="false">
+		<npc_language language="RUSSIAN" name="Торговец бижутерией сержанта"/>
+		<npc_language language="ENGLISH" name="Sergeant jewerly seller"/>
+		<npc_language language="CHINA" name="中士珠宝商"/>
+	</npc_language_template>
+
+</npc_language_templates>

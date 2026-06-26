@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<xs:schema version="1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:element name="player_rates">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="player_rate" type="PlayerRates" minOccurs="0" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:complexType name="PlayerRates">
+		<xs:sequence>
+			<xs:element name="rate" type="Rate" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="type" type="RATE_TYPE"/>
+	</xs:complexType>
+	<xs:complexType name="Rate">
+		<xs:attribute name="type" type="PRIVILEGE_TYPE"/>
+		<xs:attribute name="value" type="xs:float"/>
+	</xs:complexType>
+	
+	<xs:simpleType name="RATE_TYPE">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="GLOBAL_AP"/>
+			<xs:enumeration value="GLOBAL_GP"/>
+			<xs:enumeration value="GROUP_XP"/>
+			<xs:enumeration value="XP"/>
+			<xs:enumeration value="NPC_AP"/>
+			<xs:enumeration value="PLAYER_AP"/>
+			<xs:enumeration value="NPC_GP"/>
+			<xs:enumeration value="PLAYER_GP"/>
+			<xs:enumeration value="PLAYER_XP"/>
+			<xs:enumeration value="PLAYER_LOSS_AP"/>
+			<xs:enumeration value="GATHERING_COUNT"/>
+			<xs:enumeration value="CRAFTING_XP"/>
+			<xs:enumeration value="DROP"/>
+			<xs:enumeration value="QUEST_XP"/>
+			<xs:enumeration value="QUEST_KINAH"/>
+			<xs:enumeration value="QYEST_AP"/>
+			<xs:enumeration value="NPC_DP"/>
+			<xs:enumeration value="PLAYER_DP"/>
+			<xs:enumeration value="CRITICAL_CRAFT"/>
+			<xs:enumeration value="DISCIPLINE_ARENA"/>
+			<xs:enumeration value="CHAOS_ARENA"/>
+			<xs:enumeration value="HARMONY_ARENA"/>
+			<xs:enumeration value="IDGEL_RESEARCH_CENTER"/>
+			<xs:enumeration value="GLORY_POINTS"/>
+			<xs:enumeration value="SELL_LIMIT"/>
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:simpleType name="PRIVILEGE_TYPE">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="NORMAL"/>
+			<xs:enumeration value="PREMIUM"/>
+		</xs:restriction>
+	</xs:simpleType>
+</xs:schema>

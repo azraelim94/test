@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<skill_data>
+	<skill_template skill_id="347" name="Gladiator" nameId="576739" group="FI_FIGHTERSGIFT" stack="FI_FIGHTERSGIFT" lvl="1" skilltype="PHYSICAL" skillsubtype="NONE" tslot="NOSHOW" activation="PASSIVE" cooldown="0" duration="0">
+		<properties first_target="ME"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statboost e="1" noresist="true">
+			<change stat="PVP_DEFEND_RATIO_PHYSICAL" func="ADD" value="-50"/>
+			<change stat="PVP_ATTACK_RATIO" func="ADD" value="30"/>
+			</statboost>
+			<statboost effectid="103331" e="2" noresist="true">
+				<change stat="POWER" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="103332" e="3" noresist="true" preeffect="2">
+				<change stat="HEALTH" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="103332" e="4" noresist="true" preeffect="2">
+				<change stat="FLY_SPEED" func="PERCENT" value="33">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="370" name="Templar" nameId="576805" group="KN_KNIGHTGIFT" stack="KN_KNIGHTGIFT" lvl="1" skilltype="PHYSICAL" skillsubtype="NONE" tslot="NOSHOW" activation="PASSIVE" cooldown="0" duration="0">
+		<properties first_target="ME"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statboost e="1" noresist="true">
+			<change stat="PVP_DEFEND_RATIO_PHYSICAL" func="ADD" value="-50"/>
+			</statboost>
+			<statboost effectid="104871" e="2" noresist="true">
+				<change stat="HEALTH" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="104872" e="3" noresist="true" preeffect="2">
+				<change stat="ACCURACY" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="104872" e="4" noresist="true" preeffect="2">
+				<change stat="FLY_SPEED" func="PERCENT" value="33">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="372" name="Assassin" nameId="576921" group="AS_ASSASSINSGIFT" stack="AS_ASSASSINSGIFT" lvl="1" skilltype="PHYSICAL" skillsubtype="NONE" tslot="NOSHOW" activation="PASSIVE" cooldown="0" duration="0">
+		<properties first_target="ME"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statboost e="1" noresist="true">
+			<change stat="PVP_ATTACK_RATIO" func="ADD" value="50"/>
+			</statboost>
+			<statboost effectid="108961" e="2" noresist="true">
+				<change stat="POWER" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="108962" e="3" noresist="true" preeffect="2">
+				<change stat="AGILITY" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="108963" e="4" noresist="true" preeffect="2">
+				<change stat="FLY_SPEED" func="PERCENT" value="33">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="350" name="Ranger" nameId="576869" group="RA_RANGERSGIFT" stack="RA_RANGERSGIFT" lvl="1" skilltype="PHYSICAL" skillsubtype="NONE" tslot="NOSHOW" activation="PASSIVE" cooldown="0" duration="0">
+		<properties first_target="ME"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statboost e="1" noresist="true">
+			<change stat="PVP_ATTACK_RATIO" func="ADD" value="50"/>
+			</statboost>
+			<statboost effectid="107581" e="2" noresist="true">
+				<change stat="POWER" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="107582" e="3" noresist="true" preeffect="2">
+				<change stat="ACCURACY" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="107583" e="4" noresist="true" preeffect="2">
+				<change stat="FLY_SPEED" func="PERCENT" value="33">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="362" name="Cleric" nameId="576989" group="PR_PRIESTSGIFT" stack="PR_PRIESTSGIFT" lvl="1" skilltype="PHYSICAL" skillsubtype="NONE" tslot="NOSHOW" activation="PASSIVE" cooldown="0" duration="0">
+		<properties first_target="ME"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statboost e="1" noresist="true">
+			<change stat="PVP_ATTACK_RATIO" func="ADD" value="50"/>
+			</statboost>
+			<statboost effectid="111531" e="2" noresist="true">
+				<change stat="HEALTH" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="111532" e="3" noresist="true" preeffect="2">
+				<change stat="WILL" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="111533" e="4" noresist="true" preeffect="2">
+				<change stat="FLY_SPEED" func="PERCENT" value="33">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="340" name="Chanter" nameId="577051" group="CH_CHANTERSGIFT" stack="CH_CHANTERSGIFT" lvl="1" skilltype="PHYSICAL" skillsubtype="NONE" tslot="NOSHOW" activation="PASSIVE" cooldown="0" duration="0">
+		<properties first_target="ME"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statboost effectid="112971" e="1" noresist="true">
+				<change stat="POWER" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="112972" e="2" noresist="true" preeffect="1">
+				<change stat="WILL" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="112973" e="3" noresist="true" preeffect="1">
+				<change stat="FLY_SPEED" func="PERCENT" value="33">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="352" name="Sorcerer" nameId="577107" group="WI_WIZARDSGIFT" stack="WI_WIZARDSGIFT" lvl="1" skilltype="PHYSICAL" skillsubtype="NONE" tslot="NOSHOW" activation="PASSIVE" cooldown="0" duration="0">
+		<properties first_target="ME"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statboost effectid="115481" e="1" noresist="true">
+				<change stat="KNOWLEDGE" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="115482" e="2" noresist="true" preeffect="1">
+				<change stat="WILL" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="115483" e="3" noresist="true" preeffect="1">
+				<change stat="FLY_SPEED" func="PERCENT" value="33">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="374" name="Spirit Master" nameId="577175" group="EL_ELEMENTALSGIFT" stack="EL_ELEMENTALSGIFT" lvl="1" skilltype="PHYSICAL" skillsubtype="NONE" tslot="NOSHOW" activation="PASSIVE" cooldown="0" duration="0">
+		<properties first_target="ME"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statboost effectid="115481" e="1" noresist="true">
+				<change stat="KNOWLEDGE" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="115482" e="2" noresist="true" preeffect="1">
+				<change stat="WILL" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="115483" e="3" noresist="true" preeffect="1">
+				<change stat="FLY_SPEED" func="PERCENT" value="33">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="343" name="Gunner" nameId="4566021" group="GU_GUNNERSGIFT" stack="GU_GUNNERSGIFT" lvl="1" skilltype="PHYSICAL" skillsubtype="NONE" tslot="NOSHOW" activation="PASSIVE" cooldown="0" duration="0">
+		<properties first_target="ME"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statboost e="1" noresist="true">
+			<change stat="PVP_ATTACK_RATIO" func="ADD" value="150"/>
+			</statboost>
+			<statboost effectid="100821" e="2">
+				<change stat="AGILITY" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="100822" e="3" noresist="true" preeffect="2">
+				<change stat="KNOWLEDGE" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="100823" e="4" basiclvl="20" noresist="true" preeffect="2">
+				<change stat="FLY_SPEED" func="PERCENT" value="33">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="344" name="Rider" nameId="4568759" group="RI_RIDERSGIFT" stack="RI_RIDERSGIFT" lvl="1" skilltype="PHYSICAL" skillsubtype="NONE" tslot="NOSHOW" activation="PASSIVE" cooldown="0" duration="0">
+		<properties first_target="ME"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statboost e="1" noresist="true">
+			<change stat="PVP_DEFEND_RATIO" func="ADD" value="-50"/>
+			</statboost>
+			<statboost effectid="100971" e="2">
+				<change stat="WILL" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="100972" e="3" noresist="true" preeffect="2">
+				<change stat="KNOWLEDGE" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="100973" e="4" noresist="true" preeffect="2">
+				<change stat="FLY_SPEED" func="PERCENT" value="33">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="361" name="Bard" nameId="4566279" cooldownId="191" group="BA_BARDSGIFT" stack="BA_BARDSGIFT" lvl="1" skilltype="PHYSICAL" skillsubtype="NONE" tslot="NOSHOW" activation="PASSIVE" cooldown="0" duration="0">
+		<properties first_target="ME"/>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statboost effectid="100911" e="1">
+				<change stat="WILL" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="100912" e="2" noresist="true" preeffect="1">
+				<change stat="KNOWLEDGE" func="ADD" value="10">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+			<statboost effectid="100913" e="3" basiclvl="20" noresist="true" preeffect="1">
+				<change stat="FLY_SPEED" func="PERCENT" value="33">
+					<conditions>
+						<onfly/>
+					</conditions>
+				</change>
+			</statboost>
+		</effects>
+	</skill_template>
+
+
+</skill_data>

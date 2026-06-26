@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<battleground_rewards xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="battleground_rewards.xsd">
+<!-- Актуалочка -->
+	<battleground_reward reward_id="12" is_enabled="true" is_enable_premium="true" premium_rate="1.25"> <!-- Пати Раунд -->
+		<reward type="WINNER" ap="120000" gp="120">
+			<item id="186000143" name="MIX" count="120"/>
+			<item id="186000177" name="PVP" count="60"/>
+			<item id="188059219" name="CARD" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="40000" gp="40">
+			<item id="186000143" name="MIX" count="40"/>
+			<item id="186000177" name="PVP" count="20"/>
+			<item id="188059217" name="CARD" count="1"/>
+		</reward>
+		<reward type="DRAW" ap="40000" gp="40">
+			<item id="186000143" name="MIX" count="40"/>
+			<item id="186000177" name="PVP" count="20"/>
+			<item id="188059217" name="CARD" count="1"/>
+		</reward>
+	</battleground_reward>	
+	<battleground_reward reward_id="16" is_enabled="true" is_enable_premium="true" premium_rate="1.25"> <!-- Пати сурв -->
+		<reward type="WINNER" ap="60000" gp="60">
+			<item id="186000143" name="MIX" count="60"/>
+			<item id="186000177" name="PVP" count="30"/>
+			<item id="188059218" name="CARD" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="20000" gp="20">
+			<item id="186000143" name="MIX" count="20"/>
+			<item id="186000177" name="PVP" count="10"/>
+			<item id="188059216" name="CARD" count="1"/>
+		</reward>
+		<reward type="DRAW" ap="20000" gp="20">
+			<item id="186000143" name="MIX" count="20"/>
+			<item id="186000177" name="PVP" count="10"/>
+			<item id="188059216" name="CARD" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="20" is_enabled="true" is_enable_premium="true" premium_rate="1.25"> <!-- Соло раунд -->
+		<reward type="WINNER" ap="80000" gp="80">
+			<item id="186000143" name="MIX" count="80"/>
+			<item id="186000177" name="PVP" count="40"/>
+			<item id="188059218" name="CARD" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="27000" gp="27">
+			<item id="186000143" name="MIX" count="27"/>
+			<item id="186000177" name="PVP" count="13"/>
+			<item id="188059217" name="CARD" count="1"/>
+		</reward>
+		<reward type="DRAW" ap="27000" gp="27">
+			<item id="186000143" name="MIX" count="27"/>
+			<item id="186000177" name="PVP" count="13"/>
+			<item id="188059217" name="CARD" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="22" is_enabled="true" is_enable_premium="true" premium_rate="1.25"> <!-- Соло сурв -->
+		<reward type="WINNER" ap="40000" gp="40">
+			<item id="186000143" name="MIX" count="40"/>
+			<item id="186000177" name="PVP" count="20"/>
+			<item id="188059217" name="CARD" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="13000" gp="13">
+			<item id="186000143" name="MIX" count="13"/>
+			<item id="186000177" name="PVP" count="7"/>
+			<item id="188059216" name="CARD" count="1"/>
+		</reward>
+		<reward type="DRAW" ap="13000" gp="13">
+			<item id="186000143" name="MIX" count="13"/>
+			<item id="186000177" name="PVP" count="7"/>
+			<item id="188059216" name="CARD" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="1" is_enabled="true" is_enable_premium="true" premium_rate="1.25"> <!-- Битва богов -->
+		<reward type="WINNER" ap="300000" gp="300">
+			<item id="186000143" name="MIX" count="300"/>
+			<item id="186000177" name="PVP" count="150"/>
+			<item id="188059220" name="CARD" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="100000" gp="100">
+			<item id="186000143" name="MIX" count="100"/>
+			<item id="186000177" name="PVP" count="50"/>
+			<item id="188059219" name="CARD" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="7" is_enabled="true" is_enable_premium="true" premium_rate="1.25"> <!-- Рунка -->
+		<reward type="WINNER" ap="300000" gp="300">
+			<item id="186000143" name="MIX" count="300"/>
+			<item id="186000177" name="PVP" count="150"/>
+			<item id="188059220" name="CARD" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="100000" gp="100">
+			<item id="186000143" name="MIX" count="100"/>
+			<item id="186000177" name="PVP" count="50"/>
+			<item id="188059219" name="CARD" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="8" is_enabled="true" is_enable_premium="true" premium_rate="1.25"> <!-- Дезматч 4 -->
+		<reward type="WINNER" ap="120000" gp="120">
+			<item id="186000143" name="MIX" count="120"/>
+			<item id="186000177" name="PVP" count="60"/>
+			<item id="188059219" name="CARD" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="40000" gp="40">
+			<item id="186000143" name="MIX" count="40"/>
+			<item id="186000177" name="PVP" count="20"/>
+			<item id="188059217" name="CARD" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="9" is_enabled="true" is_enable_premium="true" premium_rate="1.25"> <!-- Дезматч 6 -->
+		<reward type="WINNER" ap="120000" gp="120">
+			<item id="186000143" name="MIX" count="120"/>
+			<item id="186000177" name="PVP" count="60"/>
+			<item id="188059219" name="CARD" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="40000" gp="40">
+			<item id="186000143" name="MIX" count="40"/>
+			<item id="186000177" name="PVP" count="20"/>
+			<item id="188059217" name="CARD" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="10" is_enabled="true" is_enable_premium="true" premium_rate="1.25"> <!-- Дезматч 8 -->
+		<reward type="WINNER" ap="120000" gp="120">
+			<item id="186000143" name="MIX" count="120"/>
+			<item id="186000177" name="PVP" count="60"/>
+			<item id="188059219" name="CARD" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="40000" gp="40">
+			<item id="186000143" name="MIX" count="40"/>
+			<item id="186000177" name="PVP" count="20"/>
+			<item id="188059217" name="CARD" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="18" is_enabled="true" is_enable_premium="true" premium_rate="1.25"> <!-- Защита хранителя -->
+		<reward type="WINNER" ap="300000" gp="300">
+			<item id="186000143" name="MIX" count="300"/>
+			<item id="186000177" name="PVP" count="150"/>
+			<item id="188059220" name="CARD" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="100000" gp="100">
+			<item id="186000143" name="MIX" count="100"/>
+			<item id="186000177" name="PVP" count="50"/>
+			<item id="188059219" name="CARD" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="19" is_enabled="true" is_enable_premium="true" premium_rate="1.25"> <!-- Дерадикон -->
+		<reward type="WINNER" ap="300000" gp="300">
+			<item id="186000143" name="MIX" count="300"/>
+			<item id="186000177" name="PVP" count="150"/>
+			<item id="188059220" name="CARD" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="100000" gp="100">
+			<item id="186000143" name="MIX" count="100"/>
+			<item id="186000177" name="PVP" count="50"/>
+			<item id="188059219" name="CARD" count="1"/>
+		</reward>
+	</battleground_reward>
+<!--Не активные -->
+	<battleground_reward reward_id="23" is_enabled="false" is_enable_premium="true" premium_rate="1.25"> <!-- SystemTakeEventHandler -->
+		<reward type="WINNER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="2" is_enabled="false" is_enable_premium="true" premium_rate="1.25"> <!-- AllianceBaseEventHandler -->
+		<reward type="WINNER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="3" is_enabled="false" is_enable_premium="true" premium_rate="1.25"> <!-- AlliancePvPEventHandler_2860 -->
+		<reward type="WINNER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="4" is_enabled="false" is_enable_premium="true" premium_rate="1.25"> <!-- AlliancePvPEventHandler_2870 -->
+		<reward type="WINNER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="5" is_enabled="false" is_enable_premium="true" premium_rate="1.25"> <!-- AlliancePvpEventHandler_2560 -->
+		<reward type="WINNER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="6" is_enabled="false" is_enable_premium="true" premium_rate="1.25"> <!-- AlliancePvpEventHandler_2570 -->
+		<reward type="WINNER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="21" is_enabled="false" is_enable_premium="true" premium_rate="1.25"> <!-- SoloBlodyArenaBaseEventHandler -->
+		<reward type="WINNER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="11" is_enabled="false" is_enable_premium="true" premium_rate="1.25"> <!-- EscortBaseEventHandler -->
+		<reward type="WINNER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="13" is_enabled="false" is_enable_premium="true" premium_rate="1.25"> <!-- GroupBlodyArenaBaseEventHandler -->
+		<reward type="WINNER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+	</battleground_reward>	
+	<battleground_reward reward_id="14" is_enabled="false" is_enable_premium="true" premium_rate="1.25"> <!-- GroupKillCountBaseEventHandler -->
+		<reward type="WINNER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+	</battleground_reward>	
+	<battleground_reward reward_id="15" is_enabled="false" is_enable_premium="true" premium_rate="1.25"> <!-- GroupPvPEventHandler_2850 -->
+		<reward type="WINNER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+	</battleground_reward>
+	<battleground_reward reward_id="17" is_enabled="false" is_enable_premium="true" premium_rate="1.25"> <!-- GroupPvpEventHandler_2550 -->
+		<reward type="WINNER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+		<reward type="LOOSER" ap="1" gp="1">
+			<item id="186000177" name="ивент не активен" count="1"/>
+		</reward>
+	</battleground_reward>
+
+</battleground_rewards>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<online_bonus_data xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="online_bonus.xsd">
+	<!-- 
+		Online bonus service
+	-->
+   	<bonus time_mins="60" toll="0" kinah="0" ap="0" gp="0" premium_reward="true" random="false" reset_time="false">
+        <reward_item id="188059222" amount="1"/>
+    </bonus>
+   	<bonus time_mins="120" toll="0" kinah="0" ap="0" gp="0" premium_reward="true" random="false" reset_time="true">
+        <reward_item id="188059222" amount="1"/>
+    </bonus>
+</online_bonus_data>

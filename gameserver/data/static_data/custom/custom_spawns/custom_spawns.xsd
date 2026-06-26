@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<xs:schema version="1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:include schemaLocation="../global_types.xsd"/>
+	<xs:include schemaLocation="../spawns/spawns.xsd"/>
+	<xs:include schemaLocation="../npc_templates/npc_templates.xsd"/>
+	<xs:element name="custom_spawns">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="custom_spawn" type="CustomSpawn" minOccurs="0" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:complexType name="CustomSpawn">
+		<xs:sequence>
+			<xs:element name="spawn_map" type="SpawnMap" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="npc_templates" type="npcTemplates" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="npc_drops" type="NpcDropData" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="id" type="xs:int"/>
+		<xs:attribute name="name" type="xs:string"/>
+		<xs:attribute name="is_enabled" type="xs:boolean"/>
+		<xs:attribute name="schedule_spawn" type="xs:string"/>
+		<xs:attribute name="schedule_despawn" type="xs:string"/>
+	</xs:complexType>
+</xs:schema>

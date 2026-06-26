@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custom_events xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="custom_events.xsd">
+	<!-- KOR Ивент -->
+	<custom_event event_id="1" world_id="300280000" instance_type="FFA" hide_info="true" permanent_instance="true" is_enabled="false" run_at_startup="false" allowed_classes="ALL">
+		<restrictions fly="true" ride="true" goodstones="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="GM Event" announce="GM открыл ивент локацию" dialog="Зайти в локацию?"/>
+			<description language="ENGLISH" name="GM Event" announce="GM opened event location" dialog="Go to the location?"/>
+			<description language="CHINA" name="GM KOR Event" announce="通用汽车开启了活动" dialog="转到位置？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290946" x="1462.7186" y="1511.414" z="573.4312" h="0"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290946" x="1275.8501" y="1292.0085" z="209.05174" h="31"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 0-7 ? * *" duration="1440" schedule_type="RANDOM_FFA_NIGHT"/>
+		</schedule_group>
+		<registration_properties entry_type="SINGLE" teleport_type="NORMAL" players_required="1" teams_required="0" max_players_required="false" remove_group="true" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="621.13824" y="679.5851" z="157.92096" h="92"/>
+		</entry_points>
+		<spawns>
+			<spawn npc_id="204061">
+				<spot x="615.11115" y="672.4991" z="157.92096" h="23"/>
+			</spawn>
+			<spawn npc_id="203711">
+				<spot x="628.8929" y="674.3175" z="157.92097" h="45"/>
+			</spawn>
+			<spawn npc_id="203750">
+				<spot x="623.86127" y="690.97327" z="157.92094" h="92"/>
+			</spawn>
+			<spawn npc_id="204072">
+				<spot x="616.77563" y="689.514" z="157.92094" h="93"/>
+			</spawn>
+		</spawns>
+		<npc_templates>
+			<npc_template npc_id="203711" level="80" name="Stigmas master" name_id="351215" height="2" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="10" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="9426" maxXp="4015" main_hand_attack="375" main_hand_accuracy="1739" pdef="880" mresist="1114" power="300" evasion="1680" accuracy="920" phys_crit_resist="90">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900855</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="4 125" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="204061" level="80" name="Stigmas master" name_id="352310" height="2" title_id="466595" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="9426" maxXp="4015" main_hand_attack="375" main_hand_accuracy="1739" pdef="880" mresist="1114" power="300" evasion="1680" accuracy="920" phys_crit_resist="90">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900778</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="4 125" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="203750" level="80" name="Warehouse" name_id="351242" height="2" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="10" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="1392" maxXp="1015" main_hand_attack="75" main_hand_accuracy="434" pdef="280" mresist="430" power="60" evasion="420" accuracy="230" phys_crit_resist="23">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900955</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="26" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="204072" level="80" name="Warehouse" name_id="352314" height="2" title_id="466595" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="1392" maxXp="1015" main_hand_attack="75" main_hand_accuracy="434" pdef="280" mresist="430" power="60" evasion="420" accuracy="230" phys_crit_resist="23">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900955</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="26" can_talk_invisible="false"/>
+			</npc_template>
+		</npc_templates>
+	</custom_event>
+	<custom_event event_id="2" world_id="120080000" instance_type="TVT" hide_info="false" permanent_instance="true" is_enabled="false" run_at_startup="false" allowed_classes="ALL">
+		<restrictions fly="true" ride="true" goodstones="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="GM TVT" announce="" dialog="Зайти в локацию?"/>
+			<description language="ENGLISH" name="GM TVT" announce="" dialog="Go to the location?"/>
+			<description language="CHINA" name="GM TVT" announce="" dialog="转到位置？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290901" x="1172.2063" y="1581.8748" z="355.12518" h="54"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 0 ? * *" duration="1440" schedule_type="RANDOM_FFA_NIGHT"/>
+		</schedule_group>
+		<registration_properties entry_type="SINGLE" teleport_type="NORMAL" players_required="1" teams_required="0" max_players_required="false" remove_group="false" spawn_common_registrator="true"/>
+		<entry_points>
+            <point x="406" y="408" z="20" h="92"/>
+		</entry_points>
+		<spawns>
+        	<spawn npc_id="204072" respawn_time="1">
+        	    <spot x="387.31918" y="385.61414" z="19.875" h="12"/>
+        	</spawn>
+        	<spawn npc_id="204061" respawn_time="1">
+        	    <spot x="384.41544" y="387.8824" z="19.775965" h="16"/>
+        	</spawn>
+        	<spawn npc_id="203711" respawn_time="1">
+        	    <spot x="381.16745" y="391.2051" z="19.773285" h="12"/>
+        	</spawn>
+        	<spawn npc_id="203750" respawn_time="1">
+        	    <spot x="378.01132" y="394.6804" z="19.875" h="13"/>
+        	</spawn>
+		</spawns>
+	</custom_event>
+</custom_events>

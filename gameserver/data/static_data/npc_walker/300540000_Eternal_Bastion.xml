@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="utf-8"?>
+<npc_walker xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="npc_walker.xsd">
+    <!-- Bomber 1 Right --> 
+    <walker_template route_id="bomber1_300540000" pool="1">
+		    <routestep step="1" z="216.06804" y="169.68861" x="603.76105"/>
+            <routestep step="2" z="237.02" y="478.71" x="795.61"/>
+            <routestep step="3" z="225.39743" y="471.97403" x="796.3588"/>
+            <routestep step="4" z="225.66241" y="460.59866" x="796.6506"/>
+            <routestep step="5" z="228.1864" y="446.66562" x="800.3551"/>
+            <routestep step="6" z="230.16476" y="436.8969" x="800.42993"/>
+            <routestep step="7" z="231.38417" y="429.08936" x="797.5284"/>
+            <routestep step="8" z="232.2656" y="419.77423" x="791.75037"/>
+            <routestep step="9" z="231.9562" y="406.28522" x="783.2993" rest_time="100000"/>
+	</walker_template>
+	<!-- Bomber 2 Left -->
+    <walker_template route_id="bomber2_300540000" pool="1">
+            <routestep step="1" z="225.47722" y="473.3644" x="798.9998"/>
+            <routestep step="2" z="225.81131" y="465.08563" x="799.49054"/>
+            <routestep step="3" z="226.24768" y="455.73157" x="800.8891"/>
+            <routestep step="4" z="228.917" y="444.4548" x="804.49133"/>
+            <routestep step="5" z="230.75508" y="434.12802" x="802.1551"/>
+            <routestep step="6" z="232.01965" y="423.68546" x="797.9898"/>
+            <routestep step="7" z="231.91115" y="403.42163" x="788.9877" rest_time="100000"/>
+	</walker_template>
+	<!-- Wave Right Assault (1 Right) -->
+    <walker_template route_id="wave_right_1_right_1_300540000" pool="1">
+            <routestep step="1" x="607.2183" y="388.86932" z="223.42934"/>
+            <routestep step="2" x="604.89813" y="370.9592" z="223.56505"/>
+            <routestep step="3" x="603.3253" y="351.3112" z="225.12827"/>
+            <routestep step="4" x="608.0999" y="338.80612" z="225.57462"/>
+            <routestep step="5" x="620.046" y="325.6897" z="225.12213"/>
+            <routestep step="6" x="638.535" y="317.7104" z="224.875"/>
+            <routestep step="7" x="656.08624" y="310.82004" z="225.69778"/>
+            <routestep step="8" x="666.9957" y="314.3192" z="225.69778"/>
+            <routestep step="9" x="678.586" y="323.65738" z="225.69778"/>
+            <routestep step="10" x="683.1708" y="328.0827" z="228.31087"/>
+            <routestep step="11" x="698.63776" y="342.46402" z="228.674"/>
+            <routestep step="12" x="714.7086" y="354.3352" z="228.67401"/>
+            <routestep step="13" x="719.08997" y="357.65976" z="231.05724"/>
+            <routestep step="14" x="740.51306" y="361.69904" z="230.94327"/>
+            <routestep step="15" x="758.6775" y="360.78973" z="230.94406"/>
+            <routestep step="16" x="769.52966" y="359.85107" z="230.96277"/>
+            <routestep step="17" x="781.04785" y="351.04367" z="230.98207"/>
+            <routestep step="18" x="791.96265" y="342.9412" z="230.98207"/>
+            <routestep step="19" x="791.50366" y="335.8505" z="230.98207"/>
+            <routestep step="20" x="784.8637" y="328.95404" z="230.98207"/>
+            <routestep step="21" x="776.7338" y="321.86905" z="230.98207"/>
+            <routestep step="22" x="772.24664" y="318.36697" z="233.4975"/>
+            <routestep step="23" x="763.39874" y="309.38794" z="233.4975"/>
+            <routestep step="24" x="755.6883" y="299.5432" z="233.75148"/>
+            <routestep step="25" x="752.2523" y="291.87653" z="233.75148" rest_time="100000"/>
+	</walker_template>	
+	<!-- Wave Right Assault (1 Left) -->
+    <walker_template route_id="wave_right_1_left_1_300540000" pool="1">
+            <routestep step="1" x="610.22815" y="388.78226" z="223.5"/>
+            <routestep step="2" x="607.91675" y="370.4603" z="223.59624"/>
+            <routestep step="3" x="606.1046" y="352.50888" z="224.9682"/>
+            <routestep step="4" x="610.73865" y="340.15717" z="225.67117"/>
+            <routestep step="5" x="621.2033" y="328.91238" z="225.31425"/>
+            <routestep step="6" x="639.85516" y="320.85526" z="224.875"/>
+            <routestep step="7" x="655.64606" y="314.96506" z="225.69778"/>
+            <routestep step="8" x="664.6587" y="318.1264" z="225.69778"/>
+            <routestep step="9" x="675.50903" y="326.61533" z="225.69778"/>
+            <routestep step="10" x="680.3004" y="330.6388" z="228.27322"/>
+            <routestep step="12" x="696.2972" y="345.28015" z="228.674"/>
+            <routestep step="13" x="713.7248" y="358.117" z="228.87051"/>
+            <routestep step="14" x="720.49146" y="361.4391" z="230.94038"/>
+            <routestep step="15" x="740.73663" y="365.70447" z="230.94319"/>
+            <routestep step="16" x="759.22076" y="365.51395" z="230.94415"/>
+            <routestep step="17" x="773.819" y="362.2509" z="230.9674"/>
+            <routestep step="18" x="785.40704" y="352.58817" z="230.98207"/>
+            <routestep step="19" x="797.18805" y="342.7975" z="230.98207"/>
+            <routestep step="20" x="793.4761" y="331.6603" z="230.98207"/>
+            <routestep step="21" x="786.7616" y="326.3804" z="230.98207"/>
+            <routestep step="22" x="778.784" y="319.93646" z="230.98207"/>
+            <routestep step="23" x="774.0819" y="316.56293" z="233.4975"/>
+            <routestep step="24" x="765.7928" y="307.0235" z="233.4975"/>
+            <routestep step="25" x="759.23236" y="296.92865" z="233.56387"/>
+            <routestep step="26" x="755.3315" y="289.19223" z="233.75148" rest_time="100000"/>
+	</walker_template>
+	<!-- Wave Right Assault (2 Right) -->
+    <walker_template route_id="wave_right_1_right_2_300540000" pool="1">
+            <routestep step="1" x="606.91425" y="392.42828" z="223.59464"/>
+            <routestep step="2" x="604.89813" y="370.9592" z="223.56505"/>
+            <routestep step="3" x="603.3253" y="351.3112" z="225.12827"/>
+            <routestep step="4" x="608.0999" y="338.80612" z="225.57462"/>
+            <routestep step="5" x="620.046" y="325.6897" z="225.12213"/>
+            <routestep step="6" x="638.535" y="317.7104" z="224.875"/>
+            <routestep step="7" x="656.08624" y="310.82004" z="225.69778"/>
+            <routestep step="8" x="666.9957" y="314.3192" z="225.69778"/>
+            <routestep step="9" x="678.586" y="323.65738" z="225.69778"/>
+            <routestep step="10" x="683.1708" y="328.0827" z="228.31087"/>
+            <routestep step="11" x="698.63776" y="342.46402" z="228.674"/>
+            <routestep step="12" x="714.7086" y="354.3352" z="228.67401"/>
+            <routestep step="13" x="719.08997" y="357.65976" z="231.05724"/>
+            <routestep step="14" x="740.51306" y="361.69904" z="230.94327"/>
+            <routestep step="15" x="758.6775" y="360.78973" z="230.94406"/>
+            <routestep step="16" x="769.52966" y="359.85107" z="230.96277"/>
+            <routestep step="17" x="781.04785" y="351.04367" z="230.98207"/>
+            <routestep step="18" x="791.96265" y="342.9412" z="230.98207"/>
+            <routestep step="19" x="791.50366" y="335.8505" z="230.98207"/>
+            <routestep step="20" x="784.8637" y="328.95404" z="230.98207"/>
+            <routestep step="21" x="776.7338" y="321.86905" z="230.98207"/>
+            <routestep step="22" x="772.24664" y="318.36697" z="233.4975"/>
+            <routestep step="23" x="763.39874" y="309.38794" z="233.4975"/>
+            <routestep step="24" x="755.6883" y="299.5432" z="233.75148"/>
+            <routestep step="25" x="752.2523" y="291.87653" z="233.75148" rest_time="100000"/>
+	</walker_template>
+	<!-- Wave Right Assault (2 Left) -->
+    <walker_template route_id="wave_right_1_left_2_300540000" pool="1">
+            <routestep step="1" x="610.32385" y="392.4692" z="223.5"/>
+            <routestep step="2" x="607.91675" y="370.4603" z="223.59624"/>
+            <routestep step="3" x="606.1046" y="352.50888" z="224.9682"/>
+            <routestep step="4" x="610.73865" y="340.15717" z="225.67117"/>
+            <routestep step="5" x="621.2033" y="328.91238" z="225.31425"/>
+            <routestep step="6" x="639.85516" y="320.85526" z="224.875"/>
+            <routestep step="7" x="655.64606" y="314.96506" z="225.69778"/>
+            <routestep step="8" x="664.6587" y="318.1264" z="225.69778"/>
+            <routestep step="9" x="675.50903" y="326.61533" z="225.69778"/>
+            <routestep step="10" x="680.3004" y="330.6388" z="228.27322"/>
+            <routestep step="12" x="696.2972" y="345.28015" z="228.674"/>
+            <routestep step="13" x="713.7248" y="358.117" z="228.87051"/>
+            <routestep step="14" x="720.49146" y="361.4391" z="230.94038"/>
+            <routestep step="15" x="740.73663" y="365.70447" z="230.94319"/>
+            <routestep step="16" x="759.22076" y="365.51395" z="230.94415"/>
+            <routestep step="17" x="773.819" y="362.2509" z="230.9674"/>
+            <routestep step="18" x="785.40704" y="352.58817" z="230.98207"/>
+            <routestep step="19" x="797.18805" y="342.7975" z="230.98207"/>
+            <routestep step="20" x="793.4761" y="331.6603" z="230.98207"/>
+            <routestep step="21" x="786.7616" y="326.3804" z="230.98207"/>
+            <routestep step="22" x="778.784" y="319.93646" z="230.98207"/>
+            <routestep step="23" x="774.0819" y="316.56293" z="233.4975"/>
+            <routestep step="24" x="765.7928" y="307.0235" z="233.4975"/>
+            <routestep step="25" x="759.23236" y="296.92865" z="233.56387"/>
+            <routestep step="26" x="755.3315" y="289.19223" z="233.75148" rest_time="100000"/>
+	</walker_template>
+	<!-- Wave Left Assault (1 Right) -->
+    <walker_template route_id="wave_left_1_right_1_300540000" pool="1">
+            <routestep step="1" x="681.314" y="446.41806" z="226.63812"/>
+            <routestep step="2" x="694.1015" y="439.2962" z="227.66899"/>
+            <routestep step="3" x="712.5886" y="430.4081" z="229.23537"/>
+            <routestep step="4" x="720.6283" y="415.71057" z="231.0"/>
+            <routestep step="5" x="723.9445" y="392.69214" z="230.25"/>
+            <routestep step="6" x="725.62695" y="383.7259" z="230.9415"/>
+            <routestep step="7" x="726.72736" y="372.8093" z="230.9412"/>
+            <routestep step="8" x="737.4886" y="364.71695" z="230.9425"/>
+            <routestep step="9" x="752.5691" y="362.5849" z="230.9436"/>
+            <routestep step="10" x="769.045" y="361.6283" z="230.9598"/>
+            <routestep step="11" x="782.33154" y="352.27756" z="230.98207"/>
+            <routestep step="12" x="792.4229" y="345.70013" z="230.98207"/>
+            <routestep step="13" x="793.2438" y="337.38422" z="230.98207"/>
+            <routestep step="14" x="778.9149" y="323.84195" z="230.98207"/>
+            <routestep step="15" x="768.7641" y="315.2998" z="233.4975"/>
+            <routestep step="16" x="759.57245" y="305.14774" z="233.4975"/>
+            <routestep step="17" x="753.06213" y="295.0489" z="233.75148"/>
+            <routestep step="18" x="749.6884" y="287.03357" z="233.75148" rest_time="100000"/>
+	</walker_template>
+	<!-- Wave Left Assault (1 Left) -->
+    <walker_template route_id="wave_left_1_left_1_300540000" pool="1">
+            <routestep step="1" x="683.77936" y="449.38123" z="226.6361"/>
+            <routestep step="2" x="697.2836" y="442.2322" z="227.48549"/>
+            <routestep step="3" x="717.61316" y="430.33264" z="229.83003"/>
+            <routestep step="4" x="724.7029" y="415.5793" z="231.0"/>
+            <routestep step="5" x="727.83997" y="393.38348" z="230.25"/>
+            <routestep step="6" x="729.5882" y="383.52332" z="230.94174"/>
+            <routestep step="7" x="731.0261" y="373.70642" z="230.94151"/>
+            <routestep step="8" x="739.51697" y="368.14987" z="230.94289"/>
+            <routestep step="9" x="754.4748" y="366.32367" z="230.94409"/>
+            <routestep step="10" x="771.6427" y="364.6487" z="230.96089"/>
+            <routestep step="11" x="785.9105" y="354.41095" z="230.98207"/>
+            <routestep step="12" x="796.8381" y="345.42697" z="230.98207"/>
+            <routestep step="13" x="795.938" y="333.81638" z="230.98207"/>
+            <routestep step="14" x="780.7038" y="321.62262" z="230.98207"/>
+            <routestep step="15" x="770.2205" y="312.26782" z="233.4975"/>
+            <routestep step="16" x="763.1774" y="302.27353" z="233.4975"/>
+            <routestep step="17" x="757.0943" y="292.8112" z="233.75148"/>
+            <routestep step="18" x="754.4931" y="285.3647" z="233.75148" rest_time="100000"/>
+	</walker_template>	
+	<!-- Wave Left Assault (2 Right) -->
+    <walker_template route_id="wave_left_1_right_2_300540000" pool="1">
+            <routestep step="1" x="677.8169" y="448.2713" z="226.08516"/>
+            <routestep step="2" x="694.1015" y="439.2962" z="227.66899"/>
+            <routestep step="3" x="712.5886" y="430.4081" z="229.23537"/>
+            <routestep step="4" x="720.6283" y="415.71057" z="231.0"/>
+            <routestep step="5" x="723.9445" y="392.69214" z="230.25"/>
+            <routestep step="6" x="725.62695" y="383.7259" z="230.9415"/>
+            <routestep step="7" x="726.72736" y="372.8093" z="230.9412"/>
+            <routestep step="8" x="737.4886" y="364.71695" z="230.9425"/>
+            <routestep step="9" x="752.5691" y="362.5849" z="230.9436"/>
+            <routestep step="10" x="769.045" y="361.6283" z="230.9598"/>
+            <routestep step="11" x="782.33154" y="352.27756" z="230.98207"/>
+            <routestep step="12" x="792.4229" y="345.70013" z="230.98207"/>
+            <routestep step="13" x="793.2438" y="337.38422" z="230.98207"/>
+            <routestep step="14" x="778.9149" y="323.84195" z="230.98207"/>
+            <routestep step="15" x="768.7641" y="315.2998" z="233.4975"/>
+            <routestep step="16" x="759.57245" y="305.14774" z="233.4975"/>
+            <routestep step="17" x="753.06213" y="295.0489" z="233.75148"/>
+            <routestep step="18" x="749.6884" y="287.03357" z="233.75148" rest_time="100000"/>
+	</walker_template>	
+	<!-- Wave Left Assault (2 Left) -->
+    <walker_template route_id="wave_left_1_left_2_300540000" pool="1">
+            <routestep step="1" x="679.56647" y="451.64465" z="225.96802"/>
+            <routestep step="2" x="697.2836" y="442.2322" z="227.48549"/>
+            <routestep step="3" x="717.61316" y="430.33264" z="229.83003"/>
+            <routestep step="4" x="724.7029" y="415.5793" z="231.0"/>
+            <routestep step="5" x="727.83997" y="393.38348" z="230.25"/>
+            <routestep step="6" x="729.5882" y="383.52332" z="230.94174"/>
+            <routestep step="7" x="731.0261" y="373.70642" z="230.94151"/>
+            <routestep step="8" x="739.51697" y="368.14987" z="230.94289"/>
+            <routestep step="9" x="754.4748" y="366.32367" z="230.94409"/>
+            <routestep step="10" x="771.6427" y="364.6487" z="230.96089"/>
+            <routestep step="11" x="785.9105" y="354.41095" z="230.98207"/>
+            <routestep step="12" x="796.8381" y="345.42697" z="230.98207"/>
+            <routestep step="13" x="795.938" y="333.81638" z="230.98207"/>
+            <routestep step="14" x="780.7038" y="321.62262" z="230.98207"/>
+            <routestep step="15" x="770.2205" y="312.26782" z="233.4975"/>
+            <routestep step="16" x="763.1774" y="302.27353" z="233.4975"/>
+            <routestep step="17" x="757.0943" y="292.8112" z="233.75148"/>
+            <routestep step="18" x="754.4931" y="285.3647" z="233.75148" rest_time="100000"/>
+	</walker_template>	
+	<!-- Wave Top Center Assault -->
+    <walker_template route_id="wave_top_center_300540000" pool="1">
+            <routestep step="1" x="648.67865" y="403.47107" z="240.22342"/>
+            <routestep step="2" x="665.0639" y="384.04422" z="240.22342"/>
+            <routestep step="3" x="669.3199" y="378.87143" z="241.59521"/>
+            <routestep step="4" x="681.6683" y="363.86304" z="241.96452"/>
+            <routestep step="5" x="690.338" y="353.56296" z="244.52277"/>
+            <routestep step="6" x="700.0295" y="342.69302" z="247.28877"/>
+            <routestep step="7" x="700.07446" y="327.04535" z="249.30322"/>
+            <routestep step="8" x="699.8493" y="311.80063" z="249.30322"/>
+            <routestep step="9" x="705.50256" y="301.1305" z="249.29305"/>
+            <routestep step="10" x="712.9487" y="290.33423" z="249.28503"/>
+            <routestep step="11" x="710.83575" y="279.36826" z="249.27982"/>
+            <routestep step="12" x="715.8888" y="272.411" z="244.66693"/>
+            <routestep step="13" x="722.7221" y="264.2202" z="241.22148"/>
+            <routestep step="14" x="729.3769" y="260.56116" z="241.22153"/>
+            <routestep step="15" x="736.27545" y="266.21722" z="238.11314"/>
+            <routestep step="16" x="744.6468" y="272.84033" z="233.49748"/>
+            <routestep step="17" x="748.0245" y="283.14847" z="233.75148" rest_time="100000"/>
+	</walker_template>	
+	<!-- Wave Top Right Assault -->
+    <walker_template route_id="wave_top_right_300540000" pool="1">
+            <routestep step="1" x="712.9487" y="290.33423" z="249.28503"/>
+            <routestep step="2" x="710.83575" y="279.36826" z="249.27982" rest_time="30000"/>
+            <routestep step="3" x="715.8888" y="272.411" z="244.66693"/>
+            <routestep step="4" x="722.7221" y="264.2202" z="241.22148"/>
+            <routestep step="5" x="729.3769" y="260.56116" z="241.22153"/>
+            <routestep step="6" x="736.27545" y="266.21722" z="238.11314"/>
+            <routestep step="7" x="744.6468" y="272.84033" z="233.49748"/>
+            <routestep step="8" x="748.0245" y="283.14847" z="233.75148" rest_time="100000"/>
+	</walker_template>
+	<!-- Wave Top Left Assault -->
+    <walker_template route_id="wave_top_left_300540000" pool="1">
+            <routestep step="1" x="747.9913" y="324.179" z="249.28719"/>
+            <routestep step="2" x="741.1153" y="330.1315" z="249.29755" rest_time="30000"/>
+            <routestep step="3" x="731.65845" y="337.9004" z="249.30322"/>
+            <routestep step="4" x="720.26733" y="338.9837" z="249.30322"/>
+            <routestep step="5" x="710.1905" y="338.67728" z="248.97145"/>
+            <routestep step="6" x="702.60724" y="332.72327" z="248.92844"/>
+            <routestep step="7" x="699.58704" y="322.92188" z="249.30322"/>
+            <routestep step="8" x="700.1405" y="309.5744" z="249.30322"/>
+            <routestep step="9" x="706.58405" y="298.37454" z="249.293"/>
+            <routestep step="10" x="711.99414" y="294.0413" z="249.28781"/>
+            <routestep step="11" x="711.349" y="284.9732" z="249.28214"/>
+            <routestep step="12" x="711.3708" y="278.66418" z="248.70547"/>
+            <routestep step="13" x="715.2688" y="272.18707" z="244.66693"/>
+            <routestep step="14" x="718.9523" y="267.45123" z="243.51054"/>
+            <routestep step="15" x="724.06525" y="262.58566" z="241.2215"/>
+            <routestep step="16" x="731.4474" y="260.6002" z="241.22153"/>
+            <routestep step="17" x="737.6097" y="265.04843" z="237.95381"/>
+            <routestep step="18" x="742.09784" y="268.8476" z="234.5017"/>
+            <routestep step="19" x="749.0102" y="270.72665" z="233.49748"/>
+            <routestep step="20" x="759.6676" y="271.60068" z="233.49747"/>
+            <routestep step="21" x="765.6901" y="279.34308" z="233.49747"/>
+            <routestep step="22" x="765.21295" y="288.69455" z="233.49748"/>
+            <routestep step="23" x="760.56616" y="294.59314" z="233.49748"/>
+            <routestep step="24" x="752.6076" y="292.2784" z="233.75148"/>
+            <routestep step="25" x="748.0689" y="288.04947" z="233.88864" rest_time="100000"/>
+	</walker_template>	
+</npc_walker>

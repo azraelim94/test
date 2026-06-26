@@ -1,0 +1,706 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<item_templates>
+	<item_template id="169610951" name="[Титул] Легендарный мастер (1 д.)" level="1" cName="custom_item" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901583" activate_count="1">
+		<actions>
+			<titleadd titleid="304" minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="169610952" name="[Титул] Божество Айона (1 д.)" level="1" cName="custom_item" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901585" activate_count="1">
+		<actions>
+			<titleadd titleid="331" minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="169610953" name="[Титул] Безжалостный палач (1 д.)" level="1" cName="custom_item" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901587" activate_count="1">
+		<actions>
+			<titleadd titleid="334" minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="160009101" name="Прохладная газировка" level="60" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897981" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9721"/>
+		</actions>
+		<uselimits usedelay="30000" usedelayid="22"/>
+	</item_template>
+	<item_template id="160009102" name="Вкусная острая курочка" level="60" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="1500" race="PC_ALL" restrict="50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50" desc="1897983" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9722"/>
+		</actions>
+		<uselimits usedelay="5000" usedelayid="22"/>
+	</item_template>
+	<item_template id="160009103" name="Вкусная курочка на ужин" level="60" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897985" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9723"/>
+		</actions>
+		<uselimits usedelay="5000" usedelayid="22"/>
+	</item_template>
+	<item_template id="160009104" name="Вкусное мясо на пару с базиликом" level="70" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60" desc="1897987" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9724"/>
+		</actions>
+		<uselimits usedelay="5000" usedelayid="22"/>
+	</item_template>
+	<item_template id="160009105" name="Вкусный омлет с сыром" level="70" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="59379" race="PC_ALL" restrict="60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60" desc="1897989" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9725"/>
+		</actions>
+		<uselimits usedelay="5000" usedelayid="22"/>
+	</item_template>
+	<item_template id="160009106" name="Вкусный сладкий салат" level="60" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="1500" race="PC_ALL" restrict="50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50" desc="1897991" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9726"/>
+		</actions>
+		<uselimits usedelay="5000" usedelayid="22"/>
+	</item_template>
+	<item_template id="160009107" name="Вкусный салат на ужин" level="60" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897993" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9727"/>
+		</actions>
+		<uselimits usedelay="5000" usedelayid="22"/>
+	</item_template>
+	<item_template id="160009108" name="Вкусный омлет со сливами" level="70" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="59379" race="PC_ALL" restrict="60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60" desc="1897995" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9728"/>
+		</actions>
+		<uselimits usedelay="5000" usedelayid="22"/>
+	</item_template>
+	<item_template id="160009109" name="Вкусные вареные сливы" level="70" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="59379" race="PC_ALL" restrict="60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60" desc="1897997" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9729"/>
+		</actions>
+		<uselimits usedelay="5000" usedelayid="22"/>
+	</item_template>
+	<item_template id="160009110" name="Вкусное мясо с пепенто в масле" level="70" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="59379" race="PC_ALL" restrict="60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60" desc="1897999" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9730"/>
+		</actions>
+		<uselimits usedelay="5000" usedelayid="22"/>
+	</item_template>
+	<item_template id="160009111" name="Вкусный салат императора" level="60" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="12500" race="PC_ALL" restrict="50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50" desc="1898001" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9731"/>
+		</actions>
+		<uselimits usedelay="5000" usedelayid="22"/>
+	</item_template>
+	<item_template id="160009112" name="Вкусное мясо в кляре" level="70" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="59379" race="PC_ALL" restrict="60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60" desc="1898003" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9732"/>
+		</actions>
+		<uselimits usedelay="5000" usedelayid="22"/>
+	</item_template>
+
+	<item_template id="164009001" name="Усиленный свиток блока v. крит. удара" level="70" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="7331" race="PC_ALL" restrict="60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60" desc="1897959" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="7" skillid="9701"/>
+		</actions>
+		<uselimits usedelay="100" usedelayid="36"/>
+	</item_template>
+	<item_template id="164009002" name="Усиленный свиток блока ф. крит. удара" level="70" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="7331" race="PC_ALL" restrict="60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60" desc="1897961" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="7" skillid="9702"/>
+		</actions>
+		<uselimits usedelay="100" usedelayid="36"/>
+	</item_template>
+	<item_template id="164009003" name="Усиленный свиток блока м. крит. удара" level="70" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="7331" race="PC_ALL" restrict="60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60" desc="1897963" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="7" skillid="9703"/>
+		</actions>
+		<uselimits usedelay="100" usedelayid="31"/>
+	</item_template>
+	<item_template id="164009004" name="Усиленный свиток блока ф. крит. удара" level="70" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="7331" race="PC_ALL" restrict="60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60" desc="1897965" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="7" skillid="9704"/>
+		</actions>
+		<uselimits usedelay="100" usedelayid="31"/>
+	</item_template>
+	<item_template id="164009005" name="Усиленный свиток воды" level="50" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="4200" race="PC_ALL" restrict="50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50" desc="1897967" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="5" skillid="9705"/>
+		</actions>
+		<uselimits usedelay="100" usedelayid="31"/>
+	</item_template>
+	<item_template id="164009006" name="Усиленный свиток огня" level="50" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="4200" race="PC_ALL" restrict="50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50" desc="1897969" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="5" skillid="9706"/>
+		</actions>
+		<uselimits usedelay="100" usedelayid="31"/>
+	</item_template>
+	<item_template id="164009007" name="Усиленный свиток воздуха" level="50" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="4200" race="PC_ALL" restrict="50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50" desc="1897971" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="5" skillid="9707"/>
+		</actions>
+		<uselimits usedelay="100" usedelayid="31"/>
+	</item_template>
+	<item_template id="164009008" name="Усиленный свиток земли" level="50" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="4200" race="PC_ALL" restrict="50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50,50" desc="1897973" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="5" skillid="9708"/>
+		</actions>
+		<uselimits usedelay="100" usedelayid="31"/>
+	</item_template>
+	<item_template id="164009009" name="Усиленный свиток полной защиты от стихий" level="1" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="1" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897975" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9709"/>
+		</actions>
+		<uselimits usedelay="100" usedelayid="31"/>
+	</item_template>
+	<item_template id="164009010" name="Усиленный свиток поглощения урона" level="70" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="7331" race="PC_ALL" restrict="60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60" desc="1897977" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="7" skillid="9710"/>
+		</actions>
+		<uselimits usedelay="60000" usedelayid="32"/>
+	</item_template>
+	<item_template id="164009011" name="Усиленный свиток отмены магии" level="70" cName="custom_item" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="7331" race="PC_ALL" restrict="60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60,60" desc="1897979" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="7" skillid="9711"/>
+		</actions>
+		<uselimits usedelay="60000" usedelayid="32"/>
+	</item_template>
+<!-- Custom items Cataclysm -->
+	<item_template id="186000175" name="Медаль доблести катаклизма" level="65" cName="world_event_coin_easter_01" mask="12360" max_stack_count="1000000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1593759">
+		<inventory id="1"/>
+	</item_template>
+	<item_template id="186000190" name="Герб лорда балауров" level="65" cName="world_event_coin_octoberfest2012_ingredient" mask="12360" max_stack_count="1000000" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1599497">
+		<inventory id="1"/>
+	</item_template>
+	<item_template id="188053030" name="Мешок победителя Рунаториума" level="65" cName="wrap_idf5_fortress_winerbox" mask="12360" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1669359" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188053031" name="Мешок поражения Рунаториума" level="65" cName="wrap_idf5_fortress_loserbox" mask="12360" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1669361" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188052619" name="Pashid's Claw Bundle" level="65" cName="wrap_heroquest_tdboss_01a" mask="12352" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1650849" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188090000" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_0" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696787" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="20"/>
+	</item_template>
+	<item_template id="188090001" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_1" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696789" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="100"/>
+	</item_template>
+	<item_template id="188090002" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_2" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696791" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="200"/>
+	</item_template>
+	<item_template id="188090003" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_3" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696793" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="20"/>
+	</item_template>
+	<item_template id="188090004" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_4" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696795" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="100"/>
+	</item_template>
+	<item_template id="188090005" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_5" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696797" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="200"/>
+	</item_template>
+	<item_template id="188090006" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_6" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696799" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="30"/>
+	</item_template>
+	<item_template id="188090007" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_7" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696801" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="100"/>
+	</item_template>
+	<item_template id="188090008" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_8" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696803" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="500"/>
+	</item_template>
+	<item_template id="188090009" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_9" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696805" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="20"/>
+	</item_template>
+	<item_template id="188090010" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_10" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696807" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="100"/>
+	</item_template>
+	<item_template id="188090011" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_11" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696809" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="200"/>
+	</item_template>
+	<item_template id="188090012" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_12" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696811" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="30"/>
+	</item_template>
+	<item_template id="188090013" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_13" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696813" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="100"/>
+	</item_template>
+	<item_template id="188090014" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_14" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696815" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="500"/>
+	</item_template>
+	<item_template id="188090015" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_15" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696817" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="50"/>
+	</item_template>
+	<item_template id="188090016" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_16" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696819" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="100"/>
+	</item_template>
+	<item_template id="188090017" name="Мешок с расходниками" level="65" cName="wrap_reward_custom_17" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696821" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="200"/>
+	</item_template>
+	<item_template id="188090027" name="Стартовый мешок" level="65" cName="wrap_reward_custom_27" mask="12376" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699605" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="300" usedelayid="85"/>
+	</item_template>
+	<item_template id="188090028" name="Мешок со стигмой Глада" level="65" cName="wrap_reward_custom_28" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699607" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="150"/>
+	</item_template>
+	<item_template id="188090029" name="Мешок со стигмой Стража" level="65" cName="wrap_reward_custom_29" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699609" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="150"/>
+	</item_template>
+	<item_template id="188090030" name="Мешок со стигмой Сина" level="65" cName="wrap_reward_custom_30" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699611" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="150"/>
+	</item_template>
+	<item_template id="188090031" name="Мешок со стигмой Лука" level="65" cName="wrap_reward_custom_31" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699613" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="150"/>
+	</item_template>
+	<item_template id="188090032" name="Мешок со стигмой Хила" level="65" cName="wrap_reward_custom_32" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699615" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="150"/>
+	</item_template>
+	<item_template id="188090033" name="Мешок со стигмой Чанта" level="65" cName="wrap_reward_custom_33" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699617" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="150"/>
+	</item_template>
+	<item_template id="188090034" name="Мешок со стигмой Сорка" level="65" cName="wrap_reward_custom_34" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699619" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="150"/>
+	</item_template>
+	<item_template id="188090035" name="Мешок со стигмой Закла" level="65" cName="wrap_reward_custom_35" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699621" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="150"/>
+	</item_template>
+	<item_template id="188090036" name="Мешок со стигмой Снайпера" level="65" cName="wrap_reward_custom_36" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699623" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="150"/>
+	</item_template>
+	<item_template id="188090037" name="Мешок со стигмой Пилота" level="65" cName="wrap_reward_custom_37" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699625" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="150"/>
+	</item_template>
+	<item_template id="188090038" name="Мешок со стигмой Барда" level="65" cName="wrap_reward_custom_38" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699627" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="150"/>
+	</item_template>
+	<item_template id="185009000" name="Маленький ключ OW" level="1" cName="key_cataclysm_ow_01" mask="28762" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699631"/>
+	<item_template id="185009001" name="Средний ключ OW" level="1" cName="key_cataclysm_ow_02" mask="28762" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699633"/>
+	<item_template id="185009002" name="Большой ключ OW" level="1" cName="key_cataclysm_ow_03" mask="28762" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699635"/>
+	<item_template id="188090039" name="Мешок c топовыми композитами" level="65" cName="wrap_reward_custom_39" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699637" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="100"/>
+	</item_template>
+	<item_template id="188090040" name="Мешок с топовым идианом" level="65" cName="wrap_reward_custom_40" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699639" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="100"/>
+	</item_template>
+	<item_template id="188090041" name="Мешок с древними камнями" level="65" cName="wrap_reward_custom_41" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699641" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="100"/>
+	</item_template>
+
+	<item_template id="188090042" name="Мешок с временными крыльями" level="65" cName="wrap_reward_custom_42" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699875" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="100"/>
+	</item_template>
+	<item_template id="188090043" name="Мешок с временными шапками" level="65" cName="wrap_reward_custom_43" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699877" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="100"/>
+	</item_template>
+	<item_template id="188090044" name="Мешок вернувшиегося игрока" level="65" cName="wrap_reward_custom_44" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699879" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="100"/>
+	</item_template>
+	<item_template id="188090045" name="Мешок с эмоциями" level="65" cName="wrap_reward_custom_45" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699881" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="200"/>
+	</item_template>
+	<item_template id="188090046" name="Новый мешок 5" level="65" cName="wrap_reward_custom_46" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699883" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="100"/>
+	</item_template>
+	<item_template id="188090047" name="Новый мешок 6" level="65" cName="wrap_reward_custom_47" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699885" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="100"/>
+	</item_template>
+	<item_template id="188090048" name="Новый мешок 7" level="65" cName="wrap_reward_custom_48" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699887" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="100"/>
+	</item_template>
+	<item_template id="188090049" name="Новый мешок 8" level="65" cName="wrap_reward_custom_49" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699889" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="100"/>
+	</item_template>
+	<item_template id="188090050" name="Новый мешок 9" level="65" cName="wrap_reward_custom_50" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699891" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="100"/>
+	</item_template>
+	<item_template id="188090051" name="Эссенция бездны" level="65" cName="wrap_reward_custom_51" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699893" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<customreturn action_id="2"/>
+		</actions>
+		<!-- <uselimits usedelay="15000" usedelayid="56"/> -->
+	</item_template>
+	<item_template id="169610901" name="[Титул] Новичок Катаклизма (15 дн.)" level="1" cName="world_cash_add_title_301_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699901" activate_count="1">
+		<actions>
+			<titleadd titleid="301" minutes="4321"/>
+		</actions>
+	</item_template>
+	<item_template id="169610902" name="[Титул] Искусный боец (30 дн.)" level="1" cName="world_cash_add_title_302_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699903" activate_count="1">
+		<actions>
+			<titleadd titleid="302" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="169610903" name="[Титул] Герой кровавой арены (30 дн.)" level="1" cName="world_cash_add_title_303_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699905" activate_count="1">
+		<actions>
+			<titleadd titleid="303" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="2000"/>
+	</item_template>
+	<item_template id="169610904" name="[Титул] Темный владыка (30 дн.)" level="1" cName="world_cash_add_title_304_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699907" activate_count="1">
+		<actions>
+			<titleadd titleid="304" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="169610905" name="[Титул] Вернувшийся даэв (7 дн.)" level="1" cName="world_cash_add_title_305_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699909" activate_count="1">
+		<actions>
+			<titleadd titleid="305" minutes="10081"/>
+		</actions>
+	</item_template>
+	<item_template id="188090052" name="Нашивка бандита" level="65" cName="wrap_reward_custom_52" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699911" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<customeventreturn event_id="4000"/>
+			<customeventreturn event_id="4001"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="100"/>
+	</item_template>
+	<item_template id="188090053" name="Метка изгоя" level="65" cName="wrap_reward_custom_53" mask="12414" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699913" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<customeventreturn event_id="4000"/>
+			<customeventreturn event_id="4001"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="200"/>
+	</item_template>
+	<item_template id="188109971" name="[Обитель] Символ стихии воды" level="1" cName="cataclysm_crystal_water" mask="12414" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700549" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<assemble item="185009980"/>
+		</actions>
+		<uselimits usedelay="1000" usedelayid="80"/>
+	</item_template>
+	<item_template id="188109972" name="[Обитель] Символ стихии ветра" level="1" cName="cataclysm_crystal_wind" mask="12414" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700551" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<assemble item="185009980"/>
+		</actions>
+		<uselimits usedelay="1000" usedelayid="80"/>
+	</item_template>
+	<item_template id="188109973" name="[Обитель] Символ стихии огня" level="1" cName="cataclysm_crystal_fire" mask="12414" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700553" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<assemble item="185009980"/>
+		</actions>
+		<uselimits usedelay="1000" usedelayid="80"/>
+	</item_template>
+	<item_template id="188109974" name="[Обитель] Символ стихии земли" level="1" cName="cataclysm_crystal_earth" mask="12414" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700555" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<assemble item="185009980"/>
+		</actions>
+		<uselimits usedelay="1000" usedelayid="80"/>
+	</item_template>
+	<item_template id="188109975" name="[Обитель] Символ стихии тайфуна" level="1" cName="cataclysm_crystal_waterwind" mask="12414" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700557" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<assemble item="185009980"/>
+		</actions>
+		<uselimits usedelay="1000" usedelayid="80"/>
+	</item_template>
+	<item_template id="188109976" name="[Обитель] Символ стихии магмы" level="1" cName="cataclysm_crystal_fireearth" mask="12414" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700559" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<assemble item="185009980"/>
+		</actions>
+		<uselimits usedelay="1000" usedelayid="80"/>
+	</item_template>
+	<item_template id="185009980" name="Ключ от стихийного сундука" level="1" cName="cataclysm_crystal_all" mask="20553" max_stack_count="1" item_group="KEY" drop="true" item_type="NORMAL" quality="COMMON" price="1" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700561"/>
+	<item_template id="169610906" name="[Титул] FFA" level="1" cName="world_cash_add_title_306_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700815" activate_count="1">
+		<actions>
+			<titleadd titleid="306" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610907" name="[Титул] RVR" level="1" cName="world_cash_add_title_307_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700817" activate_count="1">
+		<actions>
+			<titleadd titleid="307" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610908" name="[Титул] SOLO" level="1" cName="world_cash_add_title_308_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700819" activate_count="1">
+		<actions>
+			<titleadd titleid="308" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610909" name="[Титул] GROUP" level="1" cName="world_cash_add_title_309_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700821" activate_count="1">
+		<actions>
+			<titleadd titleid="309" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610910" name="[Титул] ALLIANCE" level="1" cName="world_cash_add_title_310_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700823" activate_count="1">
+		<actions>
+			<titleadd titleid="310" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610911" name="[Титул] BLOODY" level="1" cName="world_cash_add_title_311_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700825" activate_count="1">
+		<actions>
+			<titleadd titleid="311" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610912" name="[Титул] MIX" level="1" cName="world_cash_add_title_312_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700827" activate_count="1">
+		<actions>
+			<titleadd titleid="312" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610913" name="[Титул] BASTION" level="1" cName="world_cash_add_title_313_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700829" activate_count="1">
+		<actions>
+			<titleadd titleid="313" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610914" name="[Титул] WeRn" level="1" cName="world_cash_add_title_314_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700831" activate_count="1">
+		<actions>
+			<titleadd titleid="314" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610915" name="[Титул] Ridzaki" level="1" cName="world_cash_add_title_315_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700833" activate_count="1">
+		<actions>
+			<titleadd titleid="315" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610916" name="[Титул] Stevie" level="1" cName="world_cash_add_title_316_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700835" activate_count="1">
+		<actions>
+			<titleadd titleid="316" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610917" name="[Титул] Interlude" level="1" cName="world_cash_add_title_317_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700837" activate_count="1">
+		<actions>
+			<titleadd titleid="317" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610918" name="[Титул] Турнир Глад" level="1" cName="world_cash_add_title_318_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700839" activate_count="1">
+		<actions>
+			<titleadd titleid="318" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610919" name="[Титул] Турнир Темплар" level="1" cName="world_cash_add_title_319_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700841" activate_count="1">
+		<actions>
+			<titleadd titleid="319" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610920" name="[Титул] Турнир Лук" level="1" cName="world_cash_add_title_320_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700843" activate_count="1">
+		<actions>
+			<titleadd titleid="320" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610921" name="[Титул] Турнир Син" level="1" cName="world_cash_add_title_321_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700845" activate_count="1">
+		<actions>
+			<titleadd titleid="321" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610922" name="[Титул] Турнир Хил" level="1" cName="world_cash_add_title_322_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700847" activate_count="1">
+		<actions>
+			<titleadd titleid="322" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610923" name="[Титул] Турнир Чант" level="1" cName="world_cash_add_title_322_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700849" activate_count="1">
+		<actions>
+			<titleadd titleid="323" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610924" name="[Титул] Турнир Сорк" level="1" cName="world_cash_add_title_323_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700851" activate_count="1">
+		<actions>
+			<titleadd titleid="324" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610925" name="[Титул] Турнир Закл" level="1" cName="world_cash_add_title_324_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700853" activate_count="1">
+		<actions>
+			<titleadd titleid="325" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610926" name="[Титул] Турнир Ганнер" level="1" cName="world_cash_add_title_325_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700855" activate_count="1">
+		<actions>
+			<titleadd titleid="326" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610927" name="[Титул] Турнир Пилот" level="1" cName="world_cash_add_title_326_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700857" activate_count="1">
+		<actions>
+			<titleadd titleid="327" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610928" name="[Титул] Турнир Бард" level="1" cName="world_cash_add_title_327_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700859" activate_count="1">
+		<actions>
+			<titleadd titleid="328" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169615929" name="[Титул] test" level="1" cName="world_cash_add_title_429_30" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1700861" activate_count="1">
+		<actions>
+			<titleadd titleid="429" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="5000"/>
+	</item_template>
+	<item_template id="169610929" name="[Титул] Победитель Айона" level="1" cName="custom_item" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898293" activate_count="1">
+		<actions>
+			<titleadd titleid="329" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="169610930" name="[Титул] Герой Айона" level="1" cName="custom_item" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898295" activate_count="1">
+		<actions>
+			<titleadd titleid="330" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="2000"/>
+	</item_template>
+	<item_template id="169610931" name="[Титул] Божество Айона" level="1" cName="custom_item" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898297" activate_count="1">
+		<actions>
+			<titleadd titleid="331" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="169610932" name="[Титул] Палач" level="1" cName="custom_item" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898299" activate_count="1">
+		<actions>
+			<titleadd titleid="332" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="169610933" name="[Титул] Жестокий палач" level="1" cName="custom_item" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898301" activate_count="1">
+		<actions>
+			<titleadd titleid="333" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="2000"/>
+	</item_template>
+	<item_template id="169610934" name="[Титул] Безжалостный палач" level="1" cName="custom_item" mask="4168" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898303" activate_count="1">
+		<actions>
+			<titleadd titleid="334" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+</item_templates>

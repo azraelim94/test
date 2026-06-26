@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<xs:schema version="1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:include schemaLocation="../global_types.xsd"/>
+	<xs:include schemaLocation="../spawns/spawns.xsd"/>
+	<xs:include schemaLocation="../npc_templates/npc_templates.xsd"/>
+	<xs:include schemaLocation="../npc_drop/npc_drop.xsd"/>
+	<xs:include schemaLocation="../npc_skills/npc_skills.xsd"/>
+	<xs:element name="custom_events">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="custom_event" type="CustomEvent" minOccurs="0" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:complexType name="CustomEvent">
+		<xs:sequence>
+			<xs:element name="restrictions" type="Restrictions" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="cooldown_settings" type="CooldownSettings" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="descriptions" type="Descriptions" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="color_announces" type="ColorAnnounces" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="registrators" type="Registrators" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="schedule_group" type="ScheduleGroup" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="registration_properties" type="RegistrationProperties" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="entry_points" type="EntryPoints" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="spawns" type="SpawnMap" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="npc_templates" type="npcTemplates" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="npc_drops" type="NpcDropData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element ref="npc_skill_templates" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="event_id" type="xs:int"/>
+		<xs:attribute name="world_id" type="xs:int"/>
+		<!-- Event type -->
+		<xs:attribute name="instance_type" type="xs:string"/>
+		<xs:attribute name="permanent_instance" type="xs:boolean"/>
+		<xs:attribute name="is_enabled" type="xs:boolean"/>
+		<xs:attribute name="run_at_startup" type="xs:boolean"/>
+		<!-- Перенести в event_settings -->
+		<xs:attribute name="allowed_classes" type="xs:string"/>
+		<xs:attribute name="hide_info" type="xs:boolean"/>
+		<xs:attribute name="elyos_morph_id" type="xs:int"/>
+		<xs:attribute name="asmos_morph_id" type="xs:int"/>
+	</xs:complexType>
+	
+	<xs:complexType name="Restrictions">
+		<xs:attribute name="public_chat" type="xs:boolean" default="false"/>
+		<xs:attribute name="private_chat" type="xs:boolean" default="false"/>
+		<xs:attribute name="group_chat" type="xs:boolean" default="false"/>
+		<xs:attribute name="legion_chat" type="xs:boolean" default="false"/>
+		<xs:attribute name="windstream" type="xs:boolean" default="false"/>
+		<xs:attribute name="show_brand" type="xs:boolean" default="false"/>
+		<xs:attribute name="leave_group" type="xs:boolean" default="false"/>
+		<xs:attribute name="leave_alliance" type="xs:boolean" default="false"/>
+		<xs:attribute name="leave_league" type="xs:boolean" default="false"/>
+		<xs:attribute name="invite_group" type="xs:boolean" default="false"/>
+		<xs:attribute name="invite_alliance" type="xs:boolean" default="false"/>
+		<xs:attribute name="invite_league" type="xs:boolean" default="false"/>
+		<xs:attribute name="fly" type="xs:boolean" default="false"/>
+		<xs:attribute name="ride" type="xs:boolean" default="false"/>
+		<xs:attribute name="glide" type="xs:boolean" default="false"/>
+		<xs:attribute name="private_store" type="xs:boolean" default="false"/>
+		<xs:attribute name="trade" type="xs:boolean" default="false"/>
+		<xs:attribute name="goodstones" type="xs:boolean" default="false"/>
+	</xs:complexType>
+	
+	<xs:complexType name="CooldownSettings">
+		<xs:attribute name="time" type="xs:int" default="0"/>
+		<xs:attribute name="count" type="xs:int" default="999"/>
+		<xs:attribute name="premium_count" type="xs:int" default="999"/>
+		<xs:attribute name="type" type="xs:string" default="PLAYER"/>
+	</xs:complexType>
+	
+	<xs:complexType name="Descriptions">
+		<xs:sequence>
+			<xs:element name="description" type="Description" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="Description">
+		<xs:attribute name="language" type="xs:string"/>
+		<xs:attribute name="name" type="xs:string"/>
+		<xs:attribute name="announce" type="xs:string"/>
+		<xs:attribute name="dialog" type="xs:string"/>
+	</xs:complexType>
+	
+	<xs:complexType name="ColorAnnounces">
+		<xs:sequence>
+			<xs:element name="color_announce" type="ColorAnnounce" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="ColorAnnounce">
+		<xs:attribute name="language" type="xs:string"/>
+		<xs:attribute name="time" type="xs:long"/>
+		<xs:attribute name="color" type="xs:string"/>
+		<xs:attribute name="text" type="xs:string"/>
+	</xs:complexType>
+	
+	<xs:complexType name="Registrators">
+		<xs:sequence>
+			<xs:element name="registrator_spawn" type="RegistratorSpawn" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="RegistratorSpawn">
+		<xs:attribute name="is_enabled" type="xs:boolean"/>
+		<xs:attribute name="world_id" type="xs:int"/>
+		<xs:attribute name="event_id" type="xs:int"/>
+		<xs:attribute name="npc_id" type="xs:int"/>
+		<xs:attribute name="x" type="xs:float"/>
+		<xs:attribute name="y" type="xs:float"/>
+		<xs:attribute name="z" type="xs:float"/>
+		<xs:attribute name="h" type="xs:int"/>
+	</xs:complexType>
+	<xs:complexType name="ScheduleGroup">
+		<xs:sequence>
+			<xs:element name="schedule" type="Schedule" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="Schedule">
+		<xs:attribute name="start" type="xs:string"/>
+		<xs:attribute name="duration" type="xs:int"/>
+		<xs:attribute name="schedule_type" type="xs:string"/>
+	</xs:complexType>
+	<xs:complexType name="RegistrationProperties">
+		<xs:attribute name="entry_type" type="xs:string"/>
+		<xs:attribute name="teleport_type" type="xs:string"/>
+		<xs:attribute name="players_required" type="xs:int"/>
+		<xs:attribute name="player_team_size" type="xs:int"/>
+		<xs:attribute name="teams_required" type="xs:int"/>
+		<xs:attribute name="max_players_required" type="xs:boolean"/>
+		<xs:attribute name="remove_group" type="xs:boolean"/>
+		<xs:attribute name="start_delay" type="xs:int"/>
+		<xs:attribute name="spawn_personal_registrator" type="xs:boolean"/>
+		<xs:attribute name="spawn_common_registrator" type="xs:boolean"/>
+		<xs:attribute name="toll_price" type="xs:int"/>
+		<xs:attribute name="close_other_events" type="xs:boolean"/>
+		<xs:attribute name="asmo_players_size" type="xs:int"/>
+		<xs:attribute name="ely_players_size" type="xs:int"/>
+		<xs:attribute name="race_balance_value" type="xs:int"/>
+		<xs:attribute name="is_noob_event" type="xs:boolean"/>
+		<xs:attribute name="no_noob_player" type="xs:boolean"/>
+		<xs:attribute name="no_same_classes" type="xs:boolean"/>
+		<xs:attribute name="no_same_classes_custom" type="xs:boolean"/>
+		<xs:attribute name="required_item_id" type="xs:int"/>
+		<xs:attribute name="min_level" type="xs:int"/>
+		<xs:attribute name="max_level" type="xs:int"/>
+		<xs:attribute name="unique_classes" type="xs:string"/>
+	</xs:complexType>
+	<xs:complexType name="EntryPoints">
+		<xs:sequence>
+			<xs:element name="point" type="Point" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="Point">
+		<xs:attribute name="x" type="xs:float"/>
+		<xs:attribute name="y" type="xs:float"/>
+		<xs:attribute name="z" type="xs:float"/>
+		<xs:attribute name="h" type="xs:byte"/>
+	</xs:complexType>
+</xs:schema>

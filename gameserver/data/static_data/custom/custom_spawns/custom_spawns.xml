@@ -1,0 +1,994 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custom_spawns xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="custom_spawns.xsd">
+	<!-- Спавны элийцев - Элиан  -->
+	<custom_spawn id="1" name="Elyos NPC" is_enabled="true"> 
+		<spawn_map map_id="110010000">
+        <spawn npc_id="203806" respawn_time="295">
+            <spot x="1397.1033" y="1388.2784" z="572.99274" h="38"/>
+        </spawn>
+		<spawn npc_id="739904" respawn_time="295">
+            <spot x="1483.9141" y="1511.5732" z="566.0407" h="119"/>
+        </spawn>
+        <spawn npc_id="299211" respawn_time="295">
+            <spot x="1492.4142" y="1526.1621" z="565.9686" h="114"/>
+            <spot x="1612.4219" y="1461.8824" z="573.4022" h="48"/>
+            <spot x="1516.9512" y="1425.9594" z="573.063" h="23"/>
+            <spot x="1556.6558" y="1597.4906" z="573.06354" h="83"/>
+        </spawn>
+        <spawn npc_id="299212" respawn_time="295">
+            <spot x="1495.4325" y="1532.9569" z="565.9631" h="111"/>
+            <spot x="1613.8561" y="1463.8181" z="573.4022" h="47"/>
+            <spot x="1519.0762" y="1425.2609" z="573.063" h="23"/>
+            <spot x="1553.4009" y="1598.8263" z="573.06354" h="83"/>
+        </spawn>
+        <spawn npc_id="203711" respawn_time="295">
+            <spot x="1491.9154" y="1496.8422" z="565.9697" h="5"/>
+            <spot x="1604.7758" y="1501.9182" z="573.62933" h="14"/>
+        </spawn>
+        <spawn npc_id="798424" respawn_time="295">
+            <spot x="1495.1853" y="1490.0433" z="565.9633" h="10"/>
+            <spot x="1623.7542" y="1511.6505" z="573.6294" h="59"/>
+        </spawn>
+        <spawn npc_id="299101" respawn_time="295">
+            <spot x="1614.2175" y="1559.0338" z="573.3915" h="70"/>
+        </spawn>
+        <spawn npc_id="299102" respawn_time="295">
+            <spot x="1612.9724" y="1561.2177" z="573.3915" h="71"/>
+        </spawn>
+        <spawn npc_id="299201" respawn_time="295">
+            <spot x="1607.5629" y="1562.2146" z="573.3915" h="98"/>
+        </spawn>
+        <spawn npc_id="804188" respawn_time="295">
+            <spot x="1620.3335" y="1521.6274" z="573.62933" h="60"/>
+        </spawn>
+        <spawn npc_id="299202" respawn_time="295">
+            <spot x="1620.4486" y="1501.269" z="573.62933" h="62"/>
+        </spawn>
+        <spawn npc_id="805081" respawn_time="295">
+            <spot x="1620.8301" y="1493.6108" z="573.34674" h="60"/>
+        </spawn>
+        <spawn npc_id="205826" respawn_time="295">
+            <spot x="1551.0828" y="1423.264" z="573.051" h="31"/>
+            <spot x="1526.5566" y="1599.3663" z="573.07904" h="94"/>
+        </spawn>
+        <spawn npc_id="831031" respawn_time="295">
+            <spot x="1485.241" y="1522.3511" z="566.0128" h="109"/>
+        </spawn>
+        <spawn npc_id="203750" respawn_time="295">
+            <spot x="1485.1891" y="1500.9279" z="566.01385" h="32"/>
+            <spot x="1540.1592" y="1427.6566" z="572.99927" h="29"/>
+            <spot x="1367.1007" y="1372.7537" z="573.4171" h="9"/>
+        </spawn>
+        <spawn npc_id="804144" respawn_time="295">
+            <spot x="1620.8566" y="1529.5979" z="573.34674" h="57"/>
+        </spawn>
+        <spawn npc_id="299214" respawn_time="295">
+            <spot x="1605.1991" y="1520.7012" z="573.62933" h="106"/>
+            <spot x="1561.4237" y="1427.2793" z="573.03107" h="31"/>
+            <spot x="1426.1039" y="1401.5989" z="573.4714" h="54"/>
+        </spawn>
+        <spawn npc_id="798439" respawn_time="295">
+            <spot x="1566.1556" y="1427.3536" z="573.03015" h="39"/>
+        </spawn>
+        <spawn npc_id="203751" respawn_time="295">
+            <spot x="1536.2632" y="1427.6283" z="572.99945" h="31"/>
+            <spot x="1350.4938" y="1409.2235" z="573.4121" h="8"/>
+        </spawn>
+        <spawn npc_id="700012" respawn_time="295">
+            <spot x="1523.1904" y="1527.5721" z="565.92596" h="99"/>
+            <spot x="1523.23" y="1495.5397" z="565.9259" h="20"/>
+        </spawn>
+        <spawn npc_id="299117" respawn_time="295">
+            <spot x="1423.2869" y="1394.962" z="573.4712" h="37"/>
+        </spawn>
+        <spawn npc_id="299103" respawn_time="295">
+            <spot x="1547.9365" y="1542.9542" z="565.9945" h="80"/>
+        </spawn>
+        <spawn npc_id="203878" respawn_time="295">
+            <spot x="1315.4769" y="1405.4619" z="575.2701" h="113"/>
+        </spawn>
+        <spawn npc_id="203880" respawn_time="295">
+            <spot x="1320.9109" y="1409.8978" z="575.2701" h="101"/>
+        </spawn>
+        <spawn npc_id="203731" respawn_time="295">
+            <spot x="1407.6663" y="1433.6548" z="573.4828" h="82"/>
+        </spawn>
+        <spawn npc_id="299111" respawn_time="295">
+            <spot x="1392.3842" y="1437.0443" z="573.38635" h="100"/>
+        </spawn>
+        <spawn npc_id="299112" respawn_time="295">
+            <spot x="1397.0925" y="1439.3364" z="573.38635" h="96"/>
+        </spawn>
+        <spawn npc_id="299113" respawn_time="295">
+            <spot x="1390.02" y="1430.8158" z="573.46875" h="7"/>
+        </spawn>
+        <spawn npc_id="299218" respawn_time="295">
+            <spot x="1438.4731" y="1684.3639" z="573.70636" h="90"/>
+        </spawn>
+        <spawn npc_id="299217" respawn_time="295">
+            <spot x="1451.5625" y="1675.9718" z="573.6464" h="80"/>
+        </spawn>
+        <spawn npc_id="299114" respawn_time="295">
+            <spot x="1463.2893" y="1666.0691" z="573.70636" h="69"/>
+        </spawn>
+        <spawn npc_id="299115" respawn_time="295">
+            <spot x="1427.0358" y="1613.4135" z="573.70636" h="33"/>
+        </spawn>
+        <spawn npc_id="299215" respawn_time="295">
+            <spot x="1412.9332" y="1627.1273" z="573.6578" h="15"/>
+        </spawn>
+        <spawn npc_id="299216" respawn_time="295">
+            <spot x="1397.1473" y="1643.7748" z="573.97705" h="6"/>
+        </spawn>
+        <spawn npc_id="299116" respawn_time="295">
+            <spot x="1436.9088" y="1644.8054" z="573.19714" h="105"/>
+        </spawn>
+		</spawn_map>
+		<npc_templates>	
+	<npc_template npc_id="203806" level="65" name="" name_id="351298" height="2" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="10" adelay="2000" hpgauge="3">
+		<stats maxHp="9426" maxXp="4015" main_hand_attack="375" main_hand_accuracy="1739" pdef="880" mresist="1114" power="300" evasion="1680" accuracy="920" phys_crit_resist="90">
+			<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+		</stats>
+		<equipment>
+			<item>113100277</item>
+			<item>110100339</item>
+			<item>112100260</item>
+			<item>111100286</item>
+			<item>114100295</item>
+		</equipment>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="5" is_dialog="true" func_dialogs="5 6 7 50" can_talk_invisible="false"/>
+	</npc_template>
+			<npc_template npc_id="831031" level="65" name="" name_id="462509" height="1.8" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="world_blesser" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="18756" maxXp="5501" main_hand_attack="593" main_hand_accuracy="2391" pdef="1180" mresist="1456" power="460" evasion="2310" accuracy="1400" phys_crit_resist="124">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110901788</item>
+					<item>187099109</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299117" level="65" name="" name_id="466917" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900645</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299101" level="65" name="" name_id="466901" height="2" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="18756" maxXp="5511" main_hand_attack="593" main_hand_accuracy="2391" pdef="1180" mresist="1456" power="460" evasion="2310" accuracy="1400" phys_crit_resist="124">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>101709100</item>
+					<item>110309101</item>
+					<item>113309101</item>
+					<item>111309101</item>
+					<item>112309101</item>
+					<item>114309101</item>
+					<item>125009201</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="78" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299102" level="65" name="" name_id="466902" height="2" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="18756" maxXp="5511" main_hand_attack="593" main_hand_accuracy="2391" pdef="1180" mresist="1456" power="460" evasion="2310" accuracy="1400" phys_crit_resist="124">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110609101</item>
+					<item>113609101</item>
+					<item>112609101</item>
+					<item>111609101</item>
+					<item>114609101</item>
+					<item>100909100</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="78" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299201" level="65" name="" name_id="466906" height="2" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="18756" maxXp="5511" main_hand_attack="593" main_hand_accuracy="2391" pdef="1180" mresist="1456" power="460" evasion="2310" accuracy="1400" phys_crit_resist="124">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>125009206</item>
+					<item>110109102</item>
+					<item>112109102</item>
+					<item>113109102</item>
+					<item>111109102</item>
+					<item>114109102</item>
+					<item>100609100</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="78" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="804188" level="65" name="" name_id="464892" height="2.2" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3" item_upgrade="1">
+				<stats maxHp="26116" maxXp="117" main_hand_attack="763" main_hand_accuracy="2826" pdef="1380" mresist="1684" power="605" evasion="2730" accuracy="1770" phys_crit_resist="146">
+					<speeds walk="1.3" group_walk="1.3" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900673</item>
+				</equipment>
+				<bound_radius front="0.275" side="0.385" upper="2.2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="109" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="798424" level="65" name="" name_id="351514" height="2" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="11878" maxXp="4514" main_hand_attack="443" main_hand_accuracy="1956" pdef="980" mresist="1228" power="335" evasion="1890" accuracy="1070" phys_crit_resist="101">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900952</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="66 67" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299211" level="65" name="" name_id="466921" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900763</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299212" level="65" name="" name_id="466922" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900764</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299214" level="65" name="" name_id="466924" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900762</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299111" level="65" name="" name_id="466911" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110999229</item>
+					<item>113099229</item>
+					<item>112099229</item>
+					<item>111099229</item>
+					<item>114099229</item>
+					<item>101303108</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299112" level="65" name="" name_id="466912" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>101703109</item>
+					<item>110999247</item>
+					<item>112099247</item>
+					<item>111099247</item>
+					<item>114099247</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="804144" level="65" name="" name_id="356961" height="2.2" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GAB1_01_POINT_01" type="ABYSS_GUARD" ai="aggressive" srange="10" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="134" maxXp="113" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900638</item>
+				</equipment>
+				<bound_radius front="0.275" side="0.385" upper="2.2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="94 95" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="203731" level="65" name="" name_id="351257" height="2.4" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="10" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="9426" maxXp="4015" main_hand_attack="375" main_hand_accuracy="1739" pdef="880" mresist="1114" power="300" evasion="1680" accuracy="920" phys_crit_resist="90">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900399</item>
+				</equipment>
+				<bound_radius front="0.3" side="0.42" upper="2.4"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="43" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="203750" level="65" name="" name_id="351242" height="2" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="10" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="1392" maxXp="1015" main_hand_attack="75" main_hand_accuracy="434" pdef="280" mresist="430" power="60" evasion="420" accuracy="230" phys_crit_resist="23">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900216</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="26" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="203751" level="65" name="" name_id="351300" height="2" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="10" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="9426" maxXp="4015" main_hand_attack="375" main_hand_accuracy="1739" pdef="880" mresist="1114" power="300" evasion="1680" accuracy="920" phys_crit_resist="90">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900216</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="53" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="203878" level="65" name="" name_id="351260" height="2" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="10" adelay="2000" hpgauge="3">
+				<stats maxHp="9426" maxXp="4015" main_hand_attack="375" main_hand_accuracy="1739" pdef="880" mresist="1114" power="300" evasion="1680" accuracy="920" phys_crit_resist="90">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900508</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="62" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="203880" level="65" name="" name_id="351243" height="2" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="10" adelay="2000" hpgauge="3">
+				<stats maxHp="9426" maxXp="4015" main_hand_attack="375" main_hand_accuracy="1739" pdef="880" mresist="1114" power="300" evasion="1680" accuracy="920" phys_crit_resist="90">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900508</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="61" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="798439" level="65" name="" name_id="352669" height="2" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="14614" maxXp="5014" main_hand_attack="515" main_hand_accuracy="2174" pdef="1080" mresist="1342" power="420" evasion="2100" accuracy="1230" phys_crit_resist="113">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900413</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="71 72" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299202" level="65" name="" name_id="466907" height="2" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="18756" maxXp="5511" main_hand_attack="593" main_hand_accuracy="2391" pdef="1180" mresist="1456" power="460" evasion="2310" accuracy="1400" phys_crit_resist="124">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900231</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="78" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299113" level="65" name="" name_id="466913" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900710</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="203711" level="65" name="" name_id="351215" height="2" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="10" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="9426" maxXp="4015" main_hand_attack="375" main_hand_accuracy="1739" pdef="880" mresist="1114" power="300" evasion="1680" accuracy="920" phys_crit_resist="90">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900558</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="4 125" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299114" level="65" name="" name_id="466914" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>101709310</item>
+					<item>110309301</item>
+					<item>113309301</item>
+					<item>112309301</item>
+					<item>111309301</item>
+					<item>114309301</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299217" level="65" name="" name_id="466927" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110609301</item>
+					<item>113609301</item>
+					<item>112609301</item>
+					<item>111609301</item>
+					<item>114609301</item>
+					<item>101309310</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299218" level="65" name="" name_id="466928" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>102009300</item>
+					<item>110109302</item>
+					<item>113109302</item>
+					<item>112109302</item>
+					<item>111109302</item>
+					<item>114109302</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299115" level="65" name="" name_id="466915" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>101303204</item>
+					<item>110901764</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299116" level="65" name="" name_id="466916" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110901685</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299215" level="65" name="" name_id="466925" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110999428</item>
+					<item>113099428</item>
+					<item>112099428</item>
+					<item>111099428</item>
+					<item>114099428</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299216" level="65" name="" name_id="466926" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110901691</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="205826" level="65" name="" name_id="355451" height="1.8" title_id="466595" group_drop="GURURUPRIEST" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="23691" maxXp="6011" main_hand_attack="675" main_hand_accuracy="2608" pdef="1280" mresist="1570" power="560" evasion="2520" accuracy="1580" phys_crit_resist="135">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2 3" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="805081" level="65" name="" name_id="357972" height="1.89" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="ELITE" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2300" arate="1000" hpgauge="11">
+				<stats maxHp="334868" maxXp="106" main_hand_attack="1144" main_hand_accuracy="2757" pdef="1380" mresist="1824" power="605" evasion="2935" accuracy="1770" phys_crit_resist="190">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900399</item>
+				</equipment>
+				<bound_radius front="0.2625" side="0.3675" upper="1.89"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="42" can_talk_invisible="false"/>
+			</npc_template>
+		</npc_templates>
+	</custom_spawn>
+	<!-- Спавны асмодиан - Фернон  -->
+	<custom_spawn id="2" name="Asmo NPC" is_enabled="true"> 
+		<spawn_map map_id="120010000">
+        <spawn npc_id="204115" respawn_time="295">
+            <spot x="1139.0167" y="1375.7236" z="210.0197" h="0"/>
+        </spawn>
+        <spawn npc_id="739905" respawn_time="295">
+            <spot x="1275.848" y="1302.4656" z="204.42003" h="29"/>
+        </spawn>
+        <spawn npc_id="831029" respawn_time="295">
+            <spot x="1245.9517" y="1312.2058" z="204.41998" h="9"/>
+        </spawn>
+        <spawn npc_id="204061" respawn_time="295">
+            <spot x="1280.28" y="1302.6566" z="204.42003" h="30"/>
+            <spot x="1415.0255" y="1417.2153" z="208.08516" h="28"/>
+            <spot x="1305.2374" y="1520.7955" z="209.81087" h="113"/>
+        </spawn>
+        <spawn npc_id="798425" respawn_time="295">
+            <spot x="1271.3667" y="1302.6683" z="204.41998" h="29"/>
+            <spot x="1402.373" y="1438.6136" z="208.10017" h="90"/>
+        </spawn>
+        <spawn npc_id="299211" respawn_time="295">
+            <spot x="1289.7234" y="1305.1671" z="204.42003" h="44"/>
+            <spot x="1382.9532" y="1415.8767" z="208.5774" h="90"/>
+            <spot x="1334.7844" y="1501.7942" z="209.80017" h="23"/>
+        </spawn>
+        <spawn npc_id="299213" respawn_time="295">
+            <spot x="1261.6373" y="1305.351" z="204.41998" h="19"/>
+            <spot x="1358.0815" y="1415.91" z="208.57886" h="91"/>
+            <spot x="1330.1027" y="1503.4773" z="209.80017" h="23"/>
+        </spawn>
+        <spawn npc_id="700012" respawn_time="295"/>
+        <spawn npc_id="700013" respawn_time="295"/>
+        <spawn npc_id="700023" respawn_time="295"/>
+        <spawn npc_id="700062" respawn_time="295">
+            <spot x="1249.9156" y="1303.638" z="204.41998" h="17"/>
+            <spot x="1302.3539" y="1303.4142" z="204.42003" h="43"/>
+        </spawn>
+        <spawn npc_id="299103" respawn_time="295">
+            <spot x="1246.468" y="1342.5961" z="204.41998" h="119"/>
+        </spawn>
+        <spawn npc_id="204072" respawn_time="295">
+            <spot x="1305.6238" y="1311.8182" z="204.42003" h="57"/>
+            <spot x="1332.4827" y="1495.4043" z="209.80017" h="84"/>
+        </spawn>
+        <spawn npc_id="204074" respawn_time="295">
+            <spot x="1327.9419" y="1497.3805" z="209.80017" h="84"/>
+        </spawn>
+        <spawn npc_id="205848" respawn_time="295">
+            <spot x="1361.1232" y="1386.3354" z="208.61125" h="31"/>
+        </spawn>
+        <spawn npc_id="299212" respawn_time="295"/>
+        <spawn npc_id="204185" respawn_time="295">
+            <spot x="1413.745" y="1438.5836" z="208.10017" h="90"/>
+        </spawn>
+        <spawn npc_id="804198" respawn_time="295">
+            <spot x="1392.794" y="1426.012" z="208.08516" h="118"/>
+        </spawn>
+        <spawn npc_id="299202" respawn_time="295">
+            <spot x="1393.1124" y="1419.8813" z="208.08516" h="0"/>
+        </spawn>
+        <spawn npc_id="804144" respawn_time="295">
+            <spot x="1424.2722" y="1424.0092" z="208.08516" h="61"/>
+        </spawn>
+        <spawn npc_id="299214" respawn_time="295">
+            <spot x="1383.3981" y="1385.8586" z="208.64388" h="29"/>
+            <spot x="1396.1584" y="1377.3077" z="208.08516" h="119"/>
+            <spot x="1156.577" y="1339.0808" z="209.6744" h="16"/>
+            <spot x="1298.1262" y="1501.215" z="209.81087" h="114"/>
+        </spawn>
+        <spawn npc_id="299101" respawn_time="295">
+            <spot x="1416.2667" y="1362.3191" z="208.10017" h="30"/>
+        </spawn>
+        <spawn npc_id="299102" respawn_time="295">
+            <spot x="1404.9819" y="1362.3007" z="208.10017" h="30"/>
+        </spawn>
+        <spawn npc_id="299201" respawn_time="295">
+            <spot x="1426.3639" y="1378.8774" z="208.08516" h="61"/>
+        </spawn>
+        <spawn npc_id="798442" respawn_time="295">
+            <spot x="1154.0752" y="1341.5713" z="209.6744" h="14"/>
+        </spawn>
+        <spawn npc_id="299117" respawn_time="295">
+            <spot x="1297.0044" y="1498.2568" z="209.81087" h="114"/>
+        </spawn>
+        <spawn npc_id="299113" respawn_time="295">
+            <spot x="1356.4347" y="1476.3748" z="209.81087" h="55"/>
+        </spawn>
+        <spawn npc_id="204187" respawn_time="295">
+            <spot x="1357.3936" y="1479.0055" z="209.81087" h="54"/>
+        </spawn>
+        <spawn npc_id="299111" respawn_time="295">
+            <spot x="1364.038" y="1497.7659" z="209.81087" h="53"/>
+        </spawn>
+        <spawn npc_id="299112" respawn_time="295">
+            <spot x="1364.8151" y="1500.6345" z="209.81087" h="53"/>
+        </spawn>
+        <spawn npc_id="204277" respawn_time="295">
+            <spot x="1381.9646" y="1526.9609" z="209.81026" h="53"/>
+        </spawn>
+        <spawn npc_id="204278" respawn_time="295">
+            <spot x="1383.0028" y="1529.8721" z="209.81026" h="52"/>
+        </spawn>
+        <spawn npc_id="299216" respawn_time="295">
+            <spot x="1306.2018" y="1225.944" z="215.10233" h="60"/>
+        </spawn>
+        <spawn npc_id="299215" respawn_time="295">
+            <spot x="1306.7712" y="1210.6377" z="215.1042" h="60"/>
+        </spawn>
+        <spawn npc_id="299115" respawn_time="295">
+            <spot x="1307.4097" y="1195.7428" z="215.10233" h="61"/>
+        </spawn>
+        <spawn npc_id="299114" respawn_time="295">
+            <spot x="1243.2782" y="1225.7427" z="215.10492" h="1"/>
+        </spawn>
+        <spawn npc_id="299217" respawn_time="295">
+            <spot x="1243.384" y="1210.4192" z="215.09265" h="0"/>
+        </spawn>
+        <spawn npc_id="299218" respawn_time="295">
+            <spot x="1243.3617" y="1195.6013" z="215.10492" h="0"/>
+        </spawn>
+        <spawn npc_id="299116" respawn_time="295">
+            <spot x="1275.5436" y="1169.6575" z="215.21492" h="31"/>
+        </spawn>
+		</spawn_map>
+		<npc_templates>
+	<npc_template npc_id="204115" level="65" name="" name_id="352356" height="2" title_id="466595" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+		<stats maxHp="9426" maxXp="4015" main_hand_attack="375" main_hand_accuracy="1739" pdef="880" mresist="1114" power="300" evasion="1680" accuracy="920" phys_crit_resist="90">
+			<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+		</stats>
+		<equipment>
+			<item>113100286</item>
+			<item>110100348</item>
+			<item>112100263</item>
+			<item>111100287</item>
+			<item>114100304</item>
+		</equipment>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="5" is_dialog="true" func_dialogs="5 6 7 50" can_talk_invisible="false"/>
+	</npc_template>
+		<npc_template npc_id="831029" level="65" name="" name_id="462507" height="2" title_id="466595" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="world_blesser" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+			<stats maxHp="18756" maxXp="5501" main_hand_attack="593" main_hand_accuracy="2391" pdef="1180" mresist="1456" power="460" evasion="2310" accuracy="1400" phys_crit_resist="124">
+				<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+			</stats>
+			<equipment>
+				<item>110901788</item>
+				<item>187099109</item>
+			</equipment>
+			<bound_radius front="0.25" side="0.35" upper="2"/>
+			<talk_info distance="5" is_dialog="true" can_talk_invisible="false"/>
+		</npc_template>
+			<npc_template npc_id="299101" level="65" name="" name_id="466901" height="2" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="18756" maxXp="5511" main_hand_attack="593" main_hand_accuracy="2391" pdef="1180" mresist="1456" power="460" evasion="2310" accuracy="1400" phys_crit_resist="124">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>101709100</item>
+					<item>110309101</item>
+					<item>113309101</item>
+					<item>111309101</item>
+					<item>112309101</item>
+					<item>114309101</item>
+					<item>125009201</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="78" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299102" level="65" name="" name_id="466902" height="2" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="18756" maxXp="5511" main_hand_attack="593" main_hand_accuracy="2391" pdef="1180" mresist="1456" power="460" evasion="2310" accuracy="1400" phys_crit_resist="124">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110609101</item>
+					<item>113609101</item>
+					<item>112609101</item>
+					<item>111609101</item>
+					<item>114609101</item>
+					<item>100909100</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="78" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299201" level="65" name="" name_id="466906" height="2" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="18756" maxXp="5511" main_hand_attack="593" main_hand_accuracy="2391" pdef="1180" mresist="1456" power="460" evasion="2310" accuracy="1400" phys_crit_resist="124">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>125009206</item>
+					<item>110109102</item>
+					<item>112109102</item>
+					<item>113109102</item>
+					<item>111109102</item>
+					<item>114109102</item>
+					<item>100609100</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="78" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299211" level="65" name="" name_id="466921" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900763</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299213" level="65" name="" name_id="466923" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900764</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299214" level="65" name="" name_id="466924" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900762</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299111" level="65" name="" name_id="466911" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110999229</item>
+					<item>113099229</item>
+					<item>112099229</item>
+					<item>111099229</item>
+					<item>114099229</item>
+					<item>101303108</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299112" level="65" name="" name_id="466912" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>101703109</item>
+					<item>110999247</item>
+					<item>112099247</item>
+					<item>111099247</item>
+					<item>114099247</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="804144" level="65" name="" name_id="356961" height="2.2" title_id="466595" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GAB1_01_POINT_01" type="ABYSS_GUARD" ai="aggressive" srange="10" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="134" maxXp="113" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900638</item>
+				</equipment>
+				<bound_radius front="0.275" side="0.385" upper="2.2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="94 95" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299202" level="65" name="" name_id="466907" height="2" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="18756" maxXp="5511" main_hand_attack="593" main_hand_accuracy="2391" pdef="1180" mresist="1456" power="460" evasion="2310" accuracy="1400" phys_crit_resist="124">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900231</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="78" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299113" level="65" name="" name_id="466913" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900710</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299114" level="65" name="" name_id="466914" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>101709310</item>
+					<item>110309301</item>
+					<item>113309301</item>
+					<item>112309301</item>
+					<item>111309301</item>
+					<item>114309301</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299217" level="65" name="" name_id="466927" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110609301</item>
+					<item>113609301</item>
+					<item>112609301</item>
+					<item>111609301</item>
+					<item>114609301</item>
+					<item>101309310</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299218" level="65" name="" name_id="466928" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>102009300</item>
+					<item>110109302</item>
+					<item>113109302</item>
+					<item>112109302</item>
+					<item>111109302</item>
+					<item>114109302</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299115" level="65" name="" name_id="466915" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>101303204</item>
+					<item>110901764</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299116" level="65" name="" name_id="466916" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110901685</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299215" level="65" name="" name_id="466925" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110999428</item>
+					<item>113099428</item>
+					<item>112099428</item>
+					<item>111099428</item>
+					<item>114099428</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299216" level="65" name="" name_id="466926" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110901691</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="804198" level="65" name="" name_id="464902" height="2.2" title_id="466595" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3" item_upgrade="1">
+				<stats maxHp="26116" maxXp="110" main_hand_attack="763" main_hand_accuracy="2826" pdef="1380" mresist="1684" power="605" evasion="2730" accuracy="1770" phys_crit_resist="146">
+					<speeds walk="1.3" group_walk="1.3" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900673</item>
+				</equipment>
+				<bound_radius front="0.275" side="0.385" upper="2.2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="109" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="798425" level="65" name="" name_id="352624" height="2" title_id="466595" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="11878" maxXp="4514" main_hand_attack="443" main_hand_accuracy="1956" pdef="980" mresist="1228" power="335" evasion="1890" accuracy="1070" phys_crit_resist="101">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900952</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="66 67" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="204187" level="65" name="" name_id="352427" height="2" title_id="466595" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="9426" maxXp="4015" main_hand_attack="375" main_hand_accuracy="1739" pdef="880" mresist="1114" power="300" evasion="1680" accuracy="920" phys_crit_resist="90">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900399</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="43" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="204072" level="65" name="" name_id="352314" height="2" title_id="466595" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="1392" maxXp="1015" main_hand_attack="75" main_hand_accuracy="434" pdef="280" mresist="430" power="60" evasion="420" accuracy="230" phys_crit_resist="23">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900216</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="26" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="204074" level="65" name="" name_id="352316" height="2" title_id="466595" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="1392" maxXp="1015" main_hand_attack="75" main_hand_accuracy="434" pdef="280" mresist="430" power="60" evasion="420" accuracy="230" phys_crit_resist="23">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900216</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="53" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="204277" level="65" name="" name_id="352544" height="2" title_id="466595" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="general" srange="10" adelay="2000" hpgauge="3">
+				<stats maxHp="9426" maxXp="4015" main_hand_attack="375" main_hand_accuracy="1739" pdef="880" mresist="1114" power="300" evasion="1680" accuracy="920" phys_crit_resist="90">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900508</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="62" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="204278" level="65" name="" name_id="352545" height="2" title_id="466595" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="general" srange="10" adelay="2000" hpgauge="3">
+				<stats maxHp="9426" maxXp="4015" main_hand_attack="375" main_hand_accuracy="1739" pdef="880" mresist="1114" power="300" evasion="1680" accuracy="920" phys_crit_resist="90">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900508</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="61" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="798442" level="65" name="" name_id="351555" height="2" title_id="466595" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="14614" maxXp="5014" main_hand_attack="515" main_hand_accuracy="2174" pdef="1080" mresist="1342" power="420" evasion="2100" accuracy="1230" phys_crit_resist="113">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900413</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="71 72" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="204061" level="65" name="" name_id="352310" height="2" title_id="466595" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="9426" maxXp="4015" main_hand_attack="375" main_hand_accuracy="1739" pdef="880" mresist="1114" power="300" evasion="1680" accuracy="920" phys_crit_resist="90">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900558</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="4 125" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="205848" level="65" name="" name_id="355473" height="1.8" title_id="466595" group_drop="GURURUPRIEST" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="23691" maxXp="6011" main_hand_attack="675" main_hand_accuracy="2608" pdef="1280" mresist="1570" power="560" evasion="2520" accuracy="1580" phys_crit_resist="135">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2 3" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="204185" level="65" name="" name_id="352425" height="2" title_id="466595" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="9426" maxXp="4015" main_hand_attack="375" main_hand_accuracy="1739" pdef="880" mresist="1114" power="300" evasion="1680" accuracy="920" phys_crit_resist="90">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900558</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="2"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="42" can_talk_invisible="false"/>
+			</npc_template>
+			<npc_template npc_id="299117" level="65" name="" name_id="466917" height="1.8" title_id="466595" group_drop="LIGHT" rank="NOVICE" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="general" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="2">
+				<stats maxHp="12733" maxXp="5611" main_hand_attack="304" main_hand_accuracy="2410" pdef="1200" mresist="1478" power="46" evasion="2240" accuracy="1424" phys_crit_resist="84">
+					<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+				</stats>
+				<equipment>
+					<item>110900645</item>
+				</equipment>
+				<bound_radius front="0.25" side="0.35" upper="1.8"/>
+				<talk_info distance="5" is_dialog="true" func_dialogs="2" can_talk_invisible="false"/>
+			</npc_template>
+		</npc_templates>
+	</custom_spawn>
+</custom_spawns>

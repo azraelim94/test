@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<world_maps>
+	<map id="600030000" name="Tiamaranta" cName="LDF4b" death_level="0" water_level="16" world_type="BALAUREA" world_size="3072" flags="BIND RECALL GLIDE RIDE FLY_RIDE DUEL_SAME_RACE DUEL_OTHER_RACE"/>
+	<map id="600040000" name="Tiamaranta's Eye" cName="Tiamat_Down" death_level="0" water_level="16" world_type="BALAUREA" world_size="1536" flags="BIND RECALL PVP DUEL_SAME_RACE"/>
+	<map id="302310000" name="Arena of Tenacity" cName="IDTM_Arena_01" instance="true" water_level="16" death_level="0" world_size="3072" flags="BIND RECALL GLIDE RIDE FLY_RIDE PVP DUEL_SAME_RACE"/>
+	<map id="302320000" name="Hall of Tenacity" cName="IDTM_Lobby_01" instance="true" water_level="16" death_level="0" world_size="3072" flags="BIND RECALL GLIDE RIDE FLY_RIDE PVP DUEL_SAME_RACE"/>
+	<map id="300380000" name="Muada's Trencher" cName="IDLDF4A_Raid" instance="true" death_level="0" water_level="16" world_size="1024" flags="BIND RECALL PVP DUEL_SAME_RACE"/>
+	<map id="220110000" name="Norsvold" cName="DF6" death_level="0" water_level="16" world_type="ASMODAE" world_size="3072" flags="BIND RECALL GLIDE FLY RIDE FLY_RIDE PVP DUEL_SAME_RACE DUEL_OTHER_RACE"/>
+	<map id="210100000" name="Iluma" cName="LF6" death_level="0" water_level="16" world_type="ELYSEA" world_size="3072" flags="BIND RECALL GLIDE FLY RIDE FLY_RIDE PVP DUEL_SAME_RACE DUEL_OTHER_RACE"/>
+    <map id="302200000" name="Sanctum Battlefield" cName="IDLC1_dreadgion" water_level="16" death_level="400" world_type="ELYSEA" world_size="3072" drop_type="NONE" flags="RECALL GLIDE FLY RIDE PVP DUEL_SAME_RACE"/>
+    <map id="302300000" name="Pandaemonium Battlefield" cName="IDDC1_dreadgion" water_level="16" death_level="150" world_type="ASMODAE" world_size="3072" drop_type="NONE" flags="RECALL GLIDE FLY RIDE PVP DUEL_SAME_RACE"/>
+    <map id="301540000" name="Library of Knowledge" cName="IDEternity_01" instance="true" death_level="0" water_level="16" world_size="1024" flags="GLIDE PVP DUEL_SAME_RACE"/>
+    <map id="301550000" name="Garden of Knowledge" cName="IDEternity_02" instance="true" death_level="0" water_level="16" world_size="1536" flags="GLIDE PVP DUEL_SAME_RACE"/>
+    <map id="301560000" name="Museum of Knowledge" cName="IDEternity_03" instance="true" death_level="0" water_level="16" world_size="2048" flags="GLIDE PVP DUEL_SAME_RACE"/>
+    <map id="300270000" name="Argent Manor" instance="true" death_level="0" water_level="16" world_size="1536" flags="PVP DUEL_SAME_RACE"/>
+    <map id="300260000" name="Elementis Forest" instance="true" death_level="0" water_level="16" world_size="1536" flags="PVP DUEL_SAME_RACE"/>
+	<map id="600020000" name="Sarpan" twin_count="2" beginner_twin_count="2" death_level="0" water_level="16" world_type="BALAUREA" world_size="3072" flags="BIND RECALL GLIDE RIDE FLY_RIDE DUEL_SAME_RACE DUEL_OTHER_RACE"/>
+    <map id="600050000" name="Katalam" cName="LDF5a" water_level="30" death_level="0" world_type="BALAUREA" world_size="3072" drop_type="BALAUREA" flags="BIND RECALL GLIDE FLY RIDE PVP DUEL_SAME_RACE"/>
+    <map id="600060000" name="Danaria" cName="LDF5b" water_level="25" death_level="0" world_type="BALAUREA" world_size="3072" drop_type="BALAUREA" flags="BIND RECALL GLIDE FLY RIDE PVP DUEL_SAME_RACE"/>
+    <map id="600070000" name="Idian_Depths" cName="LDF5_Under" water_level="16" death_level="0" world_type="BALAUREA" world_size="1536" drop_type="BALAUREA" flags="GLIDE RIDE PVP DUEL_SAME_RACE NO_RETURN_BATTLE"/>
+</world_maps>

@@ -1,0 +1,79 @@
+/**
+ * This file is part of aion-lightning <aion-lightning.org>.
+ *
+ *  aion-lightning is free software: you can redistribute it and/or modify
+ *  it under the terms of the GNU General Public License as published by
+ *  the Free Software Foundation, either version 3 of the License, or
+ *  (at your option) any later version.
+ *
+ *  aion-unique is distributed in the hope that it will be useful,
+ *  but WITHOUT ANY WARRANTY; without even the implied warranty of
+ *  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ *  GNU General Public License for more details.
+ *
+ *  You should have received a copy of the GNU General Public License
+ *  along with aion-lightning.  If not, see <http://www.gnu.org/licenses/>.
+ */
+package org.lightning.digital.game.model.autogroup;
+
+import java.util.Collection;
+import java.util.List;
+import java.util.stream.Collectors;
+
+import org.lightning.digital.game.model.gameobjects.player.Player;
+
+/**
+ *
+ * @author xTz
+ */
+public class SearchInstance {
+
+	private long registrationTime = System.currentTimeMillis();
+	private int instanceMaskId;
+	private EntryRequestType ert;
+	private List<Integer> members;
+
+	public SearchInstance(int instanceMaskId, EntryRequestType ert, Collection<Player> members) {
+		this.instanceMaskId = instanceMaskId;
+		this.ert = ert;
+		if (members != null) {
+			this.members = members.stream().map(Player::getObjectId).collect(Collectors.toList());
+		}
+	}
+
+	public List<Integer> getMembers() {
+		return members;
+	}
+
+	public int getInstanceMaskId() {
+		return instanceMaskId;
+	}
+
+	public int getRemainingTime() {
+		return (int) (System.currentTimeMillis() - registrationTime) / 1000 * 256;
+	}
+
+	public EntryRequestType getEntryRequestType() {
+		return ert;
+	}
+
+	public boolean isDredgion() {
+		return instanceMaskId == 1 || instanceMaskId == 2 || instanceMaskId == 3;
+	}
+
+	public boolean isKamar() {
+		return instanceMaskId == 107;
+	}
+
+	public boolean isEngulfedOB() {
+		return instanceMaskId == 108;
+	}
+	
+	public boolean isIronWallFront() {
+		return instanceMaskId == 109;
+	}
+	
+	public boolean isIdgelDome() {
+		return instanceMaskId == 111;
+	}
+}

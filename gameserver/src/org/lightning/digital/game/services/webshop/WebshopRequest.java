@@ -1,0 +1,53 @@
+/*
+ * This file is part of aion-lightning <aion-lightning.com>.
+ *
+ *  aion-lightning is free software: you can redistribute it and/or modify
+ *  it under the terms of the GNU General Public License as published by
+ *  the Free Software Foundation, either version 3 of the License, or
+ *  (at your option) any later version.
+ *
+ *  aion-lightning is distributed in the hope that it will be useful,
+ *  but WITHOUT ANY WARRANTY; without even the implied warranty of
+ *  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ *  GNU General Public License for more details.
+ *
+ *  You should have received a copy of the GNU General Public License
+ *  along with aion-lightning.  If not, see <http://www.gnu.org/licenses/>.
+ */
+package org.lightning.digital.game.services.webshop;
+
+
+/**
+ * @author WeRn
+ *
+ */
+public class WebshopRequest {
+	
+	private int id;
+	private int playerId;
+	private int itemId;
+	private long itemCount;
+
+	public WebshopRequest(int id, int playerId, int itemId, long itemCount) {
+		this.id = id;
+		this.playerId = playerId;
+		this.itemId = itemId;
+		this.itemCount = itemCount;
+	}
+	
+	public int getId() {
+		return id;
+	}
+	
+	public int playerId() {
+		return playerId;
+	}
+	
+	public int getItemId() {
+		return itemId;
+	}
+	
+	public long getItemCount() {
+		return itemCount;
+	}
+}

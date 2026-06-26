@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<instance_exits xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="instance_exit.xsd">
+	<!-- Baranath Dredgion -->
+	<instance_exit instance_id="300110000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300110000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Chantra Dredgion -->
+	<instance_exit instance_id="300210000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300210000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Terath Dredgion
+	<instance_exit instance_id="300440000" exit_world="600030000" race="ELYOS" x="144.1655" y="1611.9403" z="295.27646" h="2"/>
+	<instance_exit instance_id="300440000" exit_world="600030000" race="ASMODIANS" x="143.6365" y="1857.7517" z="294.6865" h="119"/>
+	 -->
+	 <!-- Nochsana Training Camp -->
+	<instance_exit instance_id="300030000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300030000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Dark Poeta -->
+	<instance_exit instance_id="300040000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300040000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Haramel -->
+	<instance_exit instance_id="300200000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300200000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Chamber Of Roah -->
+	<instance_exit instance_id="300070000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300070000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Fire Temple -->
+	<instance_exit instance_id="320100000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="320100000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Kromede's Trial -->
+	<instance_exit instance_id="300230000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300230000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Draupnir Cave -->
+	<instance_exit instance_id="320080000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="320080000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Taloc's Hollow -->
+	<instance_exit instance_id="300190000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300190000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Left Wing Chamber -->
+	<instance_exit instance_id="300080000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300080000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+
+	<!-- Right Wing Chamber -->
+	<instance_exit instance_id="300090000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300090000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Steel Rake -->
+	<instance_exit instance_id="300100000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300100000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Steel Rake Cabin -->
+	<instance_exit instance_id="300460000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300460000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Kysis Chamber -->
+	<instance_exit instance_id="300120000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300120000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Miren Chamber -->
+	<instance_exit instance_id="300130000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300130000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Krotan Chamber -->
+	<instance_exit instance_id="300140000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300140000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+<!-- Sulfur Tree Nest -->
+	<instance_exit instance_id="300060000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300060000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Asteria Chamber -->
+	<instance_exit instance_id="300050000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300050000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Abyssal Splinter -->
+	<instance_exit instance_id="300220000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300220000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Unstable Abyssal Splinter -->
+	<instance_exit instance_id="300600000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300600000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Indratu Fortress -->
+	<instance_exit instance_id="310090000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="310090000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Alquimia Research Center -->
+	<instance_exit instance_id="320110000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="320110000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Theobomos Lab -->
+	<instance_exit instance_id="310110000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="310110000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Adma Stronghold -->
+	<instance_exit instance_id="320130000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="320130000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Azoturan Fortress -->
+	<instance_exit instance_id="310100000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="310100000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Udas Temple -->
+	<instance_exit instance_id="300150000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300150000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Lower Udas Temple -->
+	<instance_exit instance_id="300160000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300160000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Beshmundir Temple -->
+	<instance_exit instance_id="300170000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300170000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Rentus Base -->
+	<instance_exit instance_id="300280000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300280000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	 <!-- Esoterrace -->
+	<instance_exit instance_id="300250000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300250000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Sky Temple Interior -->
+	<instance_exit instance_id="320050000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="320050000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Shadow Court Dungeon -->
+	<instance_exit instance_id="320120000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="320120000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Triniel arena Exit (Asmo) -->
+	<instance_exit instance_id="320090000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="320120000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Dimension Exit : Bregirum to Altgard & Aerdina to Verteron -->
+	<instance_exit instance_id="310030000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="320030000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Aetherogenetics Lab -->
+	<instance_exit instance_id="310050000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="320120000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Empyrean Crucible -->
+	<instance_exit instance_id="300300000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300300000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Crucible Challenge -->
+	<instance_exit instance_id="300320000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300320000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Arena Of Chaos -->
+	<instance_exit instance_id="300350000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300350000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Arena of Discipline -->
+	<instance_exit instance_id="300360000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300360000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Chaos_Training_Grounds -->
+	<instance_exit instance_id="300420000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300420000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Discipline Training Grounds -->
+	<instance_exit instance_id="300430000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300430000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Padmarashka's Cave -->
+	<instance_exit instance_id="320150000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="320150000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Aturam Sky Fortress -->
+	<instance_exit instance_id="300240000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300240000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	 <!-- Sanctum Underground Arena -->
+	<instance_exit instance_id="310080000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="310080000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Tiamat Stronghold -->
+	<instance_exit instance_id="300510000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300510000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	 <!-- Dragon Lord's Refuge -->
+	<instance_exit instance_id="300520000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300520000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	 <!-- Arena of Glory -->
+	<instance_exit instance_id="300550000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300550000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Arena of Harmony -->
+	<instance_exit instance_id="300450000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300450000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Shugo Imperial Tomb-->
+	<instance_exit instance_id="300560000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300560000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Hexway -->
+	<instance_exit instance_id="300700000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300700000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Test Subject Prison -->
+	<instance_exit instance_id="301000000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="301000000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Kamar Battlefield
+	<instance_exit instance_id="301120000" exit_world="600020000" race="PC_ALL" x="1374.0" y="1455.0" z="599.3814" h="98"/>
+	 -->
+	<!-- Danuar Reliquary
+	<instance_exit instance_id="301110000" exit_world="600090000" race="PC_ALL" x="775.7178" y="1029.159" z="112.1926"/>
+	 -->
+	 <!-- 4.3 Sauro Supply Base -->
+	<instance_exit instance_id="301130000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="301130000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- 4.3 Eternal Bastion 
+	<instance_exit instance_id="300540000" exit_world="600050000" race="ELYOS" x="397.67697" y="2718.1467" z="142.14284" h="109"/>
+	<instance_exit instance_id="300540000" exit_world="600050000" race="ASMODIANS" x="363.3748" y="384.92285" z="281.80835" h="72"/>
+	-->
+	<!-- 4.8 Danuar Sanctuary -->
+	<instance_exit instance_id="301140000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="301140000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	 <!-- 4.3 Danuar Mysticarium
+	<instance_exit instance_id="300480000" exit_world="600050000" race="PC_ALL" x="1981.4227" y="1926.7712" z="334.80017" h="105"/>
+	 -->
+	<!-- 4.8 Ophidian Bridge -->
+	<instance_exit instance_id="300590000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300590000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Infinity Shard -->
+	<instance_exit instance_id="300800000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300800000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Rukibuki Circus Troupe -->
+	<instance_exit instance_id="301160000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="301160000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- 4.6 Krotan Barraks -->
+	<instance_exit instance_id="301260000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="301260000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- 4.6 Legion Krotan Barraks -->
+	<instance_exit instance_id="301300000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="301300000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Illuminary Obelisk -->
+	<instance_exit instance_id="301230000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="301230000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	<!-- Engulfed Ophidian Bridge
+	<instance_exit instance_id="301210000" exit_world="600070000" race="ELYOS" x="687.22705" y="653.72125" z="514.68646"/>
+	<instance_exit instance_id="301210000" exit_world="600070000" race="ASMODIANS" x="716.3487" y="871.67554" z="514.59405" h="60"/>
+	 -->
+	 <!-- Iron Wall Warfront
+	<instance_exit instance_id="301220000" exit_world="600070000" race="ELYOS" x="687.22705" y="653.72125" z="514.68646"/>
+	<instance_exit instance_id="301220000" exit_world="600070000" race="ASMODIANS" x="716.3487" y="871.67554" z="514.59405" h="60"/>
+	 -->
+	 <!-- Idgel Dome
+	<instance_exit instance_id="301310000" exit_world="600090000" race="ELYOS" x="1301.1755" y="1322.0941" z="199.75026"/>
+	<instance_exit instance_id="301310000" exit_world="600090000" race="ASMODIANS" x="400.58868" y="1361.6609" z="163.7344" h="100"/>
+	-->
+	<instance_exit instance_id="300270000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300270000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+	
+	<instance_exit instance_id="300260000" exit_world="700010000" race="ELYOS" x="1291.001" y="1881.001" z="98.001" h="75"/>
+	<instance_exit instance_id="300260000" exit_world="710010000" race="ASMODIANS" x="1022.001" y="1520.001" z="99.001" h="3"/>
+ </instance_exits>

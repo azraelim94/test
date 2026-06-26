@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<achievement_scripts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="achievement_script_data.xsd">
+	<!-- Farmer lvl.1 -->
+	<pvp_ranked_kill id="1000" rank="1" class="ALL" amount="100"/>
+	<!-- Farmer lvl.2 -->
+	<pvp_ranked_kill id="1001" rank="1" class="ALL" amount="1000"/>
+	<!-- Farmer lvl.3 -->
+	<pvp_ranked_kill id="1002" rank="1" class="ALL" amount="10000"/>
+	<!-- Farmer lvl.4 -->
+	<pvp_ranked_kill id="1003" rank="1" class="ALL" amount="50000"/>
+</achievement_scripts>

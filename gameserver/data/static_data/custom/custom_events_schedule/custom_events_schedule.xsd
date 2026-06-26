@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<xs:schema version="1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:include schemaLocation="../global_types.xsd"/>
+	<xs:element name="custom_events_schedule">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="schedule_group2" type="ScheduleGroup2" minOccurs="0" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:complexType name="ScheduleGroup2">
+		<xs:sequence>
+			<xs:element name="events_list" type="EventsList" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="name" type="xs:string"/>
+		<xs:attribute name="cron" type="xs:string"/>
+		<xs:attribute name="duration" type="xs:int"/>
+	</xs:complexType>
+	<xs:complexType name="EventsList">
+		<xs:attribute name="name" type="xs:string"/>
+		<xs:attribute name="ids" type="IntListType"/>
+	</xs:complexType>
+</xs:schema>

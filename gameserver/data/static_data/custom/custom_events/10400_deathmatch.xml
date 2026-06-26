@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custom_events xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="custom_events.xsd">
+	<!-- 4 -->	
+	<custom_event event_id="10400" world_id="300100000" instance_type="FFA" hide_info="false" permanent_instance="false" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Deathmatch 4" announce="Запущен ивент: Deathmatch 4" dialog="Deathmatch 4: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="Deathmatch 4" announce="Event started: Deathmatch 4" dialog="Deathmatch 4: Register?"/>
+			<description language="CHINA" name="Deathmatch 4" announce="活动启动： Deathmatch 4" dialog="Deathmatch 4: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290918" x="1550.9321" y="1526.6652" z="565.8589" h="61"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290918" x="1266.35" y="1345.1237" z="204.42004" h="90"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+		</schedule_group>
+		<registration_properties entry_type="COMBO_TVT" players_required="4" teams_required="4" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true"/>
+		<entry_points>
+            <point x="620.39124" y="470.85358" z="1031.05" h="60"/>
+            <point x="622.9846" y="546.50146" z="1031.051" h="60"/>
+            <point x="492.9972" y="554.35504" z="1033.297" h="119"/>
+            <point x="492.64163" y="462.7421" z="1033.247" h="0"/>
+		</entry_points>
+	</custom_event>
+	<!-- 6 -->	
+	<custom_event event_id="10410" world_id="300520000" instance_type="FFA" hide_info="false" permanent_instance="false" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Deathmatch 6" announce="Запущен ивент: Deathmatch 6" dialog="Deathmatch 6: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="Deathmatch 6" announce="Event started: Deathmatch 6" dialog="Deathmatch 6: Register?"/>
+			<description language="CHINA" name="Deathmatch 6" announce="活动启动： Deathmatch 6" dialog="Deathmatch 6: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290919" x="1550.9321" y="1526.6652" z="565.8589" h="61"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290919" x="1266.35" y="1345.1237" z="204.42004" h="90"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+		</schedule_group>
+		<registration_properties entry_type="COMBO_TVT" players_required="6" teams_required="6" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true"/>
+		<entry_points>
+            <point x="459.90384" y="514.51447" z="417.40436" h="0"/>
+            <point x="470.236" y="558.92847" z="417.40436" h="102"/>
+            <point x="538.6448" y="560.058" z="417.40436" h="77"/>
+            <point x="553.81995" y="514.43396" z="417.40436" h="60"/>
+            <point x="537.5228" y="470.6111" z="417.40436" h="42"/>
+            <point x="468.44382" y="468.1881" z="417.40436" h="17"/>
+		</entry_points>
+	</custom_event>
+	<!-- 8 -->	
+	<custom_event event_id="10420" world_id="300060000" instance_type="FFA" hide_info="false" permanent_instance="false" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Deathmatch 8" announce="Запущен ивент: Deathmatch 8" dialog="Deathmatch 8: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="Deathmatch 8" announce="Event started: Deathmatch 8" dialog="Deathmatch 8: Register?"/>
+			<description language="CHINA" name="Deathmatch 8" announce="活动启动： Deathmatch 8" dialog="Deathmatch 8: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290920" x="1550.9321" y="1526.6652" z="565.8589" h="61"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290920" x="1266.35" y="1345.1237" z="204.42004" h="90"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+		</schedule_group>
+		<registration_properties entry_type="COMBO_TVT" players_required="8" teams_required="8" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true"/>
+		<entry_points>
+            <point x="501.54074" y="399.3414" z="165.78127" h="40"/>
+            <point x="419.78244" y="403.63177" z="165.77994" h="16"/>
+            <point x="395.35007" y="454.8194" z="164.01683" h="8"/>
+            <point x="407.06808" y="532.4438" z="163.95801" h="110"/>
+            <point x="430.5117" y="568.68854" z="165.77994" h="98"/>
+            <point x="493.97824" y="569.64307" z="165.77994" h="83"/>
+            <point x="531.3977" y="544.69885" z="165.77994" h="77"/>
+            <point x="530.0879" y="479.88568" z="164.01668" h="60"/>
+            <point x="521.1725" y="434.86865" z="164.00208" h="53"/>
+		</entry_points>
+	</custom_event>
+</custom_events>

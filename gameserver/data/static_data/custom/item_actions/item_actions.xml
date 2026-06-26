@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<item_actions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="item_actions.xsd">
+	<!--
+		Engine for using items as active elements
+		Syntax:
+		<item_action item_id="164002235" action_id="1"/>
+	-->
+	<item_action item_id="164002235" action_id="1"/>
+	<item_action item_id="188090051" action_id="2"/> <!-- Эссенция бездны -->
+</item_actions>

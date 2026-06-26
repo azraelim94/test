@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<achievement_scripts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="achievement_script_data.xsd">
+	<!-- Street fighter lvl.1 -->
+	<pvp_solo_kill id="2000" rank="1" class="ALL" amount="100"/>
+	<!-- Street fighter lvl.2 -->
+	<pvp_solo_kill id="2001" rank="1" class="ALL" amount="1000"/>
+	<!-- Street fighter lvl.3 -->
+	<pvp_solo_kill id="2002" rank="1" class="ALL" amount="10000"/>
+	<!-- Street fighter lvl.4 -->
+	<pvp_solo_kill id="2003" rank="1" class="ALL" amount="25000"/>
+</achievement_scripts>

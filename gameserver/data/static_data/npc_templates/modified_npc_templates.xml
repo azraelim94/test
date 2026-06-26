@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<npc_templates xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<npc_template npc_id="206247" level="1" name="beritra" name_id="356070" height="2.4" group_drop="MERMANMAGE" rank="DISCIPLINED" rating="ELITE" race="DEMIHUMANOID" tribe="USEALLNONETOMONSTER" type="GENERAL" ai="general" srange="8" arange="2" adelay="2300" arate="865" hpgauge="11">
+		<stats maxHp="131" maxXp="111" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+		</stats>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+	</npc_template>
+	<npc_template npc_id="802192" level="1" name="flame vent" name_id="464154" height="2" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="USEALL" type="GENERAL" ai="useitem" adelay="2000" hpgauge="3">
+		<stats maxHp="105" maxXp="102" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2"/>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="3" delay="3" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="802193" level="1" name="flame vent" name_id="464155" height="2" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="USEALL" type="GENERAL" ai="useitem" adelay="2000" hpgauge="3">
+		<stats maxHp="105" maxXp="102" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2"/>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="3" delay="3" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="258280" level="75" name="sacred image of kaisinel" name_id="344183" height="17.5" group_drop="AB_ATTACKTOWER" rank="VETERAN" rating="ELITE" race="ELYOS" tribe="USEALL_LDF5_TOWER_LI" type="ABYSS_GUARD" ai="aggressive" srange="25" arange="25" adelay="1" arate="700" hpgauge="14">
+		<stats maxHp="99999999" maxXp="110" main_hand_attack="9999" main_hand_accuracy="9999" pdef="9999" mresist="9999" power="605" evasion="9999" accuracy="1770" phys_crit_resist="9999"/>
+		<bound_radius front="2.17" side="2.17" upper="17.5"/>
+	</npc_template>
+	<npc_template npc_id="258281" level="75" name="sacred image of marchutan" name_id="344184" height="17.5" group_drop="AB_ATTACKTOWER" rank="VETERAN" rating="ELITE" race="ASMODIANS" tribe="USEALL_LDF5_TOWER_DA" type="ABYSS_GUARD" ai="aggressive" srange="25" arange="25" adelay="1" arate="700" hpgauge="14">
+		<stats maxHp="99999999" maxXp="110" main_hand_attack="9999" main_hand_accuracy="9999" pdef="9999" mresist="9999" power="605" evasion="9999" accuracy="1770" phys_crit_resist="9999"/>
+		<bound_radius front="2.17" side="2.17" upper="17.5"/>
+	</npc_template>
+	<npc_template npc_id="283803" level="99" name="WARNING" name_id="326788" height="2.4" group_drop="SIEGEWEAPON" rank="VETERAN" rating="LEGENDARY" tribe="AGGRESSIVESINGLEMONSTER" type="MONSTER" ai="aggressive" srange="25" arange="25" adelay="1" arate="700" hpgauge="3">
+		<stats maxHp="99999999" maxXp="110" main_hand_attack="9999" main_hand_accuracy="9999" pdef="9999" mresist="9999" power="605" evasion="9999" accuracy="1770" phys_crit_resist="9999"/>
+		<bound_radius front="1.2" side="1.6" upper="2.4"/>
+	</npc_template>
+	<npc_template npc_id="702700" level="65" name="ancient box" name_id="465969" height="2" group_drop="TREASUREBOX3" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_ALL" type="GENERAL" ai="chest" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="100" maxXp="100" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2"/>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="5" delay="3" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="831025" level="55" name="luella" name_id="462512" height="1.8" title_id="462724" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="GENERAL" ai="world_blesser" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+		<stats maxHp="18756" maxXp="5501" main_hand_attack="593" main_hand_accuracy="2391" pdef="1180" mresist="1456" power="460" evasion="2310" accuracy="1400" phys_crit_resist="124">
+			<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+		</stats>
+		<equipment>
+			<item>187005004</item>
+			<item>110994101</item>
+			<item>125005043</item>
+		</equipment>
+		<bound_radius front="0.25" side="0.35" upper="1.8"/>
+		<talk_info distance="5" is_dialog="true" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="831026" level="55" name="rikanellie" name_id="462513" height="2" title_id="462724" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="GENERAL" ai="world_blesser" srange="20" arange="2" adelay="2000" arate="1000" hpgauge="3">
+		<stats maxHp="18756" maxXp="5501" main_hand_attack="593" main_hand_accuracy="2391" pdef="1180" mresist="1456" power="460" evasion="2310" accuracy="1400" phys_crit_resist="124">
+			<speeds walk="1.5" group_walk="1.5" run="6" run_fight="4.2" group_run_fight="4.2"/>
+		</stats>
+		<equipment>
+			<item>187005004</item>
+			<item>110994101</item>
+			<item>125005043</item>
+		</equipment>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="5" is_dialog="true" can_talk_invisible="false"/>
+	</npc_template>
+	<npc_template npc_id="220178" level="60" name="tejhi aquapath" name_id="335166" height="2.4" group_drop="MERMANMAGE" rank="DISCIPLINED" rating="ELITE" race="DEMIHUMANOID" tribe="USEALLNONETOMONSTER" type="GENERAL" ai="general" srange="8" arange="2" adelay="2300" arate="865" hpgauge="11">
+		<stats maxHp="81978" maxXp="105" main_hand_attack="1013" main_hand_accuracy="2545" pdef="1280" mresist="1700" power="560" evasion="2709" accuracy="1580" phys_crit_resist="175">
+			<speeds walk="1.59" group_walk="1.59" run="6" run_fight="6" group_run_fight="7"/>
+		</stats>
+		<equipment>
+			<item>100501342</item>
+		</equipment>
+		<bound_radius front="0.66" side="0.66" upper="2.4"/>
+	</npc_template>
+	<npc_template npc_id="833452" level="1" name="war flag" name_id="466262" height="1.224" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="ABYSS_GUARD" ai="servant" srange="4" adelay="3000" hpgauge="3">
+		<stats maxHp="8757" maxXp="111" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2"/>
+		<bound_radius front="0.54" side="0.672" upper="1.224"/>
+	</npc_template>
+	<npc_template npc_id="833453" level="1" name="war flag" name_id="466262" height="1.224" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="ABYSS_GUARD" ai="servant" srange="4" adelay="3000" hpgauge="3">
+		<stats maxHp="8757" maxXp="105" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2"/>
+		<bound_radius front="0.54" side="0.672" upper="1.224"/>
+	</npc_template>
+	<npc_template npc_id="833454" level="1" name="war flag" name_id="466262" height="1.224" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GENERAL" type="ABYSS_GUARD" ai="servant" srange="4" adelay="3000" hpgauge="3">
+		<stats maxHp="8757" maxXp="109" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2"/>
+		<bound_radius front="0.54" side="0.672" upper="1.224"/>
+	</npc_template>
+	<npc_template npc_id="833455" level="1" name="war flag" name_id="466262" height="1.224" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GENERAL_DARK" type="ABYSS_GUARD" ai="servant" srange="4" adelay="3000" hpgauge="3">
+		<stats maxHp="8757" maxXp="107" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2"/>
+		<bound_radius front="0.54" side="0.672" upper="1.224"/>
+	</npc_template>
+<!--Доркель-->
+	<npc_template npc_id="217237" level="65" name="cadella" name_id="323106" height="3.48" group_drop="LIGHTDEACON" rank="EXPERT" rating="LEGENDARY" race="DEMIHUMANOID" tribe="XDRAKAN" type="MONSTER" ai="cadella" srange="30" arange="50" adelay="2040" arate="1000" hpgauge="26">
+		<stats maxHp="1746844" maxXp="6019" main_hand_attack="2363" main_hand_accuracy="2719" pdef="1280" mresist="1962" power="1008" evasion="3036" accuracy="1896" boost_mskill_resist="261" phys_crit_resist="324"/>
+		<bound_radius front="0.98" side="1.17" upper="3.48"/>
+	</npc_template>
+	<npc_template npc_id="217264" level="65" name="loyal hetgolem" name_id="323133" height="2.96" group_drop="ROLLINGGOLEM" rank="VETERAN" rating="HERO" race="DEMIHUMANOID" tribe="XDRAKAN" type="MONSTER" ai="aggressive" srange="10" arange="20" adelay="2599" arate="1000" hpgauge="21">
+		<stats maxHp="194654" maxXp="6019" main_hand_attack="2160" main_hand_accuracy="2683" pdef="1280" mresist="1831" power="1232" evasion="2970" accuracy="2370" boost_mskill_resist="207" phys_crit_resist="315">
+			<speeds walk="1.4" group_walk="1.4" run="12" run_fight="12" group_run_fight="12"/>
+		</stats>
+		<bound_radius front="1.36" side="0.96" upper="2.96"/>
+	</npc_template>
+	<npc_template npc_id="217265" level="65" name="melee hetgolem" name_id="323134" height="3.7" group_drop="ROLLINGGOLEM" rank="VETERAN" rating="HERO" race="DEMIHUMANOID" tribe="XDRAKAN" type="MONSTER" ai="aggressive" srange="10" arange="2" adelay="2415" arate="1000" hpgauge="21">
+		<stats maxHp="246183" maxXp="6019" main_hand_attack="2160" main_hand_accuracy="2683" pdef="1280" mresist="1831" power="1232" evasion="2970" accuracy="2370" boost_mskill_resist="207" phys_crit_resist="315">
+			<speeds walk="1.4" group_walk="1.4" run="12" run_fight="12" group_run_fight="12"/>
+		</stats>
+		<bound_radius front="1.7" side="1.2" upper="3.7"/>
+	</npc_template>
+	<npc_template npc_id="217242" level="65" name="zadra spellweaver" name_id="323111" height="6" group_drop="DRAKANSCIENTIST" rank="VETERAN" rating="LEGENDARY" race="DRAKAN" tribe="MONSTER" type="MONSTER" ai="zadra_spellweaver" srange="10" arange="3" adelay="2300" arate="1000" hpgauge="27">
+		<stats maxHp="3519602" maxXp="6019" main_hand_attack="2700" main_hand_accuracy="2745" pdef="1280" mresist="1962" power="1232" evasion="3105" accuracy="2370" boost_mskill_resist="261" phys_crit_resist="338">
+			<speeds walk="1.56" group_walk="1.56" run="11.6" run_fight="11.6" group_run_fight="11.6"/>
+		</stats>
+		<bound_radius front="2" side="1.5" upper="6"/>
+	</npc_template>
+	<npc_template npc_id="701013" level="65" name="pletus' treasure box" name_id="371785" height="2" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="MONSTER" type="GENERAL" ai="noaction" adelay="2000" hpgauge="3">
+		<stats maxHp="50" maxXp="6006" main_hand_attack="675" main_hand_accuracy="2608" pdef="1280" mresist="1570" power="560" evasion="2520" accuracy="1580" phys_crit_resist="135"/>
+		<bound_radius front="0.25" side="0.35" upper="2"/>
+		<talk_info distance="5" can_talk_invisible="false"/>
+	</npc_template>
+</npc_templates>

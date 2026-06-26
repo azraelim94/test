@@ -1,0 +1,147 @@
+/*
+ * This file is part of aion-lightning <aion-lightning.com>.
+ *
+ *  aion-lightning is free software: you can redistribute it and/or modify
+ *  it under the terms of the GNU General Public License as published by
+ *  the Free Software Foundation, either version 3 of the License, or
+ *  (at your option) any later version.
+ *
+ *  aion-lightning is distributed in the hope that it will be useful,
+ *  but WITHOUT ANY WARRANTY; without even the implied warranty of
+ *  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ *  GNU General Public License for more details.
+ *
+ *  You should have received a copy of the GNU General Public License
+ *  along with aion-lightning.  If not, see <http://www.gnu.org/licenses/>.
+ */
+package org.lightning.digital.game.handlers.quests;
+
+import org.lightning.digital.game.engines.quests.handler.HandlerResult;
+import org.lightning.digital.game.engines.quests.handler.QuestHandler;
+import org.lightning.digital.game.engines.quests.handler.QuestID;
+import org.lightning.digital.game.engines.quests.models.QuestEnv;
+import org.lightning.digital.game.engines.quests.models.QuestState;
+import org.lightning.digital.game.engines.quests.models.QuestStatus;
+import org.lightning.digital.game.engines.zone.models.ZoneName;
+import org.lightning.digital.game.model.DialogAction;
+import org.lightning.digital.game.model.gameobjects.Item;
+import org.lightning.digital.game.model.gameobjects.player.Player;
+
+/**
+ * @author Erin
+ * @reworked vlog
+ * @Modified Majka
+ */
+@QuestID(2032)
+public class _2032GuardianSpirit extends QuestHandler {
+
+	private final static int questId = 2032;
+	private int itemId = 182204005;
+
+	public _2032GuardianSpirit() {
+		super(questId);
+	}
+
+	@Override
+	public void register() {
+		qe.registerOnLevelUp(questId);
+		qe.registerQuestItem(itemId, questId);
+		qe.registerQuestNpc(204302).addOnTalkEvent(questId);
+		qe.registerQuestNpc(204329).addOnTalkEvent(questId);
+	}
+
+	@Override
+	public boolean onLvlUpEvent(QuestEnv env) {
+		return defaultOnLvlUpEvent(env, 2300, true); // Sets as zone mission to avoid it appears on new player list.
+	}
+
+	@Override
+	public boolean onDialogEvent(QuestEnv env) {
+		Player player = env.getPlayer();
+		QuestState qs = player.getQuestStateList().getQuestState(questId);
+		if (qs == null)
+			return false;
+		int var = qs.getQuestVarById(0);
+		int targetId = env.getTargetId();
+		DialogAction dialog = env.getDialog();
+
+		if (qs.getStatus() == QuestStatus.START) {
+			switch (targetId) {
+				case 204302: { // Bragi
+					switch (dialog) {
+						case QUEST_SELECT: {
+							return sendQuestDialog(env, 1011);
+						}
+						case SETPRO1: {
+							return defaultCloseDialog(env, 0, 1); // 1
+						}
+					}
+					break;
+				}
+				case 204329: { // Tofa
+					switch (dialog) {
+						case QUEST_SELECT: {
+							switch (var) {
+								case 1: {
+									return sendQuestDialog(env, 1352);
+								}
+								case 2: {
+									return sendQuestDialog(env, 1693);
+								}
+								case 3: {
+									return sendQuestDialog(env, 10000);
+								}
+							}
+						}
+						case SELECT_ACTION_1353: {
+							if (var == 1) {
+								playQuestMovie(env, 73);
+								return sendQuestDialog(env, 1353);
+							}
+						}
+						case SETPRO2: {
+							return defaultCloseDialog(env, 1, 2); // 2
+						}
+						case CHECK_USER_HAS_QUEST_ITEM: {
+							return checkQuestItems(env, 2, 3, false, 10000, 10001); // 3
+						}
+						case SETPRO4: {
+							if (!player.getInventory().isFullSpecialCube()) {
+								return defaultCloseDialog(env, 3, 4, 182204005, 1, 0, 0); // 4
+							}
+							else {
+								return sendQuestSelectionDialog(env);
+							}
+						}
+						case FINISH_DIALOG: {
+							return sendQuestSelectionDialog(env);
+						}
+					}
+				}
+			}
+		}
+		else if (qs.getStatus() == QuestStatus.REWARD) {
+			if (targetId == 204329) {  // Tofa
+				if (dialog == DialogAction.USE_OBJECT) {
+					return sendQuestDialog(env, 10002);
+				}
+				else {
+					return sendQuestEndDialog(env);
+				}
+			}
+		}
+		return false;
+	}
+
+	@Override
+	public HandlerResult onItemUseEvent(final QuestEnv env, Item item) {
+		Player player = env.getPlayer();
+		QuestState qs = player.getQuestStateList().getQuestState(questId);
+		if (qs != null && qs.getStatus() == QuestStatus.START) {
+			if (item.getItemId() == 182204005 && player.isInsideItemUseZone(ZoneName.get("DF2_ITEMUSEAREA_Q2032"))) {
+				return HandlerResult.fromBoolean(useQuestItem(env, item, 4, 4, true, 88)); // reward
+			}
+		}
+		return HandlerResult.FAILED;
+	}
+}

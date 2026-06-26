@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<player_commands xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="player_commands.xsd">
+	<!--
+		System for enabling / disabling user commands in the game. Only teams for players are used here.
+		Syntax:
+		<player_command alias="test" is_enabled="true" description="Тестовая команда"/>
+	-->
+	<player_command alias="test" is_enabled="false" description="Тестовая команда"/>
+	<player_command alias="candy" is_enabled="true" description="Отмена морфа персонажа"/>
+	<player_command alias="dye" is_enabled="true" description="Покраска персонажа - 100 монет клизмы"/>
+	<player_command alias="faction" is_enabled="true" description="Расовый чат"/>
+	<player_command alias="fix" is_enabled="true" description="Починка координат твинка"/>
+	<player_command alias="help" is_enabled="false" description="Информация о сервере"/>
+	<player_command alias="lang" is_enabled="true" description="Выбор языка"/>
+	<player_command alias="legionwar" is_enabled="false" description="Выбор языка"/>
+	<player_command alias="lock" is_enabled="false" description="Привязка аккаунта к железу"/>
+	<player_command alias="preview" is_enabled="true" description="Просмотр внешок"/>
+	<player_command alias="remodel" is_enabled="false" description="Просмотр внешок"/>
+	<player_command alias="rename_legion" is_enabled="false" description="Ренейм легиона - 5000 монет клизмы"/>
+	<player_command alias="rename_player" is_enabled="false" description="Ренейм игрока - 2000 монет клизмы"/>
+	<player_command alias="report" is_enabled="true" description="Жалоба на игрока"/>
+	<player_command alias="sound" is_enabled="false" description="Выбор звуковой схемы"/>
+	<player_command alias="suicide" is_enabled="true" description="Убивание персонажа"/>
+	<player_command alias="update" is_enabled="true" description="Обновление списка скиллов (будет дополняться, команда на самый крайняк)"/>
+	<player_command alias="sets" is_enabled="true" description="Сеты персонажей"/>
+	<player_command alias="gsupp" is_enabled="true" description="Список gamesupport online"/>
+</player_commands>

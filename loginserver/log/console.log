@@ -1,0 +1,40 @@
+2026-06-26 22:06:13,986 INFO  [main] org.quartz.impl.StdSchedulerFactory [StdSchedulerFactory.java:1208] Using default implementation for ThreadExecutor
+2026-06-26 22:06:14,000 INFO  [main] org.quartz.core.SchedulerSignalerImpl [SchedulerSignalerImpl.java:61] Initialized Scheduler Signaller of type: class org.quartz.core.SchedulerSignalerImpl
+2026-06-26 22:06:14,000 INFO  [main] org.quartz.core.QuartzScheduler [QuartzScheduler.java:229] Quartz Scheduler v.2.3.0 created.
+2026-06-26 22:06:14,001 INFO  [main] org.quartz.simpl.RAMJobStore [RAMJobStore.java:155] RAMJobStore initialized.
+2026-06-26 22:06:14,001 INFO  [main] org.quartz.core.QuartzScheduler [QuartzScheduler.java:294] Scheduler meta-data: Quartz Scheduler (v2.3.0) 'QuartzScheduler' with instanceId 'NON_CLUSTERED'
+  Scheduler class: 'org.quartz.core.QuartzScheduler' - running locally.
+  NOT STARTED.
+  Currently in standby mode.
+  Number of jobs executed: 0
+  Using thread pool 'org.quartz.simpl.SimpleThreadPool' - with 1 threads.
+  Using job-store 'org.quartz.simpl.RAMJobStore' - which does not support persistence. and is not clustered.
+
+2026-06-26 22:06:14,001 INFO  [main] org.quartz.impl.StdSchedulerFactory [StdSchedulerFactory.java:1362] Quartz scheduler 'QuartzScheduler' initialized from an externally provided properties instance.
+2026-06-26 22:06:14,002 INFO  [main] org.quartz.impl.StdSchedulerFactory [StdSchedulerFactory.java:1366] Quartz scheduler version: 2.3.0
+2026-06-26 22:06:14,002 INFO  [main] org.quartz.core.QuartzScheduler [QuartzScheduler.java:547] Scheduler QuartzScheduler_$_NON_CLUSTERED started.
+2026-06-26 22:06:14,003 INFO  [main] com.lightning.digital.sdk.configurator.loader.ConfigLoader [ConfigLoader.java:42] [ConfigLoader]: Loading server configs.
+2026-06-26 22:06:14,039 INFO  [main] com.lightning.digital.sdk.configurator.loader.ConfigLoader [ConfigLoader.java:61] [ConfigLoader]: Loading: network.properties
+2026-06-26 22:06:14,049 INFO  [main] com.lightning.digital.sdk.configurator.loader.ConfigLoader [ConfigLoader.java:61] [ConfigLoader]: Loading: admin.properties
+2026-06-26 22:06:14,050 INFO  [main] com.lightning.digital.sdk.configurator.loader.ConfigLoader [ConfigLoader.java:61] [ConfigLoader]: Loading: database.properties
+2026-06-26 22:06:14,053 INFO  [main] com.lightning.digital.sdk.configurator.loader.ConfigLoader [ConfigLoader.java:61] [ConfigLoader]: Loading: account.properties
+2026-06-26 22:06:14,250 INFO  [main] com.zaxxer.hikari.HikariDataSource [HikariDataSource.java:77] HikariCP pool HikariPool-0 is starting.
+2026-06-26 22:06:14,428 INFO  [main] com.lightning.digital.sdk.database.MySQLDatabaseFactory [MySQLDatabaseFactory.java:69] Successfully connected to database
+2026-06-26 22:06:14,457 INFO  [main] com.lightning.digital.login.utils.ThreadPoolManager [ThreadPoolManager.java:69] ThreadPoolManager: Initialized with 34 scheduler, 16 instant, 0 long running thread(s).
+2026-06-26 22:06:14,458 INFO  [main] com.lightning.digital.sdk.utils.ncrypt.KeyGen [KeyGen.java:44] Initializing Key Generator...
+2026-06-26 22:06:14,916 INFO  [main] com.lightning.digital.login.GameServerTable [GameServerTable.java:52] GameServerTable loaded 1 registered GameServers.
+2026-06-26 22:06:14,960 INFO  [main] com.lightning.digital.sdk.network.NioServer [NioServer.java:122] Server listening on IP: 127.0.0.1 Port 9014 for Gs Connections
+2026-06-26 22:06:14,966 INFO  [main] com.lightning.digital.sdk.network.NioServer [NioServer.java:118] Server listening on all available IPs on Port 2106 for Aion Connections
+2026-06-26 22:06:14,974 INFO  [main] com.lightning.digital.login.controller.AccountController [AccountController.java:60] [AccountController]: Load contoller.
+2026-06-26 22:06:14,977 INFO  [main] com.lightning.digital.login.services.AccountBanService [AccountBanService.java:48] [AccountBanService]: Load service.
+2026-06-26 22:06:14,979 INFO  [main] com.lightning.digital.login.services.IpBanService [IpBanService.java:48] [IpBanService]: Load service.
+2026-06-26 22:06:14,980 INFO  [main] com.lightning.digital.login.services.MacBanService [MacBanService.java:48] [MacBanService]: Load service.
+2026-06-26 22:06:14,981 INFO  [main] com.lightning.digital.login.services.HddBanService [HddBanService.java:48] [HddBanService]: Load service.
+2026-06-26 22:06:14,982 INFO  [main] com.lightning.digital.login.services.AccountPrivilegesService [AccountPrivilegesService.java:44] [AccountPrivilegesService]: load service.
+2026-06-26 22:06:14,982 INFO  [main] com.lightning.digital.login.services.AccountPrivilegesService [AccountPrivilegesService.java:66] [AccountPrivilegesService]: load task -  delete old privileges.
+2026-06-26 22:06:14,983 INFO  [main] com.lightning.digital.login.LoginServer [LoginServer.java:87] LD Login Server started in 1 seconds.
+2026-06-26 22:07:31,451 INFO  [AcceptReadWrite Dispatcher] com.lightning.digital.login.network.game.GsConnection [GsConnection.java:250] Gameserver connection attemp from: 127.0.0.1
+2026-06-26 22:07:31,477 INFO  [pool-2-thread-1] com.lightning.digital.login.network.game.clientpackets.CM_GS_AUTH [CM_GS_AUTH.java:66] Gameserver #100 is now online.
+2026-06-26 22:07:36,486 INFO  [pool-1-thread-2] com.lightning.digital.login.PingPongThread [PingPongThread.java:50] PingPong for gameserver #100 has started.
+2026-06-26 22:31:48,968 INFO  [AcceptReadWrite Dispatcher] com.lightning.digital.login.network.aion.LoginConnection [LoginConnection.java:227] Connection attemp from: 127.0.0.1
+2026-06-26 22:50:21,796 INFO  [pool-4-thread-1] com.lightning.digital.login.network.game.GsConnection [GsConnection.java:125] GameServer [ID:100] 127.0.0.1 disconnected

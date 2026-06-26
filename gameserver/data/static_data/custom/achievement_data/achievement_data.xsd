@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<xs:schema version="1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:include schemaLocation="../global_types.xsd"/>
+	<xs:include schemaLocation="../import.xsd"/>
+	<xs:include schemaLocation="../items/item_groups.xsd"/>
+	<xs:element name="achievements" type="Achievements"/>
+
+	<xs:complexType name="Achievements">
+		<xs:sequence>
+			<xs:element ref="import" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="achievement" type="Achievement" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="Achievement">
+		<xs:sequence>
+			<xs:element name="start_conditions" type="AchievementStartConditions" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="class_permitted" type="AchievementClassListType" minOccurs="0" maxOccurs="1"/>
+			<xs:element name="gender_permitted" type="AchievementGender" minOccurs="0" maxOccurs="1"/>
+			<xs:element name="rewards" type="AchievementRewards" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="fighter_reward" type="AchievementRewards" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="knight_reward" type="AchievementRewards" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="ranger_reward" type="AchievementRewards" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="assassin_reward" type="AchievementRewards" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="wizard_reward" type="AchievementRewards" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="elementalist_reward" type="AchievementRewards" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="priest_reward" type="AchievementRewards" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="chanter_reward" type="AchievementRewards" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="bard_reward" type="AchievementRewards" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="gunner_reward" type="AchievementRewards" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="rider_reward" type="AchievementRewards" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="id" type="xs:int" use="required"/>
+		<xs:attribute name="title_en" type="xs:string"/>
+		<xs:attribute name="title_ru" type="xs:string"/>
+		<xs:attribute name="minlevel_permitted" type="xs:int"/>
+		<xs:attribute name="maxlevel_permitted" type="xs:int" default="0"/>
+		<xs:attribute name="rank" type="xs:int" default="0"/>
+		<xs:attribute name="race_permitted" type="Race"/>
+		<xs:attribute name="timer" type="xs:boolean" default="false"/>
+		<xs:attribute name="category" type="AchievementCategory" default="NONE"/>
+		<xs:attribute name="extra_category" type="AchievementExtraCategory" default="NONE"/>
+		<xs:attribute name="target" type="AchievementTarget" default="NONE"/>
+		<xs:attribute name="restricted" type="xs:boolean" default="false" />
+	</xs:complexType>
+
+	<xs:complexType name="AchievementRewards">
+		<xs:sequence>
+			<xs:element name="introducion_en" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="introducion_ru" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="questions_en" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="questions_ru" type="xs:string" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="reward_item" type="RewardItem" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="selectable_count" type="xs:int"/>
+		<xs:attribute name="gold" type="xs:int"/>
+		<xs:attribute name="exp" type="xs:int"/>
+		<xs:attribute name="score" type="xs:int"/>
+		<xs:attribute name="ap" type="xs:int"/>
+		<xs:attribute name="dp" type="xs:int"/>
+		<xs:attribute name="gp" type="xs:int"/>
+		<xs:attribute name="toll" type="xs:int"/>
+		<xs:attribute name="title" type="xs:int"/>
+		<xs:attribute name="icheck" type="NumListType" />
+		<xs:attribute name="ccheck" type="NumListType" />
+	</xs:complexType>
+
+	<xs:simpleType name="NumListType">
+		<xs:list itemType="xs:int"/>
+	</xs:simpleType>
+
+	<xs:simpleType name="AchievementTarget">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="NONE" />
+			<xs:enumeration value="AREA" />
+			<xs:enumeration value="LEAGUE" />
+			<xs:enumeration value="ALLIANCE" />
+		</xs:restriction>
+	</xs:simpleType>
+
+	<xs:simpleType name="AchievementGender">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="MALE"/>
+			<xs:enumeration value="FEMALE"/>
+		</xs:restriction>
+	</xs:simpleType>
+
+	<xs:simpleType name="AchievementClassListType">
+		<xs:list itemType="playerClass"/>
+	</xs:simpleType>
+
+	<xs:complexType name="AchievementStartConditions">
+		<xs:sequence>
+			<xs:element name="finished" type="FinishedAchievement" minOccurs="0" maxOccurs="1"/>
+			<xs:element name="unfinished" type="NumListType" minOccurs="0" maxOccurs="1"/>
+			<xs:element name="noacquired" type="NumListType" minOccurs="0" maxOccurs="1"/>
+			<xs:element name="acquired" type="NumListType" minOccurs="0" maxOccurs="1"/>
+			<xs:element name="equipped" type="NumListType" minOccurs="0" maxOccurs="1"/>
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="FinishedAchievement">
+		<xs:attribute name="achievement_ids" type="IntListType"/>
+		<xs:attribute name="quest_ids" type="IntListType"/>
+		<xs:attribute name="reward" type="xs:int" default="0"/>
+	</xs:complexType>
+
+	<xs:simpleType name="AchievementCategory">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="NONE"/>
+			<xs:enumeration value="PVP"/>
+			<xs:enumeration value="QUEST"/>
+			<xs:enumeration value="CRAFT"/>
+			<xs:enumeration value="HUNT"/>
+			<xs:enumeration value="ZONE"/>
+			<xs:enumeration value="ACHIEV"/>
+			<xs:enumeration value="COLLECT"/>
+			<xs:enumeration value="USE"/>
+		</xs:restriction>
+	</xs:simpleType>
+
+	<xs:simpleType name="AchievementExtraCategory">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="NONE" />
+			<xs:enumeration value="HUNT_DUNGEON" />
+		</xs:restriction>
+	</xs:simpleType>
+</xs:schema>

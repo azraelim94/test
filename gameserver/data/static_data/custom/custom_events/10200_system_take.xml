@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custom_events xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="custom_events.xsd">
+
+	<custom_event event_id="10200" world_id="600010000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" windstream="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="System Take (6x6)" announce="Открыта регистрация на ивент System Take (6x6)" dialog="Ваша задача - захватывать генераторы и убивать врагов. Переместиться?"/>
+			<description language="ENGLISH" name="System Take (6x6)" announce="Registration for the System Take (6x6) event is open." dialog="Your task is to capture the generators and kill the enemies. Move?"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290935" x="110.856285" y="1622.1348" z="295.8338" h="0"/>
+			<registrator_spawn is_enabled="true" world_id="600030000" npc_id="290935" x="112.91397" y="1871.7837" z="295.2438" h="2"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 5 * * ?" duration="25" schedule_type="SELF_EXPRESSION"/>
+		</schedule_group>
+		<registration_properties entry_type="TEAM_BATTLEGROUND" players_required="12" teams_required="2" max_players_required="true" remove_group="false" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true"/>
+		<entry_points>
+			<point x="833.8337" y="821.31195" z="296.66452" h="59"/>
+			<point x="832.1485" y="715.0451" z="296.48486" h="60"/>
+		</entry_points>
+		<spawns>
+			<spawn npc_id="832819">
+				<spot x="860.6665" y="947.1022" z="297.34778" h="13"/>
+				<spot x="857.4386" y="592.63776" z="297.2529" h="113"/>
+				<spot x="574.0894" y="518.29047" z="310.56363" h="23"/>
+				<spot x="545.28534" y="767.1876" z="299.61633" h="59"/>
+				<spot x="564.3972" y="1024.2532" z="313.00613" h="36"/>
+			</spawn>
+		</spawns>
+		<npc_templates>
+			<npc_template npc_id="701990" level="75" name="Генератор" name_id="360064" height="2" title_id="463910" rank="DISCIPLINED" rating="NORMAL" race="DRAKAN" tribe="XDRAKAN" type="MONSTER" ai="one_dmg" srange="26" arange="26" adelay="2000" hpgauge="3">
+				<stats maxHp="25" maxXp="112" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2"/>
+				<bound_radius front="10" side="10" upper="2"/>
+			</npc_template>
+		</npc_templates>
+	</custom_event>
+</custom_events>

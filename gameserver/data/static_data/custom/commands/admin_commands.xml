@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<admin_commands xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="admin_commands.xsd">
+	<!--
+		System for enabling / disabling user commands in the game. Only teams for admin are used here.
+		Syntax:
+		<admin_command alias="test" access_level="1" is_enabled="false" description="Тестовая команда"/>
+		!!! you cannot specify ACCESS_LEVEL equal to zero (0)
+	-->
+	<admin_command alias="add" access_level="4" is_enabled="true" description="-"/>
+	<admin_command alias="addcube" access_level="6" is_enabled="true" description="-"/>
+	<admin_command alias="addskill" access_level="6" is_enabled="true" description="-"/>
+	<admin_command alias="addtitle" access_level="6" is_enabled="true" description="-"/>
+	<admin_command alias="alliancetome" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="announce" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="announcefaction" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="announcements" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="base" access_level="6" is_enabled="true" description="-"/>
+	<admin_command alias="changerace" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="cleanmail" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="custom_spawn" access_level="6" is_enabled="true" description="-"/>
+	<admin_command alias="damage" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="delete" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="delskill" access_level="5" is_enabled="true" description="-"/>
+	<admin_command alias="dispel" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="dropinfo" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="event" access_level="5" is_enabled="true" description="-"/>
+	<admin_command alias="gag" access_level="1" is_enabled="true" description="-"/>
+	<admin_command alias="go" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="grouptome" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="heal" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="html" access_level="5" is_enabled="true" description="-"/>
+	<admin_command alias="info" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="instance" access_level="6" is_enabled="true" description="-"/>
+	<admin_command alias="invasion" access_level="6" is_enabled="true" description="-"/>
+	<admin_command alias="invis" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="iron" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="invul" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="kick" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="kill" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="kinah" access_level="6" is_enabled="true" description="-"/>
+	<admin_command alias="map" access_level="5" is_enabled="true" description="-"/>
+	<admin_command alias="megaphone" access_level="5" is_enabled="true" description="-"/>
+	<admin_command alias="morph" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="motion" access_level="7" is_enabled="true" description="-"/>
+	<admin_command alias="moveplayertoplayer" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="moveto" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="movetome" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="movetomeall" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="movetonpc" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="movetoobj" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="movetoplayer" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="neutral" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="notice" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="online" access_level="5" is_enabled="true" description="-"/>
+	<admin_command alias="playerinfo" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="quest" access_level="6" is_enabled="true" description="-"/>
+	<admin_command alias="ranking" access_level="6" is_enabled="true" description="-"/>
+	<admin_command alias="remove" access_level="5" is_enabled="true" description="-"/>
+	<admin_command alias="removecd" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="res" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="ring" access_level="5" is_enabled="true" description="-"/>
+	<admin_command alias="prison" access_level="1" is_enabled="true" description="-"/>
+	<admin_command alias="see" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="set" access_level="5" is_enabled="true" description="-"/>
+	<admin_command alias="siege" access_level="5" is_enabled="true" description="-"/>
+	<admin_command alias="spawn" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="speed" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="stat" access_level="5" is_enabled="true" description="-"/>
+	<admin_command alias="sys" access_level="5" is_enabled="true" description="-"/>
+	<admin_command alias="sysmail" access_level="7" is_enabled="true" description="-"/>
+	<admin_command alias="time" access_level="7" is_enabled="true" description="-"/>
+	<admin_command alias="unstuck" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="useskill" access_level="5" is_enabled="true" description="-"/>
+	<admin_command alias="warp" access_level="5" is_enabled="true" description="-"/>
+	<admin_command alias="zone" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="movie" access_level="5" is_enabled="true" description="-"/>
+	<admin_command alias="ban" access_level="3" is_enabled="true" description="-"/>
+	<admin_command alias="player" access_level="3" is_enabled="true" description="-"/>
+</admin_commands>

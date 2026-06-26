@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="utf-8"?>
+<npc_templates xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<npc_template npc_id="600001" level="1" name="Pet 01" name_id="500001" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600002" level="1" name="Pet 02" name_id="500002" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600003" level="1" name="Pet 03" name_id="500003" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600004" level="1" name="Pet 04" name_id="500004" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600005" level="1" name="Pet 05" name_id="500005" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600006" level="1" name="Pet 06" name_id="500006" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600007" level="1" name="Pet 07" name_id="500007" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600008" level="1" name="Pet 08" name_id="500008" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600009" level="1" name="Pet 09" name_id="500009" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600010" level="1" name="Pet 10" name_id="500010" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600011" level="1" name="Pet 11" name_id="500011" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600012" level="1" name="Pet 12" name_id="500012" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600013" level="1" name="Pet 13" name_id="500013" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600014" level="1" name="Pet 14" name_id="500014" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600015" level="1" name="Pet 15" name_id="500015" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600016" level="1" name="Pet 16" name_id="500016" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600017" level="1" name="Pet 17" name_id="500017" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600018" level="1" name="Pet 18" name_id="500018" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600019" level="1" name="Pet 19" name_id="500019" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600020" level="1" name="Pet 20" name_id="500020" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600021" level="1" name="Pet 21" name_id="500021" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600022" level="1" name="Pet 22" name_id="500022" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+	<npc_template npc_id="600023" level="1" name="Pet 23" name_id="500023" height="0.475" title_id="370328" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" race="BROWNIE" tribe="USEALL" type="GENERAL" ai="general" srange="20" adelay="2000" hpgauge="3">
+		<stats maxHp="172" maxXp="114" main_hand_attack="20" main_hand_accuracy="43" pdef="100" mresist="224" power="23" evasion="42" accuracy="93" phys_crit_resist="2">
+			<speeds walk="1.03" group_walk="1.03" run="7" run_fight="5.5" group_run_fight="7"/>
+		</stats>
+		<bound_radius front="0.125" side="0.125" upper="0.475"/>
+	</npc_template>
+
+</npc_templates>

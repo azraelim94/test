@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<achievement_scripts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="achievement_script_data.xsd">
+	<!-- FFA Zinger -->
+	<on_custom_event id="4000" trigger_count="500"/>
+	<!-- FFA Legend -->
+	<on_custom_event id="4001" trigger_count="100"/>
+	<!-- RvR Салага -->
+	<on_custom_event id="4100" trigger_count="50"/>
+	<!-- RvR Вошел во вкус -->
+	<on_custom_event id="4101" trigger_count="50"/>
+	<!-- RvR Убийца -->
+	<on_custom_event id="4102" trigger_count="50"/>
+	<!-- RvR Серийный убийца -->
+	<on_custom_event id="4103" trigger_count="30"/>
+	<!-- RvR Маньяк -->
+	<on_custom_event id="4104" trigger_count="20"/>
+	<!-- Я несу смерть! -->
+	<on_custom_event id="4200" trigger_count="50"/>
+	<!-- Имя нам - легион -->
+	<on_custom_event id="4300" trigger_count="50"/>
+	<!-- Крепкий орешек -->
+	<on_custom_event id="4400" trigger_count="30"/>
+	<!-- Спецназ ур. 1 -->
+	<on_custom_event id="4500" trigger_count="10"/>
+	<!-- Спецназ ур. 2 -->
+	<on_custom_event id="4501" trigger_count="50"/>
+	<!-- Спецназ -->
+	<on_custom_event id="4502" trigger_count="200"/>
+	<!-- Лови топор! ур.1-->
+	<on_custom_event id="4600" trigger_count="10"/>
+	<!-- Лови топор! ур.2-->
+	<on_custom_event id="4601" trigger_count="100"/>
+	<!-- Лови топор! ур.3-->
+	<on_custom_event id="4602" trigger_count="500"/>
+	<!-- А вот и мы! ур. 1-->
+	<on_custom_event id="4700" trigger_count="10"/>
+	<!-- А вот и мы! ур. 2-->
+	<on_custom_event id="4701" trigger_count="100"/>
+	<!-- А вот и мы! ур. 3-->
+	<on_custom_event id="4702" trigger_count="500"/>
+</achievement_scripts>

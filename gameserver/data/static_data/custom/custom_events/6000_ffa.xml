@@ -1,0 +1,379 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custom_events xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="custom_events.xsd">
+	<!-- Тренировочный лагерь Насан -->
+	<custom_event event_id="6000" world_id="300030000" instance_type="FFA" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" group_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" windstream="true" show_brand="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="FFA" announce="Запущен ивент: FFA" dialog="Карта: Лагерь Насан. В этой локации каждый сам за себя. Преместиться?"/>
+			<description language="ENGLISH" name="FFA" announce="Event started: FFA" dialog="Map: Nochasana camp. In this location, everyone is for himself. Prestitious?"/>
+			<description language="CHINA" name="FFA" announce="打开通往FFA位置的门户" dialog="在这个地方，所有玩家都是你的敌人。寄存器？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290933" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290933" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 0-7 ? * *" duration="55" schedule_type="RANDOM_FFA"/>
+		</schedule_group>
+		<registration_properties entry_type="SINGLE" teleport_type="RANDOM" players_required="1" teams_required="0" max_players_required="false" remove_group="true" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="513.0573" y="662.8776" z="331.05484" h="89"/>
+            <point x="518.4002" y="584.7213" z="332.375" h="55"/>
+            <point x="476.39658" y="565.2436" z="336.6418" h="58"/>
+            <point x="425.6549" y="607.5949" z="341.03778" h="56"/>
+            <point x="438.3628" y="655.9853" z="340.81158" h="77"/>
+            <point x="360.3408" y="613.1577" z="360.1692" h="90"/>
+            <point x="324.07336" y="579.1954" z="367.11896" h="112"/>
+            <point x="379.15497" y="551.47394" z="342.26993" h="108"/>
+            <point x="435.67615" y="529.7503" z="342.49814" h="70"/>
+            <point x="365.39948" y="490.07556" z="347.42172" h="79"/>
+            <point x="383.20398" y="503.95987" z="360.21887" h="77"/>
+            <point x="302.6447" y="397.59827" z="368.50992" h="4"/>
+            <point x="351.13525" y="418.67743" z="378.96835" h="90"/>
+            <point x="380.81583" y="408.99695" z="376.82706" h="53"/>
+            <point x="347.48712" y="366.41663" z="377.131" h="88"/>
+            <point x="332.43384" y="274.12164" z="384.55338" h="27"/>
+            <point x="307.84982" y="280.99484" z="392.73172" h="5"/>
+            <point x="303.05298" y="328.77344" z="397.2343" h="114"/>
+            <point x="334.78064" y="299.63773" z="403.3898" h="115"/>
+            <point x="383.606" y="293.8294" z="398.26984" h="38"/>
+		</entry_points>
+	</custom_event>
+	<!-- Храм Удас -->
+	<custom_event event_id="6001" world_id="300150000" instance_type="FFA" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" group_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" windstream="true" show_brand="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="FFA" announce="Запущен ивент: FFA" dialog="Карта: Храм Удас. В этой локации каждый сам за себя. Преместиться?"/>
+			<description language="ENGLISH" name="FFA" announce="Event started: FFA" dialog="Map: Udas Temple. In this location, everyone is for himself. Prestitious?"/>
+			<description language="CHINA" name="FFA" announce="打开通往FFA位置的门户" dialog="在这个地方，所有玩家都是你的敌人。寄存器？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290933" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290933" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 0-7 ? * *" duration="55" schedule_type="RANDOM_FFA"/>
+		</schedule_group>
+		<registration_properties entry_type="SINGLE" teleport_type="RANDOM" players_required="1" teams_required="0" max_players_required="false" remove_group="true" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="636.8975" y="460.26364" z="135.83119" h="29"/>
+            <point x="637.977" y="563.43304" z="131.28926" h="31"/>
+            <point x="636.19116" y="646.69775" z="133.23833" h="91"/>
+            <point x="722.4714" y="666.43506" z="133.30013" h="91"/>
+            <point x="725.7908" y="632.25757" z="132.72668" h="45"/>
+            <point x="770.31146" y="641.8459" z="132.72371" h="59"/>
+            <point x="799.6865" y="567.9028" z="130.52611" h="66"/>
+            <point x="755.9369" y="561.4618" z="130.4098" h="115"/>
+            <point x="817.55273" y="482.6516" z="134.06137" h="58"/>
+            <point x="765.5917" y="484.15726" z="134.53487" h="3"/>
+            <point x="753.5335" y="409.3323" z="132.17885" h="119"/>
+            <point x="777.3894" y="359.3293" z="134.20105" h="89"/>
+            <point x="776.1055" y="280.7396" z="139.32027" h="32"/>
+            <point x="564.6053" y="584.6673" z="130.9488" h="21"/>
+            <point x="526.6401" y="632.0452" z="128.95264" h="52"/>
+            <point x="471.2677" y="600.7744" z="128.59975" h="19"/>
+            <point x="500.0895" y="681.70135" z="125.73964" h="89"/>
+            <point x="541.18604" y="544.87616" z="132.06024" h="60"/>
+            <point x="477.76" y="547.3794" z="134.29193" h="80"/>
+            <point x="513.53784" y="505.7303" z="131.42784" h="62"/>
+            <point x="438.33655" y="455.0663" z="129.11601" h="2"/>
+            <point x="508.69812" y="388.54736" z="134.49503" h="30"/>
+		</entry_points>
+	</custom_event>
+	<!-- Пхас -->
+	<custom_event event_id="6002" world_id="300170000" instance_type="FFA" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" group_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" windstream="true" show_brand="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="FFA" announce="Запущен ивент: FFA" dialog="Карта: Храм Пхасумандир. В этой локации каждый сам за себя. Преместиться?"/>
+			<description language="ENGLISH" name="FFA" announce="Event started: FFA" dialog="Map: Beshmundir Temple. In this location, everyone is for himself. Prestitious?"/>
+			<description language="CHINA" name="FFA" announce="打开通往FFA位置的门户" dialog="在这个地方，所有玩家都是你的敌人。寄存器？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290933" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290933" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 8-14,16-17,21-23 ? * *" duration="55" schedule_type="RANDOM_FFA"/>
+		</schedule_group>
+		<registration_properties entry_type="SINGLE" teleport_type="RANDOM" players_required="1" teams_required="0" max_players_required="false" remove_group="true" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="1214.992" y="497.92166" z="247.11366" h="30"/>
+            <point x="1192.6716" y="529.0879" z="246.72377" h="25"/>
+            <point x="1239.2092" y="553.3682" z="246.72379" h="45"/>
+            <point x="1192.7543" y="620.7028" z="246.72379" h="16"/>
+            <point x="1230.6733" y="652.99756" z="249.8924" h="58"/>
+            <point x="1216.394" y="790.2085" z="263.95175" h="29"/>
+            <point x="1195.636" y="891.16156" z="282.22455" h="30"/>
+            <point x="1240.6963" y="891.42175" z="282.22455" h="30"/>
+            <point x="1298.2029" y="943.8278" z="278.875" h="29"/>
+            <point x="1133.8732" y="939.3581" z="278.75" h="20"/>
+            <point x="1083.1074" y="1021.7148" z="278.875" h="0"/>
+            <point x="1181.4113" y="1064.967" z="278.11185" h="109"/>
+            <point x="1320.5269" y="1020.6367" z="278.5852" h="61"/>
+            <point x="1293.8483" y="1101.4196" z="278.875" h="68"/>
+            <point x="1172.5737" y="1205.2366" z="283.65457" h="104"/>
+            <point x="1417.8705" y="1105.3201" z="286.125" h="25"/>
+            <point x="1417.2351" y="1270.6912" z="302.3796" h="45"/>
+            <point x="1408.4094" y="1457.246" z="307.7928" h="0"/>
+            <point x="1522.5225" y="1366.6302" z="307.79282" h="41"/>
+            <point x="1525.8186" y="1518.6818" z="304.53555" h="111"/>
+            <point x="1574.1978" y="1422.4552" z="304.65973" h="10"/>
+            <point x="1603.0352" y="1592.9182" z="307.0335" h="77"/>
+		</entry_points>
+		<spawns>
+			<!--Барьеры запрета-->
+			<spawn npc_id="701000" respawn_time="295">
+				<spot x="1215.0592" y="482.74164" z="249.15842" h="91"/>
+			</spawn>
+			<spawn npc_id="283803" respawn_time="295" difficult_id="0" custom="true">
+				<spot x="1220.5815" y="462.70538" z="246.74043" h="29"/>
+				<spot x="1209.8203" y="462.3028" z="246.74036" h="30"/>
+			</spawn>
+			<!--Иконки запрета-->
+			<spawn npc_id="702618" respawn_time="1">
+				<spot x="1469.2026" y="472.6492" z="693.1018" h="57"/>
+				<spot x="1346.8553" y="475.89218" z="712.0707" h="58"/>
+				<spot x="1207.0062" y="481.21646" z="779.2455" h="59"/>
+				<spot x="1089.1923" y="484.83398" z="831.6561" h="59"/>
+				<spot x="1042.9266" y="549.2842" z="870.9733" h="38"/>
+				<spot x="1036.7267" y="621.6467" z="885.28766" h="30"/>
+				<spot x="1024.5619" y="686.0991" z="892.4549" h="33"/>
+				<spot x="1013.8897" y="773.54645" z="906.0604" h="31"/>
+				<spot x="1006.8987" y="861.3825" z="923.3869" h="31"/>
+				<spot x="1007.2373" y="951.5573" z="945.30273" h="28"/>
+				<spot x="1011.78296" y="1030.5261" z="968.65045" h="28"/>
+				<spot x="1017.1361" y="1123.3358" z="997.41223" h="28"/>
+				<spot x="1024.6112" y="1227.8083" z="1035.9232" h="31"/>
+				<spot x="1050.2721" y="1308.2695" z="1024.3185" h="21"/>
+				<spot x="1059.3014" y="1377.9991" z="1020.3789" h="26"/>
+				<spot x="1073.127" y="1454.6295" z="1016.578" h="26"/>
+				<spot x="1082.7903" y="1545.466" z="1012.07715" h="26"/>
+				<spot x="1095.4236" y="1615.3008" z="1008.6131" h="26"/>
+				<spot x="1109.817" y="1694.816" z="1004.6687" h="26"/>
+				<spot x="1122.9987" y="1766.9803" z="1001.782" h="26"/>
+				<spot x="1264.6862" y="1771.8605" z="1006.839" h="118"/>
+				<spot x="1403.0756" y="1763.3497" z="995.7085" h="118"/>
+				<spot x="1539.6946" y="1732.308" z="985.0756" h="114"/>
+				<spot x="1660.6456" y="1714.7654" z="975.9276" h="115"/>
+				<spot x="1782.7009" y="1689.8105" z="966.70435" h="114"/>
+				<spot x="1789.657" y="1624.8982" z="956.36584" h="81"/>
+				<spot x="1785.688" y="1522.557" z="942.49384" h="88"/>
+				<spot x="1782.4314" y="1427.6788" z="918.3198" h="88"/>
+				<spot x="1773.2213" y="1332.0366" z="890.4021" h="85"/>
+				<spot x="1757.2944" y="1237.6108" z="861.9591" h="85"/>
+				<spot x="1738.4001" y="1150.7389" z="835.6662" h="85"/>
+				<spot x="1701.1757" y="1044.5936" z="802.4292" h="83"/>
+				<spot x="1664.2516" y="961.2347" z="809.05365" h="82"/>
+				<spot x="1630.4493" y="884.2158" z="813.8631" h="82"/>
+				<spot x="1593.7645" y="800.6224" z="819.08276" h="82"/>
+				<spot x="1558.5662" y="712.0642" z="824.7382" h="83"/>
+				<spot x="1529.998" y="640.11725" z="825.1245" h="82"/>
+				<spot x="1496.5574" y="552.9633" z="824.6288" h="82"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<!-- Эншар -->
+	<custom_event event_id="6003" world_id="220080000" instance_type="FFA" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" group_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" windstream="true" show_brand="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="FFA" announce="Запущен ивент: FFA" dialog="Карта: Эншар. В этой локации каждый сам за себя. Преместиться?"/>
+			<description language="ENGLISH" name="FFA" announce="Event started: FFA" dialog="Map: Enshar. In this location, everyone is for himself. Prestitious?"/>
+			<description language="CHINA" name="FFA" announce="打开通往FFA位置的门户" dialog="在这个地方，所有玩家都是你的敌人。寄存器？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290933" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290933" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 8-14,16-17,21-23 ? * *" duration="55" schedule_type="RANDOM_FFA"/>
+		</schedule_group>
+		<registration_properties entry_type="SINGLE" teleport_type="RANDOM" players_required="1" teams_required="0" max_players_required="false" remove_group="true" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="2863.7043" y="1891.585" z="249.43434" h="33"/>
+            <point x="2808.6826" y="1956.8805" z="227.97485" h="30"/>
+            <point x="2795.8435" y="2023.9978" z="216.74036" h="19"/>
+            <point x="2857.756" y="2075.2664" z="211.09158" h="47"/>
+            <point x="2679.6953" y="2021.6163" z="203.93213" h="27"/>
+            <point x="2732.4106" y="2101.3489" z="199.89003" h="18"/>
+            <point x="2797.0286" y="2134.3406" z="199.33243" h="40"/>
+            <point x="2788.2515" y="2252.5068" z="186.89096" h="40"/>
+            <point x="2793.5571" y="2341.0205" z="181.93622" h="38"/>
+            <point x="2894.174" y="2408.901" z="176.625" h="43"/>
+            <point x="2786.9246" y="2465.4443" z="178.375" h="39"/>
+            <point x="2820.936" y="2507.2651" z="189.64229" h="48"/>
+            <point x="2879.2834" y="2547.3374" z="176.5" h="40"/>
+            <point x="2767.8074" y="2597.661" z="186.80853" h="55"/>
+            <point x="2666.1008" y="2591.7654" z="186.6187" h="53"/>
+            <point x="2651.088" y="2710.156" z="203.01843" h="87"/>
+            <point x="2687.3406" y="2771.8984" z="204.54121" h="78"/>
+            <point x="2489.046" y="2643.6921" z="181.0" h="115"/>
+            <point x="2558.973" y="2647.8962" z="181.0" h="107"/>
+            <point x="2623.8909" y="2491.2822" z="194.02164" h="107"/>
+            <point x="2653.6484" y="2386.4504" z="195.98143" h="106"/>
+            <point x="2662.7742" y="2255.9426" z="208.04929" h="115"/>
+            <point x="2705.939" y="2134.8372" z="214.25" h="20"/>
+		</entry_points>
+		<spawns>
+			<!--Барьеры запрета-->
+			<spawn npc_id="701000" respawn_time="295">
+				<spot x="2868.788" y="1840.6572" z="257.45892" h="86"/>
+				<spot x="2529.7444" y="2448.3318" z="183.26134" h="81"/>
+				<spot x="2534.3923" y="2455.9878" z="185.406" h="78"/>
+				<spot x="2539.8286" y="2462.4868" z="187.51064" h="76"/>
+			</spawn>
+			<spawn npc_id="283803" respawn_time="295" difficult_id="0" custom="true">
+				<spot x="2860.03" y="1819.7882" z="260.4944" h="23"/>
+				<spot x="2873.8018" y="1819.7432" z="258.89978" h="33"/>
+			</spawn>
+			<!--Иконки запрета-->
+			<spawn npc_id="702618" respawn_time="1">
+				<spot x="2961.9546" y="1809.6022" z="369.8357" h="59"/>
+				<spot x="2872.004" y="1807.3723" z="409.1519" h="58"/>
+				<spot x="2750.1777" y="1812.971" z="461.8684" h="59"/>
+				<spot x="2651.2595" y="1861.8586" z="517.9455" h="37"/>
+				<spot x="2636.202" y="1935.5857" z="535.1779" h="33"/>
+				<spot x="2617.1653" y="1997.9386" z="548.9962" h="38"/>
+				<spot x="2586.4724" y="2063.3616" z="562.2587" h="38"/>
+				<spot x="2552.4607" y="2134.497" z="576.4044" h="38"/>
+				<spot x="2524.7415" y="2211.1938" z="591.0423" h="29"/>
+				<spot x="2493.653" y="2278.6685" z="584.14764" h="36"/>
+				<spot x="2466.2593" y="2360.3843" z="576.8826" h="36"/>
+				<spot x="2438.6443" y="2442.4678" z="569.5825" h="36"/>
+				<spot x="2409.872" y="2527.9897" z="561.9766" h="36"/>
+				<spot x="2370.021" y="2606.3389" z="554.31665" h="39"/>
+				<spot x="2333.3767" y="2683.7168" z="547.06506" h="38"/>
+				<spot x="2297.7773" y="2762.5427" z="539.7743" h="38"/>
+				<spot x="2344.827" y="2822.4219" z="531.9417" h="9"/>
+				<spot x="2428.9438" y="2880.4434" z="521.14996" h="9"/>
+				<spot x="2516.3704" y="2918.9922" z="512.7744" h="7"/>
+				<spot x="2606.6672" y="2965.302" z="501.14282" h="9"/>
+				<spot x="2718.3997" y="2937.0696" z="483.92816" h="107"/>
+				<spot x="2818.293" y="2864.8657" z="473.50223" h="106"/>
+				<spot x="2891.098" y="2793.8442" z="461.01965" h="101"/>
+				<spot x="2943.4465" y="2692.3772" z="431.00018" h="98"/>
+				<spot x="2976.6223" y="2582.398" z="404.15417" h="92"/>
+				<spot x="2985.3972" y="2489.486" z="382.85373" h="90"/>
+				<spot x="2993.9868" y="2408.9934" z="368.68005" h="88"/>
+				<spot x="2992.5928" y="2321.0068" z="358.88422" h="90"/>
+				<spot x="2994.148" y="2228.3206" z="367.4327" h="90"/>
+				<spot x="2995.8252" y="2137.37" z="380.84332" h="90"/>
+				<spot x="2997.8103" y="2035.6663" z="395.84033" h="90"/>
+				<spot x="3000.4578" y="1949.9896" z="408.4773" h="90"/>
+				<spot x="3002.7112" y="1877.0675" z="419.2331" h="90"/>
+			</spawn>
+		</spawns>
+	</custom_event>
+	<custom_event event_id="6004" world_id="302200000" instance_type="FFA" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" group_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" windstream="true" show_brand="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="FFA" announce="Запущен ивент: FFA" dialog="Карта: Поле битвы Элизиума. В этой локации каждый сам за себя. Преместиться?"/>
+			<description language="ENGLISH" name="FFA" announce="Event started: FFA" dialog="Map: Sanctum. In this location, everyone is for himself. Prestitious?"/>
+			<description language="CHINA" name="FFA" announce="打开通往FFA位置的门户" dialog="在这个地方，所有玩家都是你的敌人。寄存器？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290933" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290933" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 8-14,16-17,21-23 ? * *" duration="55" schedule_type="RANDOM_FFA"/>
+		</schedule_group>
+		<registration_properties entry_type="SINGLE" teleport_type="RANDOM" players_required="1" teams_required="0" max_players_required="false" remove_group="true" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="1337.8284" y="1511.3804" z="569.03876" h="119"/>
+            <point x="1364.5397" y="1538.5382" z="569.03827" h="93"/>
+            <point x="1384.7847" y="1403.295" z="573.30664" h="10"/>
+            <point x="1492.9152" y="1396.3846" z="571.4734" h="20"/>
+            <point x="1578.2269" y="1370.9103" z="565.33795" h="33"/>
+            <point x="1590.9083" y="1536.2262" z="573.0001" h="67"/>
+            <point x="1608.2065" y="1511.2479" z="573.62946" h="59"/>
+            <point x="1656.7079" y="1439.788" z="549.3971" h="29"/>
+            <point x="1575.8143" y="1479.1912" z="572.87195" h="46"/>
+            <point x="1654.5016" y="1616.1147" z="548.74036" h="96"/>
+            <point x="1863.9478" y="1418.0876" z="590.0084" h="27"/>
+            <point x="1867.4017" y="1553.458" z="590.1696" h="30"/>
+            <point x="1918.1246" y="1585.8098" z="590.01337" h="92"/>
+            <point x="1992.9199" y="1511.5873" z="581.3753" h="62"/>
+		</entry_points>
+	</custom_event>
+	<custom_event event_id="6010" world_id="400030000" instance_type="FFA" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" group_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" windstream="true" show_brand="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="FFA Night" announce="Запущен ивент: FFA Night" dialog="Карта: Святилище Атраксы. В этой локации каждый сам за себя. Преместиться?"/>
+			<description language="ENGLISH" name="FFA Night" announce="Event started: FFA Night" dialog="Map: Transidium Annex. In this location, everyone is for himself. Prestitious?"/>
+			<description language="CHINA" name="FFA" announce="打开通往FFA位置的门户" dialog="在这个地方，所有玩家都是你的敌人。寄存器？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290947" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290947" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 8-14,16-17,21-23 ? * *" duration="55" schedule_type="RANDOM_FFA"/>
+		</schedule_group>
+		<registration_properties entry_type="SINGLE" teleport_type="RANDOM" players_required="1" teams_required="0" max_players_required="false" remove_group="true" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="509.8545" y="334.50238" z="683.0075" h="29"/>
+            <point x="336.29837" y="512.57526" z="683.0149" h="0"/>
+            <point x="507.9477" y="695.714" z="683.0075" h="89"/>
+            <point x="640.06915" y="644.30237" z="688.869" h="74"/>
+            <point x="508.00092" y="695.98956" z="683.0075" h="90"/>
+            <point x="371.5847" y="650.39026" z="688.8765" h="104"/>
+            <point x="372.75244" y="376.94534" z="688.8765" h="15"/>
+            <point x="645.44354" y="377.18616" z="688.8765" h="45"/>
+            <point x="479.57904" y="588.1072" z="677.63684" h="75"/>
+            <point x="438.08618" y="543.35974" z="677.7846" h="93"/>
+            <point x="436.53073" y="484.6611" z="677.4716" h="99"/>
+            <point x="479.3193" y="443.10965" z="677.8144" h="2"/>
+            <point x="541.968" y="439.97" z="677.2774" h="11"/>
+            <point x="581.4276" y="479.38556" z="677.79596" h="30"/>
+            <point x="582.20776" y="543.95465" z="677.3409" h="40"/>
+            <point x="541.7603" y="583.36664" z="677.7547" h="68"/>
+            <point x="540.63885" y="512.8214" z="674.97894" h="58"/>
+            <point x="478.02655" y="512.7196" z="674.9762" h="119"/>
+            <point x="509.60263" y="480.08154" z="674.9705" h="31"/>
+            <point x="509.7123" y="543.60297" z="674.9798" h="89"/>
+		</entry_points>
+	</custom_event>
+	<custom_event event_id="6011" world_id="301120000" instance_type="FFA" hide_info="true" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" group_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" windstream="true" show_brand="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="FFA Night" announce="Запущен ивент: FFA Night" dialog="Карта: Поле битвы Камар. В этой локации каждый сам за себя. Преместиться?"/>
+			<description language="ENGLISH" name="FFA Night" announce="Event started: FFA Night" dialog="Map: Kamar Battlefield. In this location, everyone is for himself. Prestitious?"/>
+			<description language="CHINA" name="FFA" announce="打开通往FFA位置的门户" dialog="在这个地方，所有玩家都是你的敌人。寄存器？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290947" x="1551.022" y="1496.5239" z="565.8589" h="57"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290947" x="1285.2549" y="1345.0659" z="204.42003" h="91"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 8-14,16-17,21-23 ? * *" duration="55" schedule_type="RANDOM_FFA"/>
+		</schedule_group>
+		<registration_properties entry_type="SINGLE" teleport_type="RANDOM" players_required="1" teams_required="0" max_players_required="false" remove_group="true" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="1504.3425" y="1554.8828" z="610.7626" h="72"/>
+            <point x="1565.3146" y="1396.6553" z="597.0351" h="47"/>
+            <point x="1448.9026" y="1352.8654" z="604.3209" h="42"/>
+            <point x="1454.417" y="1378.522" z="604.3741" h="70"/>
+            <point x="1423.6952" y="1356.5945" z="604.3741" h="25"/>
+            <point x="1398.9536" y="1355.7598" z="598.5797" h="12"/>
+            <point x="1457.4526" y="1400.2258" z="598.5798" h="73"/>
+            <point x="1416.2191" y="1242.2034" z="586.5966" h="52"/>
+            <point x="1317.2828" y="1282.511" z="593.75" h="10"/>
+            <point x="1395.0209" y="1302.5464" z="594.48566" h="69"/>
+            <point x="1237.4418" y="1371.3743" z="611.2505" h="10"/>
+            <point x="1320.1777" y="1670.0457" z="599.01355" h="67"/>
+            <point x="1281.8837" y="1689.1499" z="593.6512" h="61"/>
+            <point x="1185.2332" y="1607.1155" z="598.625" h="7"/>
+            <point x="1196.2279" y="1653.1157" z="593.6512" h="2"/>
+            <point x="1275.7947" y="1596.7888" z="587.0757" h="101"/>
+            <point x="1364.8864" y="1467.9037" z="599.7256" h="40"/>
+            <point x="1315.4141" y="1536.4427" z="594.4299" h="102"/>
+		</entry_points>
+	</custom_event>
+</custom_events>

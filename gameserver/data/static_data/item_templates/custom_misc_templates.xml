@@ -1,0 +1,1806 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<item_templates>
+	<item_template id="188509951" name="[Свиток действий] Катание на коньках (1 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901593" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="34" run="35" jump="36" rest="37" minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="188509952" name="[Emotion Card] The Dragon's Set (1 Day)" level="1" cName="add_customize_motion_brucelee_01_30day" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901595" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="11" run="12" jump="13" rest="14" minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="188509953" name="[Свиток действий] Хорошая прогулка (1 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901597" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="39" minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509954" name="[Свиток действий] Концентрация энергии (1 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901599" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="32" minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509955" name="[Свиток действий] Удивительное путешествие (1 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901601" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="33" minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509956" name="[Свиток действий] Счастливое время (1 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901603" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="41" minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509957" name="[Свиток действий] Гроб (1 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901605" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation rest="43" minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509958" name="[Свиток действий] Мечта о полете (1 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901607" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="48" minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509959" name="[Свиток действий] Любование одуванчиком (1 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901609" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="42" minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509960" name="[Свиток действий] 11-я годовщина (1 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901611" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="44" minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509961" name="[Свиток действий] Воздушный шар (1 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901613" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="47" minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509962" name="[Свиток действий] Зимний отдых (1 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901615" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation rest="49" minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509963" name="[Свиток действий] Гость на свадьбе (1 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901617" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="40" minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509912" name="[Свиток действий] Зимний отдых (30 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898289" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation rest="49" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509913" name="[Свиток действий] Гость на свадьбе (30 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898291" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="40" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509911" name="[Свиток действий] Огненное колесо (30 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898287" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="50" run="51" jump="52" rest="53" minutes="43201"/>
+		</actions>
+	</item_template>
+	<item_template id="188509901" name="[Свиток действий] Катание на коньках (30 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898267" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="34" run="35" jump="36" rest="37" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="188509902" name="[Свиток действий] Хорошая прогулка (30 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898269" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="39" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509903" name="[Свиток действий] Концентрация энергии (30 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898271" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="32" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509904" name="[Свиток действий] Удивительное путешествие (30 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898273" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="33" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509905" name="[Свиток действий] Счастливое время (30 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898275" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="41" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509906" name="[Свиток действий] Гроб (30 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898277" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation rest="43" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509907" name="[Свиток действий] Мечта о полете (30 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898279" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="48" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509908" name="[Свиток действий] Любование одуванчиком (30 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898281" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="42" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509909" name="[Свиток действий] 11-я годовщина (30 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898283" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="44" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="188509910" name="[Свиток действий] Воздушный шар (30 дней)" level="1" cName="custom_item" mask="4160" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898285" activate_target="STANDALONE" activate_count="1" expire_time="1441">
+		<actions>
+			<animation idle="47" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="3"/>
+	</item_template>
+	<item_template id="160019101" name="[Физ.] Конфеты фиолетового пингвина" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898091" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9733"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019102" name="[Физ.] Конфеты красного пингвина" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898093" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9734"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019103" name="[Физ.] Конфеты желтого пингвина" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898095" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9735"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019104" name="[Физ.] Конфеты зеленого пингвина" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898097" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9736"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019105" name="[Физ.] Конфеты непобедимого панды" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898099" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9737"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019106" name="[Физ.] Конфеты мудрого дракона" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898101" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9738"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019107" name="[Физ.] Конфеты розового тигра" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898103" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9739"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019108" name="[Физ.] Конфеты желтого тигра" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898105" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9740"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019109" name="[Физ.] Конфеты железяки айона" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898107" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9741"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019110" name="[Физ.] Конфеты лорда-заступника" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898109" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9742"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019111" name="[Физ.] Конфеты надежного дино" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898111" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9743"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019112" name="[Физ.] Конфеты белого медведя" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898113" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9744"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019201" name="[Маг.] Конфеты фиолетового пингвина" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898115" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9745"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019202" name="[Маг.] Конфеты красного пингвина" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898117" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9746"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019203" name="[Маг.] Конфеты желтого пингвина" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898119" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9747"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019204" name="[Маг.] Конфеты зеленого пингвина" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898121" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9748"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019205" name="[Маг.] Конфеты непобедимого панды" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898123" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9749"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019206" name="[Маг.] Конфеты мудрого дракона" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898125" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9750"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019207" name="[Маг.] Конфеты розового тигра" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898127" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9751"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019208" name="[Маг.] Конфеты желтого тигра" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898129" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9752"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019209" name="[Маг.] Конфеты железяки айона" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898131" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9753"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019210" name="[Маг.] Конфеты лорда-заступника" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898133" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9754"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019211" name="[Маг.] Конфеты надежного дино" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898135" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9755"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019212" name="[Маг.] Конфеты белого медведя" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898137" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9756"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019301" name="[Физ.] Конфеты фиолетового пингвина" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898139" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9757"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019302" name="[Физ.] Конфеты красного пингвина" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898141" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9758"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019303" name="[Физ.] Конфеты желтого пингвина" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898143" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9759"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019304" name="[Физ.] Конфеты зеленого пингвина" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898145" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9760"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019305" name="[Физ.] Конфеты непобедимого панды" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898147" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9761"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019306" name="[Физ.] Конфеты мудрого дракона" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898149" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9762"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019307" name="[Физ.] Конфеты розового тигра" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898151" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9763"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019308" name="[Физ.] Конфеты желтого тигра" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898153" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9764"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019309" name="[Физ.] Конфеты железяки айона" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898155" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9765"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019310" name="[Физ.] Конфеты лорда-заступника" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898157" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9766"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019311" name="[Физ.] Конфеты надежного дино" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898159" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9767"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019312" name="[Физ.] Конфеты белого медведя" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898161" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9768"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019401" name="[Маг.] Конфеты фиолетового пингвина" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898163" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9769"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019402" name="[Маг.] Конфеты красного пингвина" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898165" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9770"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019403" name="[Маг.] Конфеты желтого пингвина" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898167" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9771"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019404" name="[Маг.] Конфеты зеленого пингвина" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898169" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9772"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019405" name="[Маг.] Конфеты непобедимого панды" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898171" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9773"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019406" name="[Маг.] Конфеты мудрого дракона" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898173" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9774"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019407" name="[Маг.] Конфеты розового тигра" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898175" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9775"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019408" name="[Маг.] Конфеты желтого тигра" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898177" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9776"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019409" name="[Маг.] Конфеты железяки айона" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898179" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9777"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019410" name="[Маг.] Конфеты лорда-заступника" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898181" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9778"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019411" name="[Маг.] Конфеты надежного дино" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898183" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9779"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019412" name="[Маг.] Конфеты белого медведя" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898185" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9780"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="20"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019501" name="[Физ.] Конфеты пиксельного очаровашки" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898187" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9781"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019502" name="[Физ.] Конфеты пиксельного малыша" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898189" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9782"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019503" name="[Физ.] Конфеты Пьеро" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898191" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9783"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019504" name="[Физ.] Конфеты шута" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898193" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9784"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019505" name="[Физ.] Конфеты кота" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898195" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9785"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019506" name="[Физ.] Конфеты овечки" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898197" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9786"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019507" name="[Физ.] Конфеты кролика" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898199" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9787"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019508" name="[Физ.] Конфеты чихуахуа" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898201" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9788"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019509" name="[Физ.] Конфеты шпица" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898203" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9789"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019510" name="[Физ.] Конфеты пустынной лисы" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898205" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9790"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019601" name="[Маг.] Конфеты пиксельного очаровашки" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898207" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9791"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019602" name="[Маг.] Конфеты пиксельного малыша" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898209" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9792"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019603" name="[Маг.] Конфеты Пьеро" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898211" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9793"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019604" name="[Маг.] Конфеты шута" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898213" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9794"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019605" name="[Маг.] Конфеты кота" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898215" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9795"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019606" name="[Маг.] Конфеты овечки" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898217" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9796"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019607" name="[Маг.] Конфеты кролика" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898219" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9797"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019608" name="[Маг.] Конфеты чихуахуа" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898221" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9798"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019609" name="[Маг.] Конфеты шпица" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898223" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9799"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019610" name="[Маг.] Конфеты пустынной лисы" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ELYOS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898225" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9800"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019701" name="[Физ.] Конфеты пиксельного очаровашки" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898227" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9801"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019702" name="[Физ.] Конфеты пиксельного малыша" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898229" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9802"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019703" name="[Физ.] Конфеты Пьеро" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898231" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9803"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019704" name="[Физ.] Конфеты шута" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898233" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9804"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019705" name="[Физ.] Конфеты кота" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898235" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9805"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019706" name="[Физ.] Конфеты овечки" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898237" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9806"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019707" name="[Физ.] Конфеты кролика" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898239" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9807"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019708" name="[Физ.] Конфеты чихуахуа" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898241" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9808"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019709" name="[Физ.] Конфеты шпица" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898243" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9809"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019710" name="[Физ.] Конфеты пустынной лисы" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898245" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9810"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019801" name="[Маг.] Конфеты пиксельного очаровашки" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898247" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9811"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019802" name="[Маг.] Конфеты пиксельного малыша" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898249" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9812"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019803" name="[Маг.] Конфеты Пьеро" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898251" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9813"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019804" name="[Маг.] Конфеты шута" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898253" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9814"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019805" name="[Маг.] Конфеты кота" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898255" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9815"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019806" name="[Маг.] Конфеты овечки" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898257" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9816"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019807" name="[Маг.] Конфеты кролика" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898259" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9817"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019808" name="[Маг.] Конфеты чихуахуа" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898261" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9818"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019809" name="[Маг.] Конфеты шпица" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898263" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9819"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="160019810" name="[Маг.] Конфеты пустынной лисы" level="50" cName="custom_item" mask="12410" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="ASMODIANS" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898265" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<skilluse level="1" skillid="9820"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="4"/>
+		<uselimits usedelay="2000" usedelayid="24"/>
+	</item_template>
+	<item_template id="152229001" name="Рецепт: Усиленный свиток м. крит. удара" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898045" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109001"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229002" name="Рецепт: Усиленный свиток ф. крит. удара" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898047" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109002"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229003" name="Рецепт: Усиленный свиток блока м. крит. удара" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898049" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109003"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229004" name="Рецепт: Усиленный свиток блока ф. крит. удара" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898051" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109004"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229005" name="Рецепт: Усиленный свиток воды" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898053" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109005"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229006" name="Рецепт: Усиленный свиток огня" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898055" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109006"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229007" name="Рецепт: Усиленный свиток воздуха" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898057" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109007"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229008" name="Рецепт: Усиленный свиток земли" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898059" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109008"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229009" name="Рецепт: Усиленный свиток полной защиты от стихий" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898061" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109009"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229010" name="Рецепт: Усиленный свиток поглощения урона" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898063" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109010"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229011" name="Рецепт: Усиленный свиток отмены магии" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898065" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109011"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229012" name="Рецепт: Прохладная газировка" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898067" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109012"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229013" name="Рецепт: Вкусная острая курочка" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898069" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109013"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229014" name="Рецепт: Вкусная курочка на ужин" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898071" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109014"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229015" name="Рецепт: Вкусное мясо на пару с базиликом" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898073" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109015"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229016" name="Рецепт: Вкусный омлет с сыром" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898075" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109016"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229017" name="Рецепт: Вкусный сладкий салат" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898077" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109017"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229018" name="Рецепт: Вкусный салат на ужин" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898079" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109018"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229019" name="Рецепт: Вкусный омлет со сливами" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898081" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109019"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229020" name="Рецепт: Вкусные вареные сливы" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898083" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109020"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229021" name="Рецепт: Вкусное мясо с пепенто в масле" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898085" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109021"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229022" name="Рецепт: Вкусный салат императора" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898087" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109022"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="152229023" name="Рецепт: Вкусное мясо в кляре" level="60" cName="custom_item" mask="12414" max_stack_count="20" item_group="RECIPE" drop="true" item_type="NORMAL" quality="UNIQUE" price="596448" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898089" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<craftlearn recipeid="155109023"/>
+		</actions>
+		<uselimits usedelayid="52"/>
+	</item_template>
+	<item_template id="169409001" name="Плотная эфирная бумага" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898005"/>
+	<item_template id="169409002" name="Сверкающий золотой порошок" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898007"/>
+	<item_template id="169409003" name="Сверкающий платиновый порошок" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898009"/>
+	<item_template id="169409004" name="Смешанный стихийный порошок" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898011"/>
+	<item_template id="169409005" name="Магический порошок" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898013"/>
+	<item_template id="169409006" name="Частица эфирной воды" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898015"/>
+	<item_template id="169409007" name="Частица эфирного огня" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898017"/>
+	<item_template id="169409008" name="Частица эфирного ветра" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898019"/>
+	<item_template id="169409009" name="Частица эфирной земли" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898021"/>
+	<item_template id="169409010" name="Очищенная сладкая вода" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898023"/>
+	<item_template id="169409011" name="Куриное мясо" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898025"/>
+	<item_template id="169409012" name="Драконье мясо" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898027"/>
+	<item_template id="169409013" name="Острый перец" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898029"/>
+	<item_template id="169409014" name="Сладкий перец" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898031"/>
+	<item_template id="169409015" name="Базилик" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898033"/>
+	<item_template id="169409016" name="Свежая брокколи" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898035"/>
+	<item_template id="169409017" name="Твердый сыр" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898037"/>
+	<item_template id="169409018" name="Сырое яйцо" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898039"/>
+	<item_template id="169409019" name="Спелая слива" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898041"/>
+	<item_template id="169409020" name="Спелая тыква" level="65" cName="custom_item" mask="28798" max_stack_count="10000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="50000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1898043"/>
+	<item_template id="188059101" name="Пакет привилегий Завоеватель (1 д.)" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897527" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059102" name="Пакет привилегий Завоеватель (14 д.)" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897529" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059103" name="Пакет привилегий Завоеватель (30 д.)" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897531" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059104" name="Пакет привилегий Собиратель (1 д.)" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897533" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059105" name="Пакет привилегий Собиратель (14 д.)" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897535" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059106" name="Пакет привилегий Собиратель (30 д.)" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897537" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059107" name="Мешок с конфетами элийца" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897539" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="1"/>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059108" name="Мешок с конфетами асмодианина" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897541" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="1"/>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059109" name="Передаваемый мешок\сундук 09" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897543" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059110" name="Передаваемый мешок\сундук 10" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897545" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059111" name="Передаваемый мешок\сундук 11" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897547" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059112" name="Передаваемый мешок\сундук 12" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897549" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059113" name="Передаваемый мешок\сундук 13" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897551" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059114" name="Передаваемый мешок\сундук 14" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897553" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059115" name="Передаваемый мешок\сундук 15" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897555" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059116" name="Передаваемый мешок\сундук 16" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897557" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059117" name="Передаваемый мешок\сундук 17" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897559" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059118" name="Передаваемый мешок\сундук 18" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897561" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059119" name="Передаваемый мешок\сундук 19" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897563" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059120" name="Передаваемый мешок\сундук 20" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897565" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059121" name="Передаваемый мешок\сундук 21" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897567" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059122" name="Передаваемый мешок\сундук 22" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897569" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059123" name="Передаваемый мешок\сундук 23" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897571" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059124" name="Передаваемый мешок\сундук 24" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897573" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059125" name="Передаваемый мешок\сундук 25" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897575" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059126" name="Передаваемый мешок\сундук 26" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897577" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059127" name="Передаваемый мешок\сундук 27" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897579" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059128" name="Передаваемый мешок\сундук 28" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897581" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059129" name="Передаваемый мешок\сундук 29" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897583" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059130" name="Передаваемый мешок\сундук 30" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897585" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059131" name="Передаваемый мешок\сундук 31" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897587" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059132" name="Передаваемый мешок\сундук 32" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897589" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059133" name="Передаваемый мешок\сундук 33" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897591" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059134" name="Передаваемый мешок\сундук 34" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897593" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059135" name="Передаваемый мешок\сундук 35" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897595" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059136" name="Передаваемый мешок\сундук 36" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897597" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059137" name="Передаваемый мешок\сундук 37" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897599" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059138" name="Передаваемый мешок\сундук 38" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897601" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059139" name="Передаваемый мешок\сундук 39" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897603" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059140" name="Передаваемый мешок\сундук 40" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897605" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059141" name="Передаваемый мешок\сундук 41" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897607" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059142" name="Передаваемый мешок\сундук 42" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897609" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059143" name="Передаваемый мешок\сундук 43" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897611" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059144" name="Передаваемый мешок\сундук 44" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897613" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059145" name="Передаваемый мешок\сундук 45" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897615" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059146" name="Передаваемый мешок\сундук 46" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897617" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059147" name="Передаваемый мешок\сундук 47" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897619" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059148" name="Передаваемый мешок\сундук 48" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897621" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059149" name="Передаваемый мешок\сундук 49" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897623" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059150" name="Передаваемый мешок\сундук 50" level="1" cName="custom_item" mask="12414" max_stack_count="100" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897625" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="88"/>
+	</item_template>
+	<item_template id="188059201" name="Ознакомительный мешочек с валютой" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897627" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059202" name="Сундук с наградой инструктора" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897629" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059203" name="Невзрачный ящик фортуны" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897631" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000180" price="150"/>
+		</tradein_list>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059204" name="Хороший ящик фортуны" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897633" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000180" price="500"/>
+		</tradein_list>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059205" name="Блестящий ящик фортуны" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897635" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000180" price="1500"/>
+		</tradein_list>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059206" name="Сияющий ящик фортуны" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897637" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000178" price="25"/>
+		</tradein_list>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059207" name="Мешок со случайными расходниками" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897639" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059208" name="Ящик с героическим маунтом" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897641" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059209" name="Ящик с героическим питомцем" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897643" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059210" name="Ящик с героическим титулом" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897645" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059211" name="Ящик с реликтовым маунтом" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897647" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059212" name="Ящик с реликтовым питомцем" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897649" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059213" name="Ящик с реликтовым титулом" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897651" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059214" name="Ящик с новыми движениями" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897653" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059215" name="Ящик со случайным новым ремоделом" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897655" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059216" name="Карта 1" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897657" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059217" name="Карта 2" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897659" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="100" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059218" name="Карта 3" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897661" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="100" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059219" name="Карта 4" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897663" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="100" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059220" name="Карта 5" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897665" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="100" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059221" name="Карта 6" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897667" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="100" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059222" name="Мешочек с наградой за онлайн" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897669" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="100" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059223" name="Небольшая урна с призрачной пылью" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897671" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000143" price="300"/>
+		</tradein_list>
+		<uselimits usedelay="100" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059224" name="Урна с призрачной пылью" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897673" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000325" price="300"/>
+		</tradein_list>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059225" name="Большая урна с призрачной пылью" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897675" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<tradein_list>
+			<tradein_item id="186000177" price="500"/>
+		</tradein_list>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059226" name="Редкий мешочек участника сражений" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="COMMON" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897677" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059227" name="Уникальный мешочек участника сражений" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897679" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059228" name="Героический мешочек участника сражений" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897681" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059229" name="Мифический мешочек участника сражений" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897683" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059230" name="Реликтовый мешочек участника сражений" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897685" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059231" name="Непередаваемый мешок\сундук 31" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897687" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059232" name="Непередаваемый мешок\сундук 32" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897689" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059233" name="Непередаваемый мешок\сундук 33" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897691" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059234" name="Непередаваемый мешок\сундук 34" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897693" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059235" name="Непередаваемый мешок\сундук 35" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897695" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059236" name="Непередаваемый мешок\сундук 36" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897697" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059237" name="Непередаваемый мешок\сундук 37" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897699" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059238" name="Непередаваемый мешок\сундук 38" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897701" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059239" name="Непередаваемый мешок\сундук 39" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897703" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059240" name="Непередаваемый мешок\сундук 40" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897705" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059241" name="Непередаваемый мешок\сундук 41" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897707" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059242" name="Непередаваемый мешок\сундук 42" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897709" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059243" name="Непередаваемый мешок\сундук 43" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897711" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059244" name="Непередаваемый мешок\сундук 44" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897713" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059245" name="Непередаваемый мешок\сундук 45" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897715" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059246" name="Непередаваемый мешок\сундук 46" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897717" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059247" name="Непередаваемый мешок\сундук 47" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897719" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059248" name="Непередаваемый мешок\сундук 48" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897721" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059249" name="Непередаваемый мешок\сундук 49" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897723" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059250" name="Непередаваемый мешок\сундук 50" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897725" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059251" name="Непередаваемый мешок\сундук 51" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904441" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059252" name="Непередаваемый мешок\сундук 52" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904443" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059253" name="Непередаваемый мешок\сундук 53" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904445" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059254" name="Непередаваемый мешок\сундук 54" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904447" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059255" name="Непередаваемый мешок\сундук 55" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904449" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059256" name="Непередаваемый мешок\сундук 56" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904451" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059257" name="Непередаваемый мешок\сундук 57" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904453" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059258" name="Непередаваемый мешок\сундук 58" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904455" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059259" name="Непередаваемый мешок\сундук 59" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904457" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059260" name="Непередаваемый мешок\сундук 60" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904459" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059261" name="Непередаваемый мешок\сундук 61" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904461" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059262" name="Непередаваемый мешок\сундук 62" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904463" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059263" name="Непередаваемый мешок\сундук 63" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904465" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059264" name="Непередаваемый мешок\сундук 64" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904467" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059265" name="Непередаваемый мешок\сундук 65" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904469" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059266" name="Непередаваемый мешок\сундук 66" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904471" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059267" name="Непередаваемый мешок\сундук 67" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904473" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059268" name="Непередаваемый мешок\сундук 68" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904475" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059269" name="Непередаваемый мешок\сундук 69" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904477" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059270" name="Непередаваемый мешок\сундук 70" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904479" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059271" name="Непередаваемый мешок\сундук 71" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904481" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059272" name="Непередаваемый мешок\сундук 72" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904483" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059273" name="Непередаваемый мешок\сундук 73" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904485" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059274" name="Непередаваемый мешок\сундук 74" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904487" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059275" name="Непередаваемый мешок\сундук 75" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904489" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059276" name="Непередаваемый мешок\сундук 76" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904491" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059277" name="Непередаваемый мешок\сундук 77" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904493" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059278" name="Непередаваемый мешок\сундук 78" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904495" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059279" name="Непередаваемый мешок\сундук 79" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904497" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188059280" name="Непередаваемый мешок\сундук 80" level="1" cName="custom_item" mask="12364" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="RARE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1904499" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="500" usedelayid="85"/>
+	</item_template>
+	<item_template id="188090022" name="Мешок со стигмами новобранца" level="65" cName="wrap_reward_custom_22" mask="12376" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1699595" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="300" usedelayid="85"/>
+	</item_template>
+	<item_template id="188090023" name="Мешок с бесконечными расходниками" level="65" cName="wrap_reward_custom_23" mask="12376" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699597" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="300" usedelayid="85"/>
+	</item_template>
+	<item_template id="188090024" name="Мешок с магическими камнями новобранца" level="75" cName="wrap_reward_custom_24" mask="12376" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699599" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="10"/>
+		<uselimits usedelay="300" usedelayid="85"/>
+	</item_template>
+	<item_template id="188090025" name="Мешок с композитными камнями новобранца" level="65" cName="wrap_reward_custom_25" mask="12376" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699601" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="300" usedelayid="85"/>
+	</item_template>
+	<item_template id="188090026" name="Мешок с идианами новобранца" level="65" cName="wrap_reward_custom_26" mask="12376" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699603" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="300" usedelayid="85"/>
+	</item_template>
+	<item_template id="188090018" name="Сундук с оружием новобранца" level="65" cName="wrap_reward_custom_18" mask="12376" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699587" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="300" usedelayid="85"/>
+	</item_template>
+	<item_template id="188090019" name="Сундук с броней новобранца" level="65" cName="wrap_reward_custom_19" mask="12376" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699589" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="300" usedelayid="85"/>
+	</item_template>
+	<item_template id="188090020" name="Сундук с украшениями новобранца" level="65" cName="wrap_reward_custom_20" mask="12376" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699591" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="300" usedelayid="85"/>
+	</item_template>
+	<item_template id="188090021" name="Сундук с головными уборами новобранца" level="65" cName="wrap_reward_custom_21" mask="12376" max_stack_count="1000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1699593" activate_target="STANDALONE" activate_count="1">
+		<actions>
+			<decompose/>
+		</actions>
+		<uselimits usedelay="300" usedelayid="85"/>
+	</item_template>
+<!--Валюты-->
+	<item_template id="186000143" name="Символ Завоевания" level="65" cName="aionmix_mix_coin" mask="12354" max_stack_count="1000000" item_group="NONE" item_type="NORMAL" quality="UNIQUE" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1580733">
+		<inventory id="1"/>
+	</item_template>
+	<item_template id="186000177" name="Символ Упорства" level="65" cName="aionmix_pvp_coin" mask="12352" max_stack_count="1000000" item_group="MEDALS" drop="true" item_type="NORMAL" quality="EPIC" price="5000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696779">
+		<inventory id="1"/>
+	</item_template>
+	<item_template id="186000325" name="Символ Отчаяния" level="65" cName="aionmix_pve_coin" mask="12352" max_stack_count="1000000" item_group="MEDALS" drop="true" item_type="NORMAL" quality="EPIC" price="5000" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696783">
+		<inventory id="1"/>
+	</item_template>
+	<item_template id="186000180" name="Символ Очарования" level="65" cName="aionmix_rem_coin" mask="12352" max_stack_count="1000000" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696781">
+		<inventory id="1"/>
+	</item_template>
+	<item_template id="186000178" name="Слеза Призрака" level="65" cName="aionmix_ghost_coin" mask="12352" max_stack_count="1000000" item_group="NONE" item_type="NORMAL" quality="MYTHIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1696785">
+		<inventory id="1"/>
+	</item_template>
+ </item_templates>

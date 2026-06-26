@@ -1,0 +1,66 @@
+/**
+ * This file is part of aion-engine <aion-engine.com>
+ *
+ *  aion-engine is free software: you can redistribute it and/or modify
+ *  it under the terms of the GNU Lesser Public License as published by
+ *  the Free Software Foundation, either version 3 of the License, or
+ *  (at your option) any later version.
+ *
+ *  aion-engine is distributed in the hope that it will be useful,
+ *  but WITHOUT ANY WARRANTY; without even the implied warranty of
+ *  MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+ *  GNU Lesser Public License for more details.
+ *
+ *  You should have received a copy of the GNU Lesser Public License
+ *  along with aion-engine.  If not, see <http://www.gnu.org/licenses/>.
+ */
+
+package org.lightning.digital.game.handlers.quests;
+
+import org.lightning.digital.game.engines.quests.handler.QuestHandler;
+import org.lightning.digital.game.engines.quests.handler.QuestID;
+import org.lightning.digital.game.engines.quests.models.QuestEnv;
+import org.lightning.digital.game.engines.quests.models.QuestState;
+import org.lightning.digital.game.engines.quests.models.QuestStatus;
+
+@QuestID(1964)
+public class _1964ASouvenirForNoris extends QuestHandler {
+
+	private final static int questId = 1964;
+
+	public _1964ASouvenirForNoris() {
+		super(questId);
+	}
+
+	@Override
+	public void register() {
+		int[] npcs = { 203726, 203776 };
+		qe.registerQuestNpc(203726).addOnQuestStart(questId);
+		for (int npc : npcs)
+			qe.registerQuestNpc(npc).addOnTalkEvent(questId);
+	}
+
+	@Override
+	public boolean onDialogEvent(QuestEnv env) {
+		if (sendQuestNoneDialog(env, 203726, 182206033, 1))
+			return true;
+
+		QuestState qs = env.getPlayer().getQuestStateList().getQuestState(questId);
+		if (qs == null)
+			return false;
+
+		int var = qs.getQuestVarById(0);
+		if (qs.getStatus() == QuestStatus.START) {
+			if (env.getTargetId() == 203776) {
+				switch (env.getDialog()) {
+					case QUEST_SELECT:
+						if (var == 0)
+							return sendQuestDialog(env, 1352);
+					case SETPRO1:
+						return defaultCloseDialog(env, 0, 1, true, false, 0, 0, 0, 182206033, 1);
+				}
+			}
+		}
+		return sendQuestRewardDialog(env, 203726, 2375);
+	}
+}

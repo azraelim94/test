@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custom_events xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="custom_events.xsd">
+	<!-- Элизиум -->
+	<custom_event event_id="2400" world_id="302200000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" leave_group="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="BG Survivor 3x3 Solo" announce="Запущен ивент: BG Survivor 3x3 (Одиночный вход)" dialog="BG Survivor 3x3 Solo: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="BG Survivor 3x3 Solo" announce="Event started: BG Survivor 3x3 (Single entry)" dialog="BG Survivor 3x3 Solo: Register?"/>
+			<description language="CHINA" name="BG Survivor 3x3" announce="活动启动： BG Survivor 3x3" dialog="BG Survivor 3x3: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290916" x="1550.9321" y="1526.6652" z="565.8589" h="61"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290916" x="1266.35" y="1345.1237" z="204.42004" h="90"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+			<schedule start="0 30 20 ? * *" duration="25" schedule_type="RANDOM_BG_AFTER_SIEGE"/>
+		</schedule_group>
+		<registration_properties entry_type="AUTO_GROUP" players_required="6" teams_required="2" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="1578.0104" y="1511.3015" z="572.50555" h="59"/>
+            <point x="1448.9293" y="1511.1699" z="573.0719" h="119"/>
+		</entry_points>
+		<spawns>
+        <spawn npc_id="283803" respawn_time="295">
+            <spot x="1451.9454" y="1629.4774" z="572.88416" h="104"/>
+            <spot x="1425.7954" y="1423.2225" z="573.0203" h="8"/>
+            <spot x="1508.8202" y="1412.1555" z="572.8564" h="49"/>
+            <spot x="1591.5845" y="1613.9156" z="563.2667" h="60"/>
+            <spot x="1590.2235" y="1404.7924" z="563.4386" h="61"/>
+            <spot x="1502.492" y="1609.5599" z="572.8708" h="64"/>
+            <spot x="1622.3186" y="1511.5393" z="574.5368" h="59"/>
+            <spot x="1612.5243" y="1463.3967" z="574.44507" h="48"/>
+            <spot x="1612.4993" y="1559.0928" z="574.44507" h="74"/>
+            <spot x="1388.6831" y="1510.8423" z="573.4425" h="0"/>
+            <spot x="1374.833" y="1497.0432" z="569.1563" h="119"/>
+            <spot x="1375.1399" y="1527.0292" z="569.15027" h="119"/>
+        </spawn>
+		</spawns>
+
+	</custom_event>
+	<!-- Пандемониум -->
+	<custom_event event_id="2401" world_id="302300000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" leave_group="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="BG Survivor 3x3 Solo" announce="Запущен ивент: BG Survivor 3x3 (Одиночный вход)" dialog="BG Survivor 3x3 Solo: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="BG Survivor 3x3 Solo" announce="Event started: BG Survivor 3x3 (Single entry)" dialog="BG Survivor 3x3 Solo: Register?"/>
+			<description language="CHINA" name="BG Survivor 3x3" announce="活动启动： BG Survivor 3x3" dialog="BG Survivor 3x3: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290916" x="1550.9321" y="1526.6652" z="565.8589" h="61"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290916" x="1266.35" y="1345.1237" z="204.42004" h="90"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+			<schedule start="0 30 20 ? * *" duration="25" schedule_type="RANDOM_BG_AFTER_SIEGE"/>
+		</schedule_group>
+		<registration_properties entry_type="AUTO_GROUP" players_required="6" teams_required="2" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="1276.0665" y="1290.0385" z="209.05174" h="30"/>
+            <point x="1274.8356" y="1399.1077" z="208.5435" h="90"/>
+		</entry_points>
+		<spawns>
+        <spawn npc_id="283803" respawn_time="295">
+            <spot x="1396.3551" y="1400.9995" z="208.0" h="59"/>
+            <spot x="1312.8243" y="1448.3531" z="209.80551" h="84"/>
+            <spot x="1226.7458" y="1469.779" z="213.83618" h="97"/>
+            <spot x="1141.44" y="1432.0" z="208.58191" h="106"/>
+            <spot x="1200.4485" y="1220.932" z="207.97894" h="30"/>
+            <spot x="1275.2988" y="1220.1007" z="214.07533" h="29"/>
+            <spot x="1389.157" y="1281.1582" z="206.86536" h="59"/>
+        </spawn>
+		</spawns>
+	</custom_event>
+	<!--Тиамаранта -->
+	<custom_event event_id="2402" world_id="210020000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" leave_group="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="BG Survivor 3x3 Solo" announce="Запущен ивент: BG Survivor 3x3 (Одиночный вход)" dialog="BG Survivor 3x3 Solo: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="BG Survivor 3x3 Solo" announce="Event started: BG Survivor 3x3 (Single entry)" dialog="BG Survivor 3x3 Solo: Register?"/>
+			<description language="CHINA" name="BG Survivor 3x3" announce="活动启动： BG Survivor 3x3" dialog="BG Survivor 3x3: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290916" x="1550.9321" y="1526.6652" z="565.8589" h="61"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290916" x="1266.35" y="1345.1237" z="204.42004" h="90"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+			<schedule start="0 30 20 ? * *" duration="25" schedule_type="RANDOM_BG_AFTER_SIEGE"/>
+		</schedule_group>
+		<registration_properties entry_type="AUTO_GROUP" players_required="6" teams_required="2" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="267.40872" y="228.76385" z="16.578327" h="28"/>
+            <point x="276.30142" y="384.395" z="16.5" h="87"/>
+		</entry_points>
+	</custom_event>
+	<!--Рентас -->
+	<custom_event event_id="2403" world_id="300280000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" leave_group="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="BG Survivor 3x3 Solo" announce="Запущен ивент: BG Survivor 3x3 (Одиночный вход)" dialog="BG Survivor 3x3 Solo: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="BG Survivor 3x3 Solo" announce="Event started: BG Survivor 3x3 (Single entry)" dialog="BG Survivor 3x3 Solo: Register?"/>
+			<description language="CHINA" name="BG Survivor 3x3" announce="活动启动： BG Survivor 3x3" dialog="BG Survivor 3x3: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290916" x="1550.9321" y="1526.6652" z="565.8589" h="61"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290916" x="1266.35" y="1345.1237" z="204.42004" h="90"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+			<schedule start="0 30 20 ? * *" duration="25" schedule_type="RANDOM_BG_AFTER_SIEGE"/>
+		</schedule_group>
+		<registration_properties entry_type="AUTO_GROUP" players_required="6" teams_required="2" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="755.35114" y="634.28107" z="155.69035" h="2"/>
+            <point x="867.1632" y="639.64044" z="155.875" h="60"/>
+		</entry_points>
+		<spawns>
+        <spawn npc_id="283803" respawn_time="295">
+            <spot x="680.964" y="625.77374" z="155.0" h="2"/>
+            <spot x="907.8317" y="587.8029" z="150.6196" h="37"/>
+            <spot x="950.0657" y="594.9062" z="152.36856" h="36"/>
+            <spot x="926.70795" y="590.8592" z="149.8226" h="36"/>
+        </spawn>
+		</spawns>
+	</custom_event>
+	<!--Удас -->
+	<custom_event event_id="2404" world_id="300160000" instance_type="TVT" hide_info="false" permanent_instance="false" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions public_chat="true" private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" leave_group="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="BG Survivor 3x3 Solo" announce="Запущен ивент: BG Survivor 3x3 (Одиночный вход)" dialog="BG Survivor 3x3 Solo: Зарегистрироваться?"/>
+			<description language="ENGLISH" name="BG Survivor 3x3 Solo" announce="Event started: BG Survivor 3x3 (Single entry)" dialog="BG Survivor 3x3 Solo: Register?"/>
+			<description language="CHINA" name="BG Survivor 3x3" announce="活动启动： BG Survivor 3x3" dialog="BG Survivor 3x3: 注册活动？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290916" x="1550.9321" y="1526.6652" z="565.8589" h="61"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290916" x="1266.35" y="1345.1237" z="204.42004" h="90"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 10,30 0-19,22-23 ? * *" duration="25" schedule_type="RANDOM_BG"/>
+			<schedule start="0 30 20 ? * *" duration="25" schedule_type="RANDOM_BG_AFTER_SIEGE"/>
+		</schedule_group>
+		<registration_properties entry_type="AUTO_GROUP" players_required="6" teams_required="2" max_players_required="true" remove_group="true" start_delay="0" spawn_personal_registrator="false" spawn_common_registrator="true" min_level="45"/>
+		<entry_points>
+            <point x="1617.8993" y="960.0659" z="107.85223" h="17"/>
+            <point x="1673.1239" y="1043.473" z="110.368195" h="79"/>
+		</entry_points>
+		<spawns>
+        <spawn npc_id="283803" respawn_time="295">
+            <spot x="1567.9185" y="877.29236" z="108.08034" h="7"/>
+            <spot x="1536.6854" y="860.2436" z="106.02004" h="11"/>
+            <spot x="1525.0953" y="882.84454" z="106.33359" h="118"/>
+        </spawn>
+		</spawns>
+	</custom_event>
+</custom_events>

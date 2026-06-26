@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custom_drop xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="custom_drop.xsd">
+	<!-- 
+	Examples of usage:
+	Custom drop with "FULL" replace type will replace the original drop for this npc, and set custom drop for him.
+	<npc_drop npc_id="216183" replace_type="FULL">
+		<drop_group race="PC_ALL" use_category="false" name="NAMED_TEMPERING_SOLUTION">
+			<drop item_id="166030005" min_amount="1" max_amount="1" chance="90" no_reduce="true" each_member="false"/>
+		</drop_group>
+	</npc_drop>
+	
+	Custom drop with "PARTIAL" replace type will replace only specified drop groups for this npc, all the rest groups will
+	stay with original drop.
+	<npc_drop npc_id="214904" replace_type="PARTIAL">
+		<drop_group race="PC_ALL" use_category="false" name="NAMED_TEMPERING_SOLUTION">
+			<drop item_id="166030005" min_amount="1" max_amount="1" chance="15" no_reduce="true" each_member="false"/>
+		</drop_group>
+	</npc_drop>
+	-->
+			<npc_drop npc_id="217238" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="mix coin">
+					<drop chance="100" min_amount="7" max_amount="70" item_id="186000143" no_reduce="false" each_member="true"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="pve coin">
+					<drop chance="100" min_amount="7" max_amount="35" item_id="186000325" no_reduce="false" each_member="true"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="kinah">
+					<drop chance="100" min_amount="1000000" max_amount="10000000" item_id="182400001" no_reduce="false" each_member="true"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="mythic 55 leg">
+					<drop chance="30" min_amount="1" max_amount="1" item_id="110559114" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="113509114" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="112509114" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="111509114" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="114509114" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="110109111" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="113109111" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="112109111" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="111109111" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="114109111" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="115009102" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="100109111" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="102009111" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="relic 55 leg">
+					<drop chance="30" min_amount="1" max_amount="1" item_id="110519214" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="113519214" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="112519214" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="111519214" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="114519214" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="110119211" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="113119211" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="112119211" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="111119211" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="114119211" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="ghost 55 leg">
+					<drop chance="5" min_amount="1" max_amount="1" item_id="110519314" no_reduce="false" each_member="false"/>
+					<drop chance="5" min_amount="1" max_amount="1" item_id="113519314" no_reduce="false" each_member="false"/>
+					<drop chance="5" min_amount="1" max_amount="1" item_id="112519314" no_reduce="false" each_member="false"/>
+					<drop chance="5" min_amount="1" max_amount="1" item_id="111519314" no_reduce="false" each_member="false"/>
+					<drop chance="5" min_amount="1" max_amount="1" item_id="114519314" no_reduce="false" each_member="false"/>
+					<drop chance="5" min_amount="1" max_amount="1" item_id="110119311" no_reduce="false" each_member="false"/>
+					<drop chance="5" min_amount="1" max_amount="1" item_id="113119311" no_reduce="false" each_member="false"/>
+					<drop chance="5" min_amount="1" max_amount="1" item_id="112119311" no_reduce="false" each_member="false"/>
+					<drop chance="5" min_amount="1" max_amount="1" item_id="111119311" no_reduce="false" each_member="false"/>
+					<drop chance="5" min_amount="1" max_amount="1" item_id="114119311" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="mythic long">
+					<drop chance="30" min_amount="1" max_amount="1" item_id="101309132" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="100909132" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="100209132" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="100009132" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="100109132" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="101509132" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+</custom_drop>

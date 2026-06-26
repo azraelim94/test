@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custom_starts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="custom_starts.xsd">
+	<!--
+		The system for issuing the starting items for the characters by race and class
+		Syntax:
+		<custom_start player_class="GLADIATOR" race="ELYOS/ASMODIANS" kinah="1000000000" toll="0" ap="100000" gp="0">
+			<custom_item id="188053979" name="Мешочек со стигмой гладиатора" count="1"/>
+			<custom_item id="188053980" name="Мешочек со стигмой гладиатора" count="10"/>
+		</custom_start>
+	-->
+	<custom_start player_class="GLADIATOR" race="ELYOS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000085" name="Свиток телепорта элиос" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="TEMPLAR" race="ELYOS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000085" name="Свиток телепорта элиос" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="ASSASSIN" race="ELYOS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000085" name="Свиток телепорта элиос" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="RANGER" race="ELYOS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000085" name="Свиток телепорта элиос" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="CLERIC" race="ELYOS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000085" name="Свиток телепорта элиос" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="CHANTER" race="ELYOS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000085" name="Свиток телепорта элиос" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="SORCERER" race="ELYOS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000085" name="Свиток телепорта элиос" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="SPIRIT_MASTER" race="ELYOS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000085" name="Свиток телепорта элиос" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="GUNNER" race="ELYOS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000085" name="Свиток телепорта элиос" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="BARD" race="ELYOS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000085" name="Свиток телепорта элиос" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="RIDER" race="ELYOS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000085" name="Свиток телепорта элиос" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="GLADIATOR" race="ASMODIANS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000089" name="Свиток телепорта асмо" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="TEMPLAR" race="ASMODIANS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000089" name="Свиток телепорта асмо" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="ASSASSIN" race="ASMODIANS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000089" name="Свиток телепорта асмо" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="RANGER" race="ASMODIANS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000089" name="Свиток телепорта асмо" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="CLERIC" race="ASMODIANS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000089" name="Свиток телепорта асмо" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="CHANTER" race="ASMODIANS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000089" name="Свиток телепорта асмо" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="SORCERER" race="ASMODIANS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000089" name="Свиток телепорта асмо" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="SPIRIT_MASTER" race="ASMODIANS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000089" name="Свиток телепорта асмо" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="GUNNER" race="ASMODIANS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000089" name="Свиток телепорта асмо" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="BARD" race="ASMODIANS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000089" name="Свиток телепорта асмо" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+	<custom_start player_class="RIDER" race="ASMODIANS" kinah="1000000000" toll="0" ap="100000" gp="0">
+		<custom_item id="188090018" name="Ящик с оружием новичка" count="100"/>
+		<custom_item id="188090019" name="Ящик с броней новичка" count="100"/>
+		<custom_item id="188090020" name="Ящик с бижутерией новичка " count="100"/>
+		<custom_item id="188090021" name="Ящик с головными уборами новичка" count="100"/>
+		<custom_item id="188090022" name="Мешок со стигмами новичка" count="100"/>
+		<custom_item id="188090023" name="Мешок с бесконечными расходниками" count="1"/>
+		<custom_item id="188090024" name="Мешок с магическими камнями" count="100"/>
+		<custom_item id="188090025" name="Мешок с композитными камнями" count="100"/>
+		<custom_item id="188090026" name="Мешок с идианами" count="100"/>
+		<custom_item id="164000089" name="Свиток телепорта асмо" count="1"/>
+		<custom_item id="188090027" name="Подарок от Администрации" count="1"/>
+	</custom_start>
+</custom_starts>

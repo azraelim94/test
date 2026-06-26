@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="gameserver" default="dist" basedir=".">
+        
+    <description>
+			Lightning Digital Team | Aion Login 1.0
+ 	</description>
+	
+	<property name="jre" location="${java.home}/lib"/>
+    <property name="src" location="src"/>
+    <property name="lib" location="libs"/>
+    <property name="build" location="build"/>
+    <property name="build.classes" location="${build}/classes"/>
+    <property name="build.dist" location="${build}/dist"/>
+    
+	<path id="classpath">
+		<fileset dir="${lib}">
+			<include name="*.jar" />
+		</fileset>
+	</path>
+
+	<target name="clean" description="Removes build directory.">
+		<delete dir="${build}" />
+	</target>
+	
+	<target name="init" depends="clean" description="Create the output directories.">
+		<mkdir dir="${build}" />
+		<mkdir dir="${build.classes}" />
+	</target>
+	
+	<target name="compile" depends="init" description="Compile the source.">
+		<javac destdir="${build.classes}" optimize="on" debug="on" nowarn="off" source="1.8" target="1.8" includeantruntime="false" encoding="UTF8">
+			<src path="${src}" />
+			<classpath refid="classpath" />
+		</javac>
+	</target>
+	
+	<target name="jar" depends="compile" description="Create the jar file">
+		<tstamp>
+			<format property="date" pattern="yyyy-MM-dd-HH:mm" />
+		</tstamp>
+		<jar destfile="${build}/LD-Login.jar">
+            <fileset dir="${build.classes}"/>
+            <manifest>
+                <attribute name="Main-Class" value="login.LoginServer"/>
+            	<attribute name="Date" value="${date}"/>
+            </manifest>
+        </jar>
+	</target>
+ 
+    <target name="dist" depends="jar">
+    	<mkdir dir="${build.dist}" />
+	</target>
+	
+  </project>

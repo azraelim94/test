@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translation_templates xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="translation_templates.xsd">
+	<!--
+		Message system
+		Color:
+			NONE - без цвета
+			RED             PURPLE				ASMODIANS
+			ORANGE			AZURE				ERROR
+			YELLOW			BLACK				SUCCESFULL
+			LIME			TURQUOISE			CANCEL
+			GREEN			SCARLET				INFO
+			GYAN			LIGHT_PURPLE
+			BLUE			CREAM
+			VIOLET			NOTICE
+			PINK			ELYOS
+			
+		Message_type:
+			ON_CHAT - вывод в чат сразу
+			ON_CENTER - вывод по центру экрана и в чат
+			
+	-->
+	<!-- Translation Services -->
+	<translation_template id="100000" color="GREEN" message_type="ON_CHAT">
+		<message_language language="RUSSIAN" message="Язык установлен на русский."/>
+		<message_language language="ENGLISH" message="Language switched to english."/>
+		<message_language language="CHINA" message="语言转换为中文."/>
+	</translation_template>
+	<translation_template id="100001" color="INFO" message_type="ON_CHAT">
+		<message_language language="RUSSIAN" message="Если в дальнейшем вам понадобится сменить язык - используйте команду - .lang"/>
+		<message_language language="ENGLISH" message="If you'll want to switch language in the future - use .lang command"/>
+		<message_language language="CHINA" message="如果稍后需要更改语言，请使用以下命令 - .lang"/>
+	</translation_template>
+	<!-- Solo kills series -->
+	<translation_template id="100002" color="GYAN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="%s оформляет 5 убийств, здесь один в поле воин."/>
+		<message_language language="ENGLISH" message="%s makes 5 kills. Let's dance !"/>
+		<message_language language="CHINA" message="%s 连续杀死了5名玩家！"/>
+	</translation_template>
+	<translation_template id="100003" color="GYAN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="%s неудержим, от его рук пало 10 человек. Кто-нибудь остановит его?"/>
+		<message_language language="ENGLISH" message="%s makes 10 fast frags . Time to die !"/>
+		<message_language language="CHINA" message="%s 连续杀死了10名玩家"/>
+	</translation_template>
+	<translation_template id="100004" color="GYAN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="%s современная киберкотлета. Ликвидировано 20 игроков."/>
+		<message_language language="ENGLISH" message="%s eliminated 20 people. That's great!"/>
+		<message_language language="CHINA" message="%s 连续杀死了20名玩家"/>
+	</translation_template>
+	<translation_template id="100005" color="GYAN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="%s отправляет домой 30 человек! Серьезная заявка."/>
+		<message_language language="ENGLISH" message="%s strangled 30 people! Maniac!"/>
+		<message_language language="CHINA" message="%s 连续杀死了30名玩家！"/>
+	</translation_template>
+	<translation_template id="100006" color="GYAN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="%s ликвидировал 50 игроков, да , это жестко."/>
+		<message_language language="ENGLISH" message="%s vs all world. 50 kills in a row ! U GG"/>
+		<message_language language="CHINA" message="%s 连续杀死了50名玩家！"/>
+	</translation_template>
+	<translation_template id="100007" color="GYAN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="%s задушил 80 человек, местный мем, машина войны, чемпион айона."/>
+		<message_language language="ENGLISH" message="%s liqudated 80 peoples. Why so easy?"/>
+		<message_language language="CHINA" message="%s 连续杀死了80名玩家！"/>
+	</translation_template>
+	<translation_template id="100008" color="GYAN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="%s самый душный в локации, оформляя 100 убийство заходит на второй круг, так держать!"/>
+		<message_language language="ENGLISH" message="%s like a god. 100 kills in a row ! Legendary!"/>
+		<message_language language="CHINA" message="%s 连续杀死了100名玩家！"/>
+	</translation_template>
+	<translation_template id="100009" color="GYAN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="%s задушил %s, прервав его разбойное нападение"/>
+		<message_language language="ENGLISH" message="%s slain %s, Who is best?"/>
+		<message_language language="CHINA" message="%s 杀死了 %s，停止了一系列胜利！"/>
+	</translation_template>
+	<!-- Group kills series -->
+	<translation_template id="100010" color="GYAN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Группа %s оформляет дебют, выстегнув 5 человека подряд. Охота начинается!"/>
+		<message_language language="ENGLISH" message="Group by led %s debuts in the war, beating 5 people in a row. The hunt begins!"/>
+		<message_language language="CHINA" message="%s 组杀死了5名玩家！"/>
+	</translation_template>
+	<translation_template id="100011" color="GYAN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Группа %s совершает 10 убийств, на серьезное заявление это не похоже."/>
+		<message_language language="ENGLISH" message="Group by led %s commits 10 kills, sounds good!"/>
+		<message_language language="CHINA" message="%s 组杀死了10名玩家！"/>
+	</translation_template>
+	<translation_template id="100012" color="GYAN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Группа %s оформляет 20 человек, эти ребята не щадят никого."/>
+		<message_language language="ENGLISH" message="Group by led %s rapes 20 peoples, these guys do not spare anyone."/>
+		<message_language language="CHINA" message="%s 组杀死了20名玩家！"/>
+	</translation_template>
+	<translation_template id="100013" color="GYAN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Группа %s жестоко наказала 30 человек подряд. Киберспортсмены получается?"/>
+		<message_language language="ENGLISH" message="Group by led %s severely punished 30 people in a row. These realy cybersportsmens."/>
+		<message_language language="CHINA" message="%s 组杀死了30名玩家！"/>
+	</translation_template>
+	<translation_template id="100014" color="GYAN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Группа %s продолжает наказывать! Ликвидировано 40 человек. Светлая память."/>
+		<message_language language="ENGLISH" message="Group by led %s makes 40 insane frags ! Well played."/>
+		<message_language language="CHINA" message="%s 组杀死了40名玩家！"/>
+	</translation_template>
+	<translation_template id="100015" color="GYAN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Группа %s устроила настоящий геноцид. Счетчик убийств перевалил за 50 !"/>
+		<message_language language="ENGLISH" message="Group by led %s merciless ! 50 frags in a row !"/>
+		<message_language language="CHINA" message="%s 组杀死了50名玩家！"/>
+	</translation_template>
+	<translation_template id="100016" color="GYAN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Группа %s легендарна! Ликвидировано 80 человек. Пора положить этому конец!"/>
+		<message_language language="ENGLISH" message="Group by led %s legendary! 80 people were liquidated."/>
+		<message_language language="CHINA" message="%s 组杀死了80名玩家！"/>
+	</translation_template>
+	<translation_template id="100017" color="GYAN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Группа %s накормила 100 человек в локации , ребята слишком жестко душат - счётчик убийств обнулён. Давай сначала."/>
+		<message_language language="ENGLISH" message="Group by led %s kills 100 people . This group a really brilliance ! The kill counter is reset. Let's start over."/>
+		<message_language language="CHINA" message="%s 组杀死了100名玩家！！！"/>
+	</translation_template>
+	<translation_template id="100018" color="GYAN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Группа %s потушила группу %s остановив их разнос."/>
+		<message_language language="ENGLISH" message="The team led by % destroyed % team."/>
+		<message_language language="CHINA" message="%s组通过停止连胜杀死了%s组！"/>
+	</translation_template>
+	<!-- RewardEndEventService -->
+	<translation_template id="100019" color="AIONMIX_GREEN" message_type="ON_CHAT">
+		<message_language language="RUSSIAN" message="Вы заняли %s место в %s локации, и получаете награду."/>
+		<message_language language="ENGLISH" message="You're on %s place in %s location, and get reward."/>
+		<message_language language="CHINA" message="你拿了 %s 放置在 %s 位置，并获得奖励."/>
+	</translation_template>
+	<!-- RvR 7000 -->
+	<translation_template id="100020" color="ORANGE" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Убейте вражеского лорда и получите награду!"/>
+		<message_language language="ENGLISH" message="Kill the enemy lord and get a reward!"/>
+		<message_language language="CHINA" message="杀死敌方领主并获得奖励！"/>
+	</translation_template>
+	<translation_template id="100021" color="ORANGE" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Асмодиане убили элийского лорда!"/>
+		<message_language language="ENGLISH" message="Asmodians killed the Elyos Lord!"/>
+		<message_language language="CHINA" message="亚述人杀死了代祷者！"/>
+	</translation_template>
+	<translation_template id="100022" color="ORANGE" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Элийцы убили асмодианского лорда!"/>
+		<message_language language="ENGLISH" message="Elyos killed the Asmodian lord!"/>
+		<message_language language="CHINA" message="天琴杀死了保护者！"/>
+	</translation_template>
+	<!-- RvR 7002 -->
+	<translation_template id="100023" color="ORANGE" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Убейте служителей чтобы появился Сунаяка!"/>
+		<message_language language="ENGLISH" message="Kill the attendants for Sunayaka to appear!"/>
+		<message_language language="CHINA" message="杀死巨龙让苏纳亚克出现！"/>
+	</translation_template>
+	<translation_template id="100024" color="ORANGE" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Служитель гнева погибает!"/>
+		<message_language language="ENGLISH" message="Responsible for the anger is dead!"/>
+		<message_language language="CHINA" message="负责愤怒已死！"/>
+	</translation_template>
+	<translation_template id="100025" color="ORANGE" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Служитель окаменения погибает!"/>
+		<message_language language="ENGLISH" message="Responsible for the stone is dead!"/>
+		<message_language language="CHINA" message="石材负责人死了！"/>
+	</translation_template>
+	<translation_template id="100026" color="ORANGE" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Служитель разлома погибает!"/>
+		<message_language language="ENGLISH" message="Responsible for the fault is dead!"/>
+		<message_language language="CHINA" message="裂谷侍从死了！"/>
+	</translation_template>
+	<translation_template id="100027" color="ORANGE" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Служитель гравитации погибает!"/>
+		<message_language language="ENGLISH" message="Responsible for the gravity is dead!"/>
+		<message_language language="CHINA" message="负责重力的死了！"/>
+	</translation_template>
+	<translation_template id="100028" color="ORANGE" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Сунаяка в ярости..."/>
+		<message_language language="ENGLISH" message="Sunayaka is furious..."/>
+		<message_language language="CHINA" message="苏纳亚克很生气..."/>
+	</translation_template>
+	<translation_template id="100029" color="ORANGE" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Разгневанный сунаяка появился!"/>
+		<message_language language="ENGLISH" message="An angry Sunayaka has appeared!"/>
+		<message_language language="CHINA" message="愤怒苏纳亚克出现了！"/>
+	</translation_template>
+	<translation_template id="100030" color="ORANGE" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Сунаяка убит!"/>
+		<message_language language="ENGLISH" message="Sunayaka is dead!"/>
+		<message_language language="CHINA" message="苏纳亚克被杀!"/>
+	</translation_template>
+	<!-- Custom Instance 8002 -->
+	<translation_template id="100031" color="ORANGE" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Пройдите все комнаты, чтобы получить награду..."/>
+		<message_language language="ENGLISH" message="You need to go through all rooms to get a reward..."/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100032" color="ORANGE" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Элементаль тайфуна появился!"/>
+		<message_language language="ENGLISH" message="Typhoon Elemental is appeared!"/>
+		<message_language language="CHINA" message="台风元素出现了！"/>
+	</translation_template>
+	<translation_template id="100033" color="ORANGE" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Элементаль магмы появился!"/>
+		<message_language language="ENGLISH" message="Magma Elemental is appeared!"/>
+		<message_language language="CHINA" message="岩浆元素出现了！"/>
+	</translation_template>
+	<translation_template id="100034" color="ORANGE" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Все комнаты пройдены! Вернись на исходную и открой сундук!"/>
+		<message_language language="ENGLISH" message="All rooms completed! Come back and open the chest!"/>
+		<message_language language="CHINA" message="所有房间都完成了！回来打开胸部！"/>
+	</translation_template>
+	<!-- Event portal cooldown -->
+	<translation_template id="100035" color="ORANGE" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Время перезарядки %s часов %s минут."/>
+		<message_language language="ENGLISH" message="Cooldown time %s hours %s minutes."/>
+		<message_language language="CHINA" message="冷却时间 %s 小时 %s 分钟。"/>
+	</translation_template>
+	<!-- Restart Service -->
+	<translation_template id="100036" color="AIONMIX_RED" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Осталось 26 минут до автоматического рестарта."/>
+		<message_language language="ENGLISH" message="There are 26 minutes left before the automatic restart."/>
+		<message_language language="CHINA" message="在自动重新启动之前还有26分钟。"/>
+	</translation_template>
+	
+	<!-- CustomEventInfo Service -->
+	<translation_template id="100037" color="AIONMIX_RED" message_type="ON_CHAT">
+		<message_language language="RUSSIAN" message="Время вышло."/>
+		<message_language language="ENGLISH" message="Time's up."/>
+		<message_language language="CHINA" message="时间结束了"/>
+	</translation_template>
+	<!-- Custom Event Service -->
+	<translation_template id="100038" color="AIONMIX_RED" message_type="ON_CHAT">
+		<message_language language="RUSSIAN" message="Невозможно учавствовать в ивентах, пока Вы находитесь в тюрьме."/>
+		<message_language language="ENGLISH" message="It is not possible to participate in events while You are in prison."/>
+		<message_language language="CHINA" message="这是不可能参加的事件，而你是在监狱里。"/>
+	</translation_template>
+	<!--  -->
+	<translation_template id="100039" color="AIONMIX_RED" message_type="ON_CHAT">
+		<message_language language="RUSSIAN" message="Данная функция не доступна."/>
+		<message_language language="ENGLISH" message="This function is not available."/>
+		<message_language language="CHINA" message="此功能不可用。"/>
+	</translation_template>
+	<translation_template id="100040" color="AIONMIX_RED" message_type="ON_CHAT">
+		<message_language language="RUSSIAN" message="Невозможно учавствовать в ивентах, пока Вы находитесь являетесь бандитом или изгоем."/>
+		<message_language language="ENGLISH" message="It is impossible to participate in events while You are a bandit or an outcast."/>
+		<message_language language="CHINA" message="这是不可能参加的活动，而你是一个强盗或弃儿。"/>
+	</translation_template>
+	<translation_template id="100041" color="AIONMIX_GREEN" message_type="ON_CHAT">
+		<message_language language="RUSSIAN" message="Вам отправлена награда за время проведённое в онлайне."/>
+		<message_language language="ENGLISH" message="You will receive a reward for your time spent online."/>
+		<message_language language="CHINA" message="您将收到奖励你的时间在网上度过。"/>
+	</translation_template>
+	<translation_template id="100042" color="AIONMIX_VIOLET" message_type="ON_CHAT">
+		<message_language language="RUSSIAN" message="Даэв! Мы рады видеть тебя вновь!"/>
+		<message_language language="ENGLISH" message="Daeva! We are happy to see you again!"/>
+		<message_language language="CHINA" message="Daeva，我们很高兴再次见到你！"/>
+	</translation_template>
+	<translation_template id="100043" color="VIOLET" message_type="ON_CHAT">
+		<message_language language="RUSSIAN" message="Невозможно использовать команды во время наказания."/>
+		<message_language language="ENGLISH" message="You can't use commands during punishment."/>
+		<message_language language="CHINA" message="你不能在惩罚期间使用命令。"/>
+	</translation_template>
+	<translation_template id="100044" color="RED" message_type="ON_CHAT">
+		<message_language language="RUSSIAN" message="Ошибка при использовании усиления."/>
+		<message_language language="ENGLISH" message="Error when using gain."/>
+		<message_language language="CHINA" message="使用增益时的错误。"/>
+	</translation_template>
+	<translation_template id="100045" color="RED" message_type="ON_CHAT">
+		<message_language language="RUSSIAN" message="В Вашем инвентаре отсутствуют выбранный предмет для усиления."/>
+		<message_language language="ENGLISH" message="Your inventory does not contain the selected item for reinforcement."/>
+		<message_language language="CHINA" message="您的库存不包含用于加固的选定物料。"/>
+	</translation_template>
+	<translation_template id="100046" color="GREEN" message_type="ON_CHAT">
+		<message_language language="RUSSIAN" message="Предмет успешно усилен."/>
+		<message_language language="ENGLISH" message="Item successfully reinforced."/>
+		<message_language language="CHINA" message="项目成功加强。"/>
+	</translation_template>
+	<translation_template id="100047" color="RED" message_type="ON_CHAT">
+		<message_language language="RUSSIAN" message="Невозможно выполнить действие."/>
+		<message_language language="ENGLISH" message="The action cannot be performed."/>
+		<message_language language="CHINA" message="无法执行该操作。"/>
+	</translation_template>
+	<translation_template id="100048" color="RED" message_type="ON_CHAT">
+		<message_language language="RUSSIAN" message="Невозможно выполнить действие. Действие может выполнить только противоположная команда."/>
+		<message_language language="ENGLISH" message="The action cannot be performed. Only the opposite team can perform the action."/>
+		<message_language language="CHINA" message="无法执行该操作。 只有对面的团队可以执行该操作。"/>
+	</translation_template>
+	<translation_template id="100049" color="AIONMIX_VIOLET" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="В открытом мире появились духи. Убейте их!"/>
+		<message_language language="ENGLISH" message="Spirits have appeared in the open world. Kill them!"/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	
+	<translation_template id="100050" color="AIONMIX_GREEN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Дух севера погибает!"/>
+		<message_language language="ENGLISH" message="The spirit of the north has been killed!"/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100051" color="AIONMIX_GREEN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Дух востока погибает!"/>
+		<message_language language="ENGLISH" message="The spirit of the east has been killed!"/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100052" color="AIONMIX_GREEN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Дух юга погибает!"/>
+		<message_language language="ENGLISH" message="The spirit of the south has been killed!"/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100053" color="AIONMIX_GREEN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Дух запада погибает!"/>
+		<message_language language="ENGLISH" message="The spirit of the west has been killed!"/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100054" color="AIONMIX_GREEN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Разгневанный призрак убит!"/>
+		<message_language language="ENGLISH" message="The Angry Ghost has been slain!"/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100055" color="AIONMIX_GREEN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Все духи сломлены..."/>
+		<message_language language="ENGLISH" message="All spirits are broken..."/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100056" color="AIONMIX_VIOLET" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Разъяренный призрак появился в Святилище!"/>
+		<message_language language="ENGLISH" message="An Enraged Ghost has appeared in the Sanctuary!"/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100057" color="AIONMIX_RED" message_type="ON_CHAT">
+		<message_language language="RUSSIAN" message="Запрещено использовать на этом ивенте!"/>
+		<message_language language="ENGLISH" message="Forbidden to use at this event!"/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100058" color="AIONMIX_VIOLET" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Появилась северная шкатулка шиго в Open World локации!"/>
+		<message_language language="ENGLISH" message="Nordic Shugo Box has arrived in the Open World!"/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100059" color="AIONMIX_VIOLET" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Появилась восточная шкатулка шиго в Open World локации!"/>
+		<message_language language="ENGLISH" message="Eastern Shugo Box has arrived in the Open World!"/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100060" color="AIONMIX_VIOLET" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Появилась южная шкатулка шиго в Open World локации!"/>
+		<message_language language="ENGLISH" message="Southern Shugo Box has arrived in the Open World!"/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100061" color="AIONMIX_VIOLET" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Появилась западная шкатулка шиго в Open World локации!"/>
+		<message_language language="ENGLISH" message="Western Shugo Box has arrived in the Open World!"/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100062" color="AIONMIX_GREEN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Северную шкатулку нашли!"/>
+		<message_language language="ENGLISH" message="The Nordic box is open!"/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100063" color="AIONMIX_GREEN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Восточную шкатулку нашли!"/>
+		<message_language language="ENGLISH" message="The Eastern box is open!"/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100064" color="AIONMIX_GREEN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Южную шкатулку нашли!"/>
+		<message_language language="ENGLISH" message="The Southern box is open!"/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100065" color="AIONMIX_GREEN" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Западную шкатулку нашли!"/>
+		<message_language language="ENGLISH" message="The Western box is open!"/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100066" color="RED" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Только созданным персонажам запрещено регистрироваться на ивенты некоторое время, используйте его, чтобы подготовить своего персонажа."/>
+		<message_language language="ENGLISH" message="New characters are not allowed to register for events. use this time to prepare your character."/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+	<translation_template id="100067" color="RED" message_type="ON_CENTER">
+		<message_language language="RUSSIAN" message="Только созданных персонажей, запрещено приглашать в группу."/>
+		<message_language language="ENGLISH" message="New characters are not allowed to invite for group."/>
+		<message_language language="CHINA" message="您需要遍历所有房间才能获得奖励..."/>
+	</translation_template>
+
+</translation_templates>

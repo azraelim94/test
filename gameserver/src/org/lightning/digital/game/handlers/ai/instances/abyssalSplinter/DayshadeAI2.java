@@ -1,0 +1,37 @@
+package org.lightning.digital.game.handlers.ai.instances.abyssalSplinter;
+
+import java.util.concurrent.atomic.AtomicBoolean;
+
+import org.lightning.digital.game.engines.ai.AI2Actions;
+import org.lightning.digital.game.engines.ai.AIName;
+import org.lightning.digital.game.handlers.ai.AggressiveNpcAI2;
+import org.lightning.digital.game.model.gameobjects.Creature;
+
+/**
+ * @author Luzien, Ritsu
+ */
+@AIName("dayshade")
+public class DayshadeAI2 extends AggressiveNpcAI2 
+{
+
+	private AtomicBoolean isHome = new AtomicBoolean(true);
+
+	@Override
+	protected void handleAttack(Creature creature)
+	{
+		super.handleAttack(creature);
+		if (isHome.compareAndSet(true, false)) {
+			AI2Actions.dieSilently(this, creature);
+			spawn(216949, 455.5502f, 702.09485f, 433.13727f, (byte) 108); // ebonsoul
+			spawn(216948, 447.1937f, 683.72217f, 433.1805f, (byte) 108); // rukril
+			AI2Actions.deleteOwner(DayshadeAI2.this);
+		}
+	}
+
+	@Override
+	protected void handleBackHome()
+	{
+		super.handleBackHome();
+		isHome.set(true);
+	}
+}

@@ -1,0 +1,904 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<item_purifications>
+	<item_purification base_item="101309100">
+		<purification_result_item enchant_count="20" item_id="101309200">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	
+	<item_purification base_item="100909100">
+		<purification_result_item enchant_count="20" item_id="100909200">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="101709100">
+		<purification_result_item enchant_count="20" item_id="101709200">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100209100">
+		<purification_result_item enchant_count="20" item_id="100209200">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100009100">
+		<purification_result_item enchant_count="20" item_id="100009200">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100109100">
+		<purification_result_item enchant_count="20" item_id="100109200">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="101509100">
+		<purification_result_item enchant_count="20" item_id="101509200">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100509100">
+		<purification_result_item enchant_count="20" item_id="100509200">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100609100">
+		<purification_result_item enchant_count="20" item_id="100609200">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="101809100">
+		<purification_result_item enchant_count="20" item_id="101809200">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="101909100">
+		<purification_result_item enchant_count="20" item_id="101909200">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="102009100">
+		<purification_result_item enchant_count="20" item_id="102009200">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="102109100">
+		<purification_result_item enchant_count="20" item_id="102109200">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="101309130">
+		<purification_result_item enchant_count="20" item_id="101309230">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100909130">
+		<purification_result_item enchant_count="20" item_id="100909230">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100209130">
+		<purification_result_item enchant_count="20" item_id="100209230">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100009130">
+		<purification_result_item enchant_count="20" item_id="100009230">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100109130">
+		<purification_result_item enchant_count="20" item_id="100109230">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100109131">
+		<purification_result_item enchant_count="20" item_id="100109231">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="101509130">
+		<purification_result_item enchant_count="20" item_id="101509230">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="101309110">
+		<purification_result_item enchant_count="20" item_id="101309210">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100909110">
+		<purification_result_item enchant_count="20" item_id="100909210">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="101709110">
+		<purification_result_item enchant_count="20" item_id="101709210">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100209110">
+		<purification_result_item enchant_count="20" item_id="100209210">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100009110">
+		<purification_result_item enchant_count="20" item_id="100009210">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100109110">
+		<purification_result_item enchant_count="20" item_id="100109210">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="101509110">
+		<purification_result_item enchant_count="20" item_id="101509211">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100509110">
+		<purification_result_item enchant_count="20" item_id="100509210">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100609110">
+		<purification_result_item enchant_count="20" item_id="100609210">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="101809110">
+		<purification_result_item enchant_count="20" item_id="101809210">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="101909110">
+		<purification_result_item enchant_count="20" item_id="101909210">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="102009110">
+		<purification_result_item enchant_count="20" item_id="102009210">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="102109110">
+		<purification_result_item enchant_count="20" item_id="102109210">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="101509111">
+		<purification_result_item enchant_count="20" item_id="101509210">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100109111">
+		<purification_result_item enchant_count="20" item_id="100109211">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="102009111">
+		<purification_result_item enchant_count="20" item_id="102009211">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="115009102">
+		<purification_result_item enchant_count="20" item_id="115009202">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="101309132">
+		<purification_result_item enchant_count="20" item_id="101309232">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100909132">
+		<purification_result_item enchant_count="20" item_id="100909232">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100209132">
+		<purification_result_item enchant_count="20" item_id="100209232">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100009132">
+		<purification_result_item enchant_count="20" item_id="100009232">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="100109132">
+		<purification_result_item enchant_count="20" item_id="100109232">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="101509132">
+		<purification_result_item enchant_count="20" item_id="101509232">
+			<required_materials>
+				<sub_material_item count="2500" id="186000325"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="115009100">
+		<purification_result_item enchant_count="20" item_id="115009200">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="115009101">
+		<purification_result_item enchant_count="20" item_id="115009201">
+			<required_materials>
+				<sub_material_item count="2500" id="186000177"/>
+				<sub_material_item count="10" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="1000000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="110609101">
+		<purification_result_item enchant_count="20" item_id="110609201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="110309101">
+		<purification_result_item enchant_count="20" item_id="110309201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="110309102">
+		<purification_result_item enchant_count="20" item_id="110309202">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="110559101">
+		<purification_result_item enchant_count="20" item_id="110509201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="110559102">
+		<purification_result_item enchant_count="20" item_id="110559202">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="110559103">
+		<purification_result_item enchant_count="20" item_id="110559203">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="110559104">
+		<purification_result_item enchant_count="20" item_id="110509204">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="110109101">
+		<purification_result_item enchant_count="20" item_id="110109201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="110109102">
+		<purification_result_item enchant_count="20" item_id="110109202">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="113609101">
+		<purification_result_item enchant_count="20" item_id="113609201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="113309101">
+		<purification_result_item enchant_count="20" item_id="113309201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="113309102">
+		<purification_result_item enchant_count="20" item_id="113309202">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="113509101">
+		<purification_result_item enchant_count="20" item_id="113509201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="113509102">
+		<purification_result_item enchant_count="20" item_id="113509202">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="113509103">
+		<purification_result_item enchant_count="20" item_id="113509203">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="113509104">
+		<purification_result_item enchant_count="20" item_id="113509204">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="113109101">
+		<purification_result_item enchant_count="20" item_id="113109201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="113109102">
+		<purification_result_item enchant_count="20" item_id="113109202">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="112609101">
+		<purification_result_item enchant_count="20" item_id="112609201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="112309101">
+		<purification_result_item enchant_count="20" item_id="112309201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="112309102">
+		<purification_result_item enchant_count="20" item_id="112309202">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="112509101">
+		<purification_result_item enchant_count="20" item_id="112509201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="112509102">
+		<purification_result_item enchant_count="20" item_id="112509202">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="112509103">
+		<purification_result_item enchant_count="20" item_id="112509203">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="112509104">
+		<purification_result_item enchant_count="20" item_id="112509204">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="112109101">
+		<purification_result_item enchant_count="20" item_id="112109201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="112109102">
+		<purification_result_item enchant_count="20" item_id="112109202">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="111609101">
+		<purification_result_item enchant_count="20" item_id="111609201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="111309101">
+		<purification_result_item enchant_count="20" item_id="111309201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="111309102">
+		<purification_result_item enchant_count="20" item_id="111309202">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="111509101">
+		<purification_result_item enchant_count="20" item_id="111509201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="111509102">
+		<purification_result_item enchant_count="20" item_id="111509202">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="111509103">
+		<purification_result_item enchant_count="20" item_id="111509203">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="111509104">
+		<purification_result_item enchant_count="20" item_id="111509204">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="111109101">
+		<purification_result_item enchant_count="20" item_id="111109201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="111109102">
+		<purification_result_item enchant_count="20" item_id="111109202">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="114609101">
+		<purification_result_item enchant_count="20" item_id="114609201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="114309101">
+		<purification_result_item enchant_count="20" item_id="114309201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="114309102">
+		<purification_result_item enchant_count="20" item_id="114309202">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="114509101">
+		<purification_result_item enchant_count="20" item_id="114509201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="114509102">
+		<purification_result_item enchant_count="20" item_id="114509202">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="114509103">
+		<purification_result_item enchant_count="20" item_id="114509203">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="114509104">
+		<purification_result_item enchant_count="20" item_id="114509204">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="114109101">
+		<purification_result_item enchant_count="20" item_id="114109201">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="114109102">
+		<purification_result_item enchant_count="20" item_id="114109202">
+			<required_materials>
+				<sub_material_item count="1000" id="186000177"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="110559114">
+		<purification_result_item enchant_count="20" item_id="110509214">
+			<required_materials>
+				<sub_material_item count="1000" id="186000325"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="110109111">
+		<purification_result_item enchant_count="20" item_id="110109211">
+			<required_materials>
+				<sub_material_item count="1000" id="186000325"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="113509114">
+		<purification_result_item enchant_count="20" item_id="113509214">
+			<required_materials>
+				<sub_material_item count="1000" id="186000325"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="113109111">
+		<purification_result_item enchant_count="20" item_id="113109211">
+			<required_materials>
+				<sub_material_item count="1000" id="186000325"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="112509114">
+		<purification_result_item enchant_count="20" item_id="112509214">
+			<required_materials>
+				<sub_material_item count="1000" id="186000325"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="112109111">
+		<purification_result_item enchant_count="20" item_id="112109211">
+			<required_materials>
+				<sub_material_item count="1000" id="186000325"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="111509114">
+		<purification_result_item enchant_count="20" item_id="111509214">
+			<required_materials>
+				<sub_material_item count="1000" id="186000325"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="111109111">
+		<purification_result_item enchant_count="20" item_id="111109211">
+			<required_materials>
+				<sub_material_item count="1000" id="186000325"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="114509114">
+		<purification_result_item enchant_count="20" item_id="114509214">
+			<required_materials>
+				<sub_material_item count="1000" id="186000325"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+	<item_purification base_item="114109111">
+		<purification_result_item enchant_count="20" item_id="114109211">
+			<required_materials>
+				<sub_material_item count="1000" id="186000325"/>
+				<sub_material_item count="5" id="166020000"/>
+			</required_materials>
+			<abyss_point_needed count="500000"/>
+		</purification_result_item>
+	</item_purification>
+</item_purifications>

@@ -1,0 +1,418 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<xs:schema version="1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:include schemaLocation="../achievement_data/achievement_data.xsd"/>
+	<xs:include schemaLocation="../global_types.xsd"/>
+	<xs:include schemaLocation="../import.xsd"/>
+	<xs:element name="achievement_scripts" type="AchievementScripts"/>
+	<xs:complexType name="AchievementScripts">
+		<xs:sequence minOccurs="0" maxOccurs="unbounded">
+			<xs:element ref="import" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="achiev" type="AchievData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="collect" type="CollectData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="craft" type="AchievementCraftData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="hunt" type="HuntData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="hunt_spawned" type="HuntSpawnedData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="pvp_ranked_kill" type="PvpRankedKillData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="pvp_world_kill" type="PvpWorldKillData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="pvp_event_kill" type="PvpEventKillData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="pvp_zone_kill" type="PvpZoneKillData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="pvp_solo_kill" type="PvpSoloKillData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="quest" type="QuestData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="use" type="UseData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="xml_achievement" type="XmlAchievementData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="skill_learn" type="SkillLearnData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="world" type="EnterWorldData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="zone" type="EnterZoneData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="legion_member_add" type="LegionMemberAddData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="legion_member_enter_game" type="LegionMemberEnterGameData" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="on_custom_event" type="OnCustomAchievEventData" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="AchievementScriptData" abstract="true">
+		<xs:attribute name="id" type="xs:int" use="required"/>
+		<xs:attribute name="movie" type="xs:int" use="optional"/>
+	</xs:complexType>
+	<xs:complexType name="XmlAchievementData">
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:sequence>
+					<xs:element name="on_talk_event" type="OnTalkAchievementEvent" minOccurs="0" maxOccurs="unbounded"/>
+					<xs:element name="on_kill_event" type="OnKillAchievementEvent" minOccurs="0" maxOccurs="unbounded"/>
+				</xs:sequence>
+				<xs:attribute name="start_npc_id" type="xs:int"/>
+				<xs:attribute name="end_npc_id" type="xs:int"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="AchievementCondition" abstract="true">
+		<xs:attribute name="op" type="AchievementConditionOperation" use="required"/>
+	</xs:complexType>
+	<xs:complexType name="AchievementOperation" abstract="true"/>
+	<xs:complexType name="AchievementEvent" abstract="true">
+		<xs:sequence>
+			<xs:element name="conditions" type="AchievementConditions" minOccurs="0" maxOccurs="1"/>
+			<xs:element name="operations" type="AchievementOperations" minOccurs="0" maxOccurs="1"/>
+		</xs:sequence>
+		<xs:attribute name="ids" type="NumListType"/>
+	</xs:complexType>
+	<xs:complexType name="AchievementVar">
+		<xs:sequence>
+			<xs:element name="npc" type="AchievementNpc" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="value" type="xs:int" use="required"/>
+	</xs:complexType>
+	<xs:complexType name="AchievementNpc">
+		<xs:attribute name="id" type="xs:int" use="required"/>
+	</xs:complexType>
+	<xs:complexType name="OnTalkAchievementEvent">
+		<xs:complexContent>
+			<xs:extension base="AchievementEvent">
+				<xs:sequence>
+					<xs:element name="var" type="AchievementVar" minOccurs="0" maxOccurs="unbounded"/>
+				</xs:sequence>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="OnKillAchievementEvent">
+		<xs:complexContent>
+			<xs:extension base="AchievementEvent">
+				<xs:sequence>
+					<xs:element name="monster" type="AchievementMonster" minOccurs="0" maxOccurs="unbounded"/>
+					<xs:element name="complite" type="AchievementOperations" minOccurs="0" maxOccurs="1"/>
+				</xs:sequence>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="AchievementConditions">
+		<xs:sequence minOccurs="0" maxOccurs="unbounded">
+			<xs:element name="npc_id" type="NpcIdAchievementCondition" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="pc_inventory" type="PcInventoryAchievementCondition" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="achievement_status" type="StatusAchievementCondition" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="achievement_var" type="VarAchievementCondition" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="operate" type="AchievementConditionUnionType" use="required"/>
+	</xs:complexType>
+	<xs:complexType name="AchievementOperations">
+		<xs:sequence minOccurs="0" maxOccurs="unbounded">
+			<xs:element name="give_item" type="GiveItemAchievementOperation" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="set_achievement_var" type="SetVarAchievementOperation" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="npc_dialog" type="NpcDialogAchievementOperation" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="set_achievement_status" type="SetStatusAchievementOperation" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="start_achievement" type="StartAchievementOperation" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="take_item" type="TakeItemAchievementOperation" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="collect_items" type="CollectItemAchievementOperation" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="npc_use" type="ActionItemUseAchievementOperation" minOccurs="0" maxOccurs="unbounded"/>
+			<xs:element name="kill" type="KillAchievementOperation" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+		<xs:attribute name="override" type="xs:boolean" default="true"/>
+	</xs:complexType>
+	<xs:complexType name="NpcIdAchievementCondition">
+		<xs:complexContent>
+			<xs:extension base="AchievementCondition">
+				<xs:attribute name="values" type="xs:int" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="PcInventoryAchievementCondition">
+		<xs:complexContent>
+			<xs:extension base="AchievementCondition">
+				<xs:attribute name="item_id" type="xs:int" use="required"/>
+				<xs:attribute name="count" type="xs:long" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="StatusAchievementCondition">
+		<xs:complexContent>
+			<xs:extension base="AchievementCondition">
+				<xs:attribute name="value" type="AchievementStatus" use="required"/>
+				<xs:attribute name="achievement_id" type="xs:int"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="VarAchievementCondition">
+		<xs:complexContent>
+			<xs:extension base="AchievementCondition">
+				<xs:attribute name="value" type="xs:int" use="required"/>
+				<xs:attribute name="var_id" type="xs:int" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="GiveItemAchievementOperation">
+		<xs:complexContent>
+			<xs:extension base="AchievementOperation">
+				<xs:attribute name="item_id" type="xs:int" use="required"/>
+				<xs:attribute name="count" type="xs:int" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="SetVarAchievementOperation">
+		<xs:complexContent>
+			<xs:extension base="AchievementOperation">
+				<xs:attribute name="var_id" type="xs:int" use="required"/>
+				<xs:attribute name="value" type="xs:int" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="NpcDialogAchievementOperation">
+		<xs:complexContent>
+			<xs:extension base="AchievementOperation">
+				<xs:attribute name="id" type="xs:int" use="required"/>
+				<xs:attribute name="achievement_id" type="xs:int"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="SetStatusAchievementOperation">
+		<xs:complexContent>
+			<xs:extension base="AchievementOperation">
+				<xs:attribute name="status" type="AchievementStatus" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="KillAchievementOperation">
+		<xs:complexContent>
+			<xs:extension base="AchievementOperation"/>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="StartAchievementOperation">
+		<xs:complexContent>
+			<xs:extension base="AchievementOperation">
+				<xs:attribute name="id" type="xs:int" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="CollectItemAchievementOperation">
+		<xs:complexContent>
+			<xs:extension base="AchievementOperation">
+				<xs:sequence>
+					<xs:element name="true" type="AchievementOperations" minOccurs="1" maxOccurs="1"/>
+					<xs:element name="false" type="AchievementOperations" minOccurs="1" maxOccurs="1"/>
+				</xs:sequence>
+				<xs:attribute name="removeItems" type="xs:boolean" default="true"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="ActionItemUseAchievementOperation">
+		<xs:complexContent>
+			<xs:extension base="AchievementOperation">
+				<xs:sequence>
+					<xs:element name="finish" type="AchievementOperations" minOccurs="1" maxOccurs="1"/>
+				</xs:sequence>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="TakeItemAchievementOperation">
+		<xs:complexContent>
+			<xs:extension base="AchievementOperation">
+				<xs:attribute name="item_id" type="xs:int" use="required"/>
+				<xs:attribute name="count" type="xs:int" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:simpleType name="AchievementConditionUnionType">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="AND"/>
+			<xs:enumeration value="OR"/>
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:simpleType name="AchievementConditionOperation">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="EQUAL"/>
+			<xs:enumeration value="GREATER"/>
+			<xs:enumeration value="GREATER_EQUAL"/>
+			<xs:enumeration value="LESSER"/>
+			<xs:enumeration value="LESSER_EQUAL"/>
+			<xs:enumeration value="NOT_EQUAL"/>
+			<xs:enumeration value="IN"/>
+			<xs:enumeration value="NOT_IN"/>
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:simpleType name="AchievementStatus">
+		<xs:restriction  base="xs:string">
+			<xs:enumeration value="NONE"/>
+			<xs:enumeration value="START"/>
+			<xs:enumeration value="REWARD"/>
+			<xs:enumeration value="COMPLETE"/>
+			<xs:enumeration value="LOCKED"/>
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:complexType name="AchievData">
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:attribute name="achiev" type="IntListType"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="CollectData">
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:sequence>
+					<xs:element name="item" type="AchievementItem" minOccurs="0" maxOccurs="unbounded"/>
+				</xs:sequence>
+				<xs:attribute name="all" type="xs:boolean" default="false"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="AchievementCraftData">
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:sequence>
+					<xs:element name="item" type="AchievementItem" minOccurs="0" maxOccurs="unbounded"/>
+				</xs:sequence>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="AchievementItem">
+		<xs:attribute name="var" type="xs:int"/>
+		<xs:attribute name="id" type="xs:int" use="required"/>
+		<xs:attribute name="count" type="xs:int" use="required"/>
+	</xs:complexType>
+	<xs:complexType name="HuntData">
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:sequence>
+					<xs:element name="monster" type="AchievementMonster" minOccurs="0" maxOccurs="unbounded"/>
+				</xs:sequence>
+				<xs:attribute name="aggro_start_npcs" type="IntListType" default="0"/>
+				<xs:attribute name="start_dist_npc_id" type="xs:int" default="0"/>
+				<xs:attribute name="all" type="xs:boolean" default="false"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="HuntSpawnedData">
+		<xs:complexContent>
+			<xs:extension base="HuntData"/>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="UseData" >
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:sequence>
+					<xs:element name="item" type="AchievementVarData" minOccurs="0" maxOccurs="unbounded"/>
+					<xs:element name="skill" type="AchievementVarData" minOccurs="0" maxOccurs="unbounded"/>
+				</xs:sequence>
+				<xs:attribute name="all" type="xs:boolean" default="false"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="AchievementNpcInfos" >
+		<xs:attribute name="var" type="xs:int" use="required"/>
+		<xs:attribute name="npc_id" type="xs:int" use="required"/>
+		<xs:attribute name="achievement_dialog" type="xs:int" use="required"/>
+		<xs:attribute name="close_dialog" type="xs:int" default="0"/>
+		<xs:attribute name="movie" type="xs:int" default="0"/>
+	</xs:complexType>
+	<xs:complexType name="AchievementMonster">
+		<xs:attribute name="var" type="xs:int"/>
+		<xs:attribute name="start_var" type="xs:int" default="0"/>
+		<xs:attribute name="end_var" type="xs:int" use="required"/>
+		<xs:attribute name="spawner_object" type="xs:int" default="0"/>
+		<xs:attribute name="npc_ids" type="IntListType" use="required"/>
+	</xs:complexType>
+	<xs:complexType name="EnterWorldData">
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:attribute name="worldId" type="xs:int" use="required"/>
+				<xs:attribute name="amount" type="xs:int" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="EnterZoneData">
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:attribute name="zone" type="xs:string" use="required"/>
+				<xs:attribute name="amount" type="xs:int" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="PvpRankedKillData">
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:attribute name="rank" type="xs:int" use="required"/>
+				<xs:attribute name="class" type="playerClass" use="required"/>
+				<xs:attribute name="amount" type="xs:int" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="PvpWorldKillData">
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:attribute name="worlds" type="IntListType" use="required"/>
+				<xs:attribute name="amount" type="xs:int" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="PvpEventKillData">
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:attribute name="event_ids" type="IntListType" use="required"/>
+				<xs:attribute name="kills_count" type="xs:int" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="PvpZoneKillData">
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:attribute name="zone" type="xs:string" use="required"/>
+				<xs:attribute name="amount" type="xs:int" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="PvpSoloKillData">
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:attribute name="rank" type="xs:int" use="required"/>
+				<xs:attribute name="class" type="playerClass" use="required"/>
+				<xs:attribute name="amount" type="xs:int" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="QuestData">
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:attribute name="quest" type="IntListType"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="SkillLearnData">
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:sequence>
+					<xs:element name="skill" type="AchievementSkill" minOccurs="0" maxOccurs="unbounded"/>
+				</xs:sequence>
+				<xs:attribute name="all" type="xs:boolean" default="false"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="LegionMemberAddData">
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:attribute name="members_count" type="xs:int" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="LegionMemberEnterGameData">
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:attribute name="members_count" type="xs:int" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="OnCustomAchievEventData">
+		<xs:complexContent>
+			<xs:extension base="AchievementScriptData">
+				<xs:attribute name="trigger_count" type="xs:int" use="required"/>
+			</xs:extension>
+		</xs:complexContent>
+	</xs:complexType>
+	<xs:complexType name="AchievementSkill">
+		<xs:attribute name="var" type="xs:int"/>
+		<xs:attribute name="id" type="xs:int" use="required"/>
+		<xs:attribute name="level" type="xs:int" use="required"/>
+	</xs:complexType>
+	<xs:complexType name="AchievementVarData">
+		<xs:attribute name="id" type="xs:int" use="required"/>
+		<xs:attribute name="start_var" type="xs:int" default="0"/>
+		<xs:attribute name="end_var" type="xs:int" use="required"/>
+		<xs:attribute name="var_num" type="xs:int" default="0"/>
+	</xs:complexType>
+</xs:schema>

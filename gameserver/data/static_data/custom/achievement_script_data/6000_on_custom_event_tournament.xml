@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<achievement_scripts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="achievement_script_data.xsd">
+	<!-- Третье место в турнире 1х1! -->
+	<on_custom_event id="6000" trigger_count="1"/>
+	<!-- Второе место в турнире 1х1! -->
+	<on_custom_event id="6001" trigger_count="1"/>
+	<!-- Первое место в турнире 1х1! -->
+	<on_custom_event id="6002" trigger_count="1"/>
+</achievement_scripts>

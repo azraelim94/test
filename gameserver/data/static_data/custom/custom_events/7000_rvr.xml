@@ -1,0 +1,1006 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custom_events xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="custom_events.xsd">
+	<custom_event event_id="7000" world_id="210070000" instance_type="PVP" hide_info="false" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions fly="true" goodstones="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="RVR" announce="Запущен ивент: RVR" dialog="Карта: Сигния. Переместиться в RVR локацию, где будет происходить противостояние 2х рас?"/>
+			<description language="ENGLISH" name="RVR" announce="Event started: RVR" dialog="Map: Cygnea. Move to the RVR location where the confrontation will take place 2 races?"/>
+			<description language="CHINA" name="Race Vs Race" announce="RVR位置门户已打开" dialog="移至RVR位置？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290934" x="1550.4092" y="1511.5562" z="565.9249" h="61"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290934" x="1275.6454" y="1344.4407" z="204.4608" h="90"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 2-4,6-8,10-12,15,16,19,23,0 ? * *" duration="55" schedule_type="RANDOM_RVR_AFTER_SOURCE"/>
+		</schedule_group>
+		<registration_properties entry_type="SINGLE" teleport_type="RACE" players_required="1" teams_required="0" max_players_required="false" start_delay="1" spawn_personal_registrator="false" spawn_common_registrator="true"/>
+		<entry_points>
+            <point x="2745.4329" y="1753.206" z="380.125" h="97"/>
+            <point x="1356.1874" y="1264.5471" z="477.4637" h="103"/>
+		</entry_points>
+		<spawns>
+	        <spawn npc_id="258281" respawn_time="295">
+	            <spot x="1376.4268" y="1256.2947" z="477.86685" h="103"/>
+	            <spot x="1359.1935" y="1243.4177" z="477.86685" h="103"/>
+	            <spot x="1322.069" y="1309.0745" z="477.4637" h="42"/>
+	            <spot x="1382.5343" y="1216.026" z="465.96823" h="104"/>
+	            <spot x="1398.8439" y="1229.355" z="465.5" h="104"/>
+	        </spawn>
+	        <spawn npc_id="801958" respawn_time="295">
+	            <spot x="1356.1874" y="1264.5471" z="477.4637" h="103"/>
+	        </spawn>
+	        <spawn npc_id="253665" respawn_time="65">
+	            <spot x="1681.1838" y="1079.2059" z="435.35202" h="19"/>
+	            <spot x="1722.2286" y="1101.5785" z="433.95935" h="16"/>
+	            <spot x="1706.9668" y="1137.8016" z="435.5124" h="7"/>
+	            <spot x="1674.166" y="1131.5186" z="434.73962" h="62"/>
+	            <spot x="1760.4991" y="1176.3344" z="439.5312" h="23"/>
+	            <spot x="1796.4893" y="1131.234" z="440.67154" h="28"/>
+	            <spot x="1833.6361" y="1157.9365" z="440.4733" h="60"/>
+	            <spot x="1804.3231" y="1213.069" z="439.4822" h="7"/>
+	            <spot x="1893.224" y="1251.9119" z="440.92902" h="76"/>
+	            <spot x="2001.366" y="1128.0781" z="440.84027" h="28"/>
+	            <spot x="2004.0099" y="1219.1062" z="440.91696" h="115"/>
+	            <spot x="2047.7307" y="1195.6274" z="437.06732" h="30"/>
+	            <spot x="2059.9927" y="1254.0137" z="431.00217" h="49"/>
+	            <spot x="2090.572" y="1277.936" z="431.21423" h="3"/>
+	            <spot x="2099.4644" y="1227.9202" z="428.9035" h="97"/>
+	            <spot x="2122.156" y="1194.9874" z="427.53668" h="103"/>
+	            <spot x="2167.6074" y="1223.0239" z="427.50522" h="22"/>
+	            <spot x="2195.0723" y="1297.8094" z="430.0432" h="5"/>
+	            <spot x="2173.4128" y="1368.989" z="433.58832" h="18"/>
+	            <spot x="2135.867" y="1379.4373" z="431.03516" h="55"/>
+	            <spot x="2114.3474" y="1404.7792" z="429.33063" h="15"/>
+	            <spot x="2035.882" y="1308.803" z="432.1142" h="96"/>
+	            <spot x="2082.9739" y="1329.5312" z="429.05762" h="19"/>
+	            <spot x="2242.4946" y="1347.8107" z="437.48093" h="9"/>
+	            <spot x="2210.5823" y="1415.3079" z="436.9251" h="37"/>
+	            <spot x="2239.3337" y="1454.6444" z="436.95972" h="14"/>
+	            <spot x="2311.2202" y="1379.5906" z="436.90057" h="9"/>
+	            <spot x="2338.8384" y="1390.31" z="437.71216" h="14"/>
+	            <spot x="2347.5127" y="1416.6881" z="437.71216" h="25"/>
+	            <spot x="2365.842" y="1439.207" z="437.82544" h="14"/>
+	            <spot x="2406.9863" y="1433.4736" z="437.81165" h="118"/>
+	            <spot x="2412.8022" y="1464.9767" z="436.92514" h="21"/>
+	            <spot x="2426.7178" y="1415.2142" z="436.12076" h="5"/>
+	            <spot x="2375.566" y="1360.0071" z="436.7197" h="88"/>
+	            <spot x="2367.6794" y="1342.962" z="436.7197" h="15"/>
+	            <spot x="2359.8376" y="1329.8063" z="436.7197" h="36"/>
+	            <spot x="2160.6543" y="1331.185" z="431.2708" h="70"/>
+	            <spot x="2139.6367" y="1308.3911" z="430.25" h="79"/>
+	            <spot x="2093.3508" y="1258.0901" z="430.26126" h="73"/>
+	            <spot x="1977.6971" y="1187.0331" z="440.42065" h="67"/>
+	            <spot x="1922.4795" y="1139.2899" z="439.16885" h="68"/>
+	            <spot x="1915.3594" y="1123.1859" z="439.16885" h="66"/>
+	            <spot x="1902.65" y="1135.0856" z="439.16885" h="26"/>
+	        </spawn>
+	        <spawn npc_id="253650" respawn_time="65">
+	            <spot x="1682.2645" y="1081.3695" z="435.30252" h="80"/>
+	            <spot x="1721.8234" y="1104.6106" z="434.32632" h="92"/>
+	            <spot x="1709.9683" y="1138.5009" z="435.43738" h="67"/>
+	            <spot x="1671.5078" y="1129.5555" z="434.9643" h="12"/>
+	            <spot x="1760.4684" y="1179.2941" z="439.5" h="87"/>
+	            <spot x="1798.6526" y="1132.3588" z="440.625" h="69"/>
+	            <spot x="1831.0983" y="1156.3562" z="440.27228" h="10"/>
+	            <spot x="1805.3848" y="1215.7404" z="439.78186" h="82"/>
+	            <spot x="1890.7842" y="1249.5685" z="441.22797" h="14"/>
+	            <spot x="2004.2566" y="1129.8354" z="441.11472" h="71"/>
+	            <spot x="2005.7134" y="1216.2794" z="441.3401" h="40"/>
+	            <spot x="2048.504" y="1198.876" z="436.87402" h="84"/>
+	            <spot x="2056.718" y="1254.5557" z="431.2746" h="116"/>
+	            <spot x="2094.3103" y="1277.2761" z="431.0" h="58"/>
+	            <spot x="2101.5999" y="1225.6667" z="428.7292" h="45"/>
+	            <spot x="2125.1792" y="1193.196" z="427.53458" h="45"/>
+	            <spot x="2167.45" y="1224.9272" z="427.50525" h="89"/>
+	            <spot x="2198.3528" y="1299.864" z="430.50507" h="70"/>
+	            <spot x="2174.5234" y="1370.8547" z="433.6577" h="79"/>
+	            <spot x="2132.4832" y="1377.8063" z="431.0423" h="13"/>
+	            <spot x="2115.9016" y="1408.0386" z="429.33063" h="78"/>
+	            <spot x="2038.176" y="1306.4031" z="432.4386" h="42"/>
+	            <spot x="2086.1643" y="1330.5396" z="429.34128" h="66"/>
+	            <spot x="2245.3577" y="1348.1003" z="437.29016" h="61"/>
+	            <spot x="2209.5176" y="1418.0436" z="436.65244" h="95"/>
+	            <spot x="2240.4653" y="1454.6534" z="436.98825" h="78"/>
+	            <spot x="2313.0308" y="1381.9275" z="436.87952" h="84"/>
+	            <spot x="2340.4575" y="1392.4924" z="437.71216" h="76"/>
+	            <spot x="2347.7876" y="1419.4907" z="437.71216" h="88"/>
+	            <spot x="2408.6697" y="1431.889" z="437.86807" h="51"/>
+	            <spot x="2367.595" y="1439.2059" z="437.82538" h="66"/>
+	            <spot x="2412.1914" y="1466.8254" z="436.92657" h="95"/>
+	            <spot x="2428.7634" y="1415.433" z="436.31" h="76"/>
+	            <spot x="2376.2803" y="1358.4717" z="436.7197" h="38"/>
+	            <spot x="2369.2065" y="1344.7041" z="436.7197" h="71"/>
+	            <spot x="2358.8135" y="1332.518" z="436.7197" h="96"/>
+	            <spot x="2159.7957" y="1328.76" z="430.89697" h="22"/>
+	            <spot x="2139.4941" y="1305.6865" z="430.003" h="27"/>
+	            <spot x="2091.9275" y="1256.3014" z="430.03766" h="17"/>
+	            <spot x="1975.9292" y="1184.393" z="440.04468" h="14"/>
+	            <spot x="1920.555" y="1139.9313" z="439.16885" h="113"/>
+	            <spot x="1912.536" y="1121.5167" z="439.16885" h="7"/>
+	            <spot x="1904.6174" y="1136.6991" z="439.16885" h="74"/>
+	        </spawn>
+	        <spawn npc_id="801956" respawn_time="295">
+	            <spot x="2075.2625" y="1389.8833" z="427.45575" h="40"/>
+	        </spawn>
+	        <spawn npc_id="801957" respawn_time="295">
+	            <spot x="2745.4329" y="1753.206" z="380.125" h="97"/>
+	        </spawn>
+	        <spawn npc_id="258280" respawn_time="295">
+	            <spot x="2753.853" y="1704.1903" z="380.0" h="98"/>
+	            <spot x="2775.7095" y="1714.8689" z="380.125" h="99"/>
+	            <spot x="2737.9495" y="1742.8986" z="380.25" h="37"/>
+	            <spot x="2757.238" y="1751.3346" z="380.125" h="46"/>
+				<spot x="2733.9666" y="1700.0098" z="385.04758" h="98"/>
+				<spot x="2720.6904" y="1722.2595" z="389.73053" h="97"/>
+				<spot x="2790.7307" y="1725.2797" z="385.04758" h="98"/>
+				<spot x="2782.443" y="1750.0519" z="389.73053" h="99"/>
+	        </spawn>
+		</spawns>
+		<npc_templates>
+			<npc_template npc_id="258280" level="75" name="sacred image of kaisinel" name_id="344183" height="17.5" group_drop="AB_ATTACKTOWER" rank="VETERAN" rating="ELITE" race="ELYOS" tribe="USEALL_LDF5_TOWER_LI" type="ABYSS_GUARD" ai="aggressive" srange="25" adelay="2645" hpgauge="14">
+				<stats maxHp="999999999" maxXp="110" main_hand_attack="50000" main_hand_accuracy="9999" pdef="9999" mresist="9999" power="605" evasion="9999" accuracy="9999" phys_crit_resist="9999"/>
+				<bound_radius front="2.17" side="2.17" upper="17.5"/>
+			</npc_template>
+			<npc_template npc_id="258281" level="75" name="sacred image of marchutan" name_id="344184" height="17.5" group_drop="AB_ATTACKTOWER" rank="VETERAN" rating="ELITE" race="ASMODIANS" tribe="USEALL_LDF5_TOWER_DA" type="ABYSS_GUARD" ai="aggressive" srange="25" adelay="2645" hpgauge="14">
+				<stats maxHp="999999999" maxXp="110" main_hand_attack="50000" main_hand_accuracy="9999" pdef="9999" mresist="9999" power="605" evasion="9999" accuracy="9999" phys_crit_resist="9999"/>
+				<bound_radius front="2.17" side="2.17" upper="17.5"/>
+			</npc_template>
+			<npc_template npc_id="253665" level="65" name="prison guard" name_id="307511" height="2.4" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GUARD" type="ABYSS_GUARD" abyss_type="DEFENDER" ai="aggressive" srange="10" arange="4" adelay="2100" arate="1000" hpgauge="3">
+					<stats maxHp="40000" maxXp="6019" main_hand_attack="100" main_hand_accuracy="2600" pdef="1300" mresist="1700" power="1200" evasion="2900" accuracy="2400" boost_mskill_resist="250" phys_crit_resist="300">
+						<speeds walk="6.75" group_walk="6.75" run="6.75" run_fight="15" group_run_fight="6.75"/>
+				</stats>
+				<equipment>
+					<item>113600128</item>
+					<item>110600142</item>
+					<item>100000031</item>
+					<item>115000129</item>
+					<item>112600123</item>
+					<item>111600135</item>
+					<item>114600136</item>
+					<item>125200001</item>
+				</equipment>
+				<bound_radius front="0.3" side="0.42" upper="2.4"/>
+			</npc_template>
+			<npc_template npc_id="253650" level="65" name="prison guard" name_id="307496" height="2.4" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GUARD_DARK" type="ABYSS_GUARD" abyss_type="GUARD" ai="aggressive" srange="10" arange="4" adelay="2100" arate="1000" hpgauge="3" floatcorpse="true">
+					<stats maxHp="40000" maxXp="6019" main_hand_attack="100" main_hand_accuracy="2600" pdef="1300" mresist="1700" power="1200" evasion="2900" accuracy="2400" boost_mskill_resist="250" phys_crit_resist="300">
+						<speeds walk="6.75" group_walk="6.75" run="6.75" run_fight="15" group_run_fight="6.75"/>
+				</stats>
+				<equipment>
+					<item>113600516</item>
+					<item>110600551</item>
+					<item>100000032</item>
+					<item>115000130</item>
+					<item>112600503</item>
+					<item>111600521</item>
+					<item>114600507</item>
+					<item>125200002</item>
+				</equipment>
+				<bound_radius front="0.3" side="0.42" upper="2.4"/>
+			</npc_template>
+			<npc_template npc_id="257004" level="65" name="dux" name_id="319321" height="10.5" title_id="314389" group_drop="LGUARDIANCHIEF" rank="VETERAN" rating="LEGENDARY" race="GCHIEF_LIGHT" tribe="F4GUARD_LIGHT" type="ABYSS_GUARD" abyss_type="BOSS" ai="siege_protector" srange="20" arange="37" adelay="2100" arate="1000" hpgauge="27">
+				<stats maxHp="50000000" maxXp="55060000" main_hand_attack="3050" main_hand_accuracy="2974" pdef="1380" mresist="2105" power="1331" evasion="3364" accuracy="2655" boost_mskill_resist="1335" phys_crit_resist="366"/>
+				<equipment>
+					<item>100000037</item>
+				</equipment>
+				<bound_radius front="3.92" side="1.4" upper="10.5"/>
+			</npc_template>
+			<npc_template npc_id="257005" level="65" name="stallari" name_id="319322" height="10.5" title_id="314389" group_drop="DGUARDIANCHIEF" rank="VETERAN" rating="LEGENDARY" race="GCHIEF_DARK" tribe="F4GUARD_DARK" type="ABYSS_GUARD" abyss_type="BOSS" ai="siege_protector" srange="20" arange="37" adelay="2100" arate="1000" hpgauge="27">
+				<stats maxHp="50000000" maxXp="55060000" main_hand_attack="3050" main_hand_accuracy="2974" pdef="1380" mresist="2105" power="1331" evasion="3364" accuracy="2655" boost_mskill_resist="1335" phys_crit_resist="366"/>
+				<equipment>
+					<item>100000038</item>
+				</equipment>
+				<bound_radius front="3.675" side="2.065" upper="10.5"/>
+			</npc_template>
+		</npc_templates>
+		<npc_drops>
+		<!-- Дроп с обычных мобов -->
+			<npc_drop npc_id="253665" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="Монеты катаклизма">
+					<drop chance="100" min_amount="1" max_amount="3" item_id="186000177" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Кинара">
+					<drop chance="100" min_amount="1000000" max_amount="5000000" item_id="182400001" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="253650" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="Монеты катаклизма">
+					<drop chance="100" min_amount="1" max_amount="3" item_id="186000177" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Кинара">
+					<drop chance="100" min_amount="1000000" max_amount="5000000" item_id="182400001" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="257004" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="Пухи">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101301291" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100901400" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101701391" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100201534" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100001771" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100101359" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101501381" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="115001803" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="115001804" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100501336" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100601455" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101801247" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101901156" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102101091" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102001274" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101303003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100903003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101703003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100203003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100003003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503004" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100503003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100603003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101803003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101903003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102103003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102003003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103004" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="115003006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102003004" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101303006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100903006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100203006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100003006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103007" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101303005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100903005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100203005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100003005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503005" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Крылья">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="187005005" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="257005" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="Пухи">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101301291" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100901400" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101701391" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100201534" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100001771" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100101359" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101501381" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="115001803" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="115001804" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100501336" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100601455" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101801247" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101901156" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102101091" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102001274" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101303003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100903003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101703003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100203003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100003003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503004" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100503003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100603003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101803003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101903003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102103003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102003003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103004" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="115003006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102003004" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101303006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100903006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100203006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100003006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103007" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101303005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100903005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100203005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100003005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503005" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Крылья">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="187005005" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+		</npc_drops>
+	</custom_event>
+	<custom_event event_id="7001" world_id="220080000" instance_type="PVP" hide_info="false" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions fly="true" goodstones="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="RVR" announce="Запущен ивент: RVR" dialog="Карта: Эншар. Переместиться в RVR локацию, где будет происходить противостояние 2х рас?"/>
+			<description language="ENGLISH" name="RVR" announce="Event started: RVR" dialog="Map: Enshar. Move to the RVR location where the confrontation will take place 2 races?"/>
+			<description language="CHINA" name="Race Vs Race" announce="RVR位置门户已打开" dialog="移至RVR位置？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290910" x="1550.4092" y="1511.5562" z="565.9249" h="61"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290910" x="1275.6454" y="1344.4407" z="204.4608" h="90"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 2-4,6-8,10-12,15,16,19,23,0 ? * *" duration="55" schedule_type="RANDOM_RVR_AFTER_SOURCE"/>
+		</schedule_group>
+		<registration_properties entry_type="SINGLE" teleport_type="RACE" players_required="1" teams_required="0" max_players_required="false" start_delay="1" spawn_personal_registrator="false" spawn_common_registrator="true"/>
+		<entry_points>
+            <point x="534.84296" y="814.671" z="266.8008" h="85"/>	
+            <point x="789.8062" y="273.489" z="229.91905" h="63"/>
+		</entry_points>
+		<spawns>
+			<spawn npc_id="801957" respawn_time="295">
+				<spot x="534.84296" y="814.671" z="266.8008" h="85"/>
+			</spawn>
+			<spawn npc_id="258280" respawn_time="295">
+				<spot x="500.93277" y="791.52856" z="267.97375" h="60"/>
+				<spot x="544.3687" y="793.399" z="264.67487" h="92"/>
+				<spot x="516.38727" y="820.6443" z="268.84286" h="97"/>
+				<spot x="561.811" y="727.23175" z="260.74353" h="83"/>
+				<spot x="523.60425" y="728.2121" z="258.7257" h="98"/>
+			</spawn>
+			<spawn npc_id="258281" respawn_time="295">
+				<spot x="770.46277" y="262.33588" z="230.0" h="32"/>
+				<spot x="767.32794" y="277.77994" z="230.0" h="94"/>
+				<spot x="738.99744" y="280.09164" z="231.23694" h="65"/>
+				<spot x="743.71405" y="249.91624" z="231.40541" h="66"/>
+			</spawn>
+			<spawn npc_id="801958" respawn_time="295">
+				<spot x="789.8062" y="273.489" z="229.91905" h="63"/>
+			</spawn>
+			<spawn npc_id="253665" respawn_time="65">
+				<spot x="155.29926" y="494.75378" z="195.99669" h="37"/>
+				<spot x="145.33824" y="521.4951" z="195.95772" h="31"/>
+				<spot x="160.19408" y="549.4463" z="195.875" h="14"/>
+				<spot x="179.0786" y="564.1751" z="196.18259" h="8"/>
+				<spot x="208.01343" y="569.0541" z="196.19003" h="115"/>
+				<spot x="230.1798" y="554.4744" z="195.92712" h="101"/>
+				<spot x="238.41685" y="532.56213" z="196.0" h="93"/>
+				<spot x="188.89186" y="477.58075" z="197.64787" h="15"/>
+				<spot x="236.07558" y="495.45447" z="196.62973" h="101"/>
+				<spot x="213.78633" y="470.14957" z="197.39636" h="54"/>
+				<spot x="235.62782" y="440.32297" z="194.89825" h="5"/>
+				<spot x="252.46475" y="428.13074" z="195.05809" h="109"/>
+				<spot x="288.14157" y="443.29294" z="197.37505" h="95"/>
+				<spot x="305.72855" y="418.0391" z="198.67494" h="101"/>
+				<spot x="303.45944" y="370.3823" z="197.11703" h="37"/>
+				<spot x="264.10074" y="489.73444" z="198.57587" h="44"/>
+				<spot x="426.7234" y="486.81595" z="198.75578" h="18"/>
+				<spot x="491.69748" y="488.54617" z="209.86397" h="26"/>
+				<spot x="485.10907" y="539.66675" z="218.06895" h="103"/>
+				<spot x="433.24673" y="576.6302" z="217.85962" h="84"/>
+				<spot x="402.34985" y="525.4369" z="199.69293" h="113"/>
+				<spot x="529.38324" y="370.9011" z="200.76477" h="54"/>
+				<spot x="466.25085" y="612.8808" z="225.38344" h="9"/>
+				<spot x="539.43756" y="605.70245" z="246.10735" h="47"/>
+				<spot x="483.9662" y="445.07602" z="200.00316" h="95"/>
+				<spot x="541.7871" y="332.33643" z="195.15375" h="117"/>
+				<spot x="602.3269" y="329.2681" z="202.0948" h="116"/>
+				<spot x="645.77875" y="312.06693" z="209.518" h="110"/>
+				<spot x="628.01337" y="240.14516" z="199.75908" h="58"/>
+				<spot x="562.28906" y="275.79822" z="200.83112" h="68"/>
+				<spot x="528.53754" y="290.35175" z="195.23962" h="60"/>
+				<spot x="464.02676" y="314.08282" z="186.38002" h="64"/>
+				<spot x="426.61563" y="303.74814" z="186.25" h="79"/>
+				<spot x="334.31335" y="339.89697" z="190.18481" h="37"/>
+			</spawn>
+			<spawn npc_id="253650" respawn_time="65">
+				<spot x="153.29288" y="496.35715" z="196.0" h="107"/>
+				<spot x="143.32674" y="525.0838" z="196.08415" h="99"/>
+				<spot x="161.19594" y="550.9519" z="195.875" h="79"/>
+				<spot x="180.96861" y="566.6264" z="195.99008" h="77"/>
+				<spot x="209.17978" y="568.44653" z="196.07918" h="50"/>
+				<spot x="230.31537" y="551.5568" z="195.89471" h="32"/>
+				<spot x="238.04941" y="530.16614" z="196.0" h="25"/>
+				<spot x="191.3443" y="478.582" z="197.27048" h="67"/>
+				<spot x="236.49292" y="493.34702" z="196.66582" h="32"/>
+				<spot x="212.65826" y="471.3079" z="197.46309" h="105"/>
+				<spot x="237.60332" y="438.9036" z="194.80647" h="49"/>
+				<spot x="254.42648" y="427.2054" z="195.27666" h="52"/>
+				<spot x="288.2843" y="440.9328" z="197.25438" h="32"/>
+				<spot x="305.26532" y="415.8038" z="198.01727" h="29"/>
+				<spot x="302.84897" y="372.64166" z="196.82428" h="97"/>
+				<spot x="261.67914" y="491.2023" z="198.57587" h="109"/>
+				<spot x="491.9295" y="491.23434" z="210.455" h="80"/>
+				<spot x="487.3784" y="538.9744" z="218.4632" h="54"/>
+				<spot x="432.27393" y="574.1638" z="217.42972" h="22"/>
+				<spot x="404.79437" y="524.4928" z="199.5616" h="52"/>
+				<spot x="526.9153" y="371.83926" z="200.32368" h="113"/>
+				<spot x="468.60825" y="612.8315" z="226.07903" h="60"/>
+				<spot x="536.7119" y="607.1772" z="245.70013" h="109"/>
+				<spot x="487.13293" y="445.83957" z="200.76318" h="65"/>
+				<spot x="545.48773" y="334.77313" z="195.56462" h="68"/>
+				<spot x="606.2429" y="328.69894" z="202.8981" h="61"/>
+				<spot x="648.24927" y="310.15228" z="209.2846" h="48"/>
+				<spot x="623.5822" y="241.34409" z="199.91801" h="114"/>
+				<spot x="560.7507" y="272.07492" z="201.77818" h="21"/>
+				<spot x="526.72906" y="289.3591" z="195.1312" h="8"/>
+				<spot x="460.77316" y="312.5258" z="185.97165" h="7"/>
+				<spot x="424.41806" y="301.88293" z="186.15112" h="13"/>
+				<spot x="332.91617" y="342.56393" z="190.54573" h="98"/>
+			</spawn>
+			<spawn npc_id="801956" respawn_time="295">
+				<spot x="192.87656" y="527.12805" z="196.7049" h="31"/>
+			</spawn>
+		</spawns>
+		<npc_templates>
+			<npc_template npc_id="258280" level="75" name="sacred image of kaisinel" name_id="344183" height="17.5" group_drop="AB_ATTACKTOWER" rank="VETERAN" rating="ELITE" race="ELYOS" tribe="USEALL_LDF5_TOWER_LI" type="ABYSS_GUARD" ai="aggressive" srange="25" adelay="2645" hpgauge="14">
+				<stats maxHp="999999999" maxXp="110" main_hand_attack="50000" main_hand_accuracy="9999" pdef="9999" mresist="9999" power="605" evasion="9999" accuracy="9999" phys_crit_resist="9999"/>
+				<bound_radius front="2.17" side="2.17" upper="17.5"/>
+			</npc_template>
+			<npc_template npc_id="258281" level="75" name="sacred image of marchutan" name_id="344184" height="17.5" group_drop="AB_ATTACKTOWER" rank="VETERAN" rating="ELITE" race="ASMODIANS" tribe="USEALL_LDF5_TOWER_DA" type="ABYSS_GUARD" ai="aggressive" srange="25" adelay="2645" hpgauge="14">
+				<stats maxHp="999999999" maxXp="110" main_hand_attack="50000" main_hand_accuracy="9999" pdef="9999" mresist="9999" power="605" evasion="9999" accuracy="9999" phys_crit_resist="9999"/>
+				<bound_radius front="2.17" side="2.17" upper="17.5"/>
+			</npc_template>
+			<npc_template npc_id="253665" level="65" name="prison guard" name_id="307511" height="2.4" group_drop="LIGHT" rank="DISCIPLINED" rating="NORMAL" race="ELYOS" tribe="GUARD" type="ABYSS_GUARD" abyss_type="DEFENDER" ai="aggressive" srange="10" arange="4" adelay="2100" arate="1000" hpgauge="3">
+					<stats maxHp="40000" maxXp="6019" main_hand_attack="500" main_hand_accuracy="2600" pdef="1300" mresist="1700" power="1200" evasion="2900" accuracy="2400" boost_mskill_resist="250" phys_crit_resist="300">
+						<speeds walk="6.75" group_walk="6.75" run="6.75" run_fight="15" group_run_fight="6.75"/>
+				</stats>
+				<equipment>
+					<item>113600128</item>
+					<item>110600142</item>
+					<item>100000031</item>
+					<item>115000129</item>
+					<item>112600123</item>
+					<item>111600135</item>
+					<item>114600136</item>
+					<item>125200001</item>
+				</equipment>
+				<bound_radius front="0.3" side="0.42" upper="2.4"/>
+			</npc_template>
+			<npc_template npc_id="253650" level="65" name="prison guard" name_id="307496" height="2.4" group_drop="DARK" rank="DISCIPLINED" rating="NORMAL" race="ASMODIANS" tribe="GUARD_DARK" type="ABYSS_GUARD" abyss_type="GUARD" ai="aggressive" srange="10" arange="4" adelay="2100" arate="1000" hpgauge="3" floatcorpse="true">
+					<stats maxHp="40000" maxXp="6019" main_hand_attack="500" main_hand_accuracy="2600" pdef="1300" mresist="1700" power="1200" evasion="2900" accuracy="2400" boost_mskill_resist="250" phys_crit_resist="300">
+						<speeds walk="6.75" group_walk="6.75" run="6.75" run_fight="15" group_run_fight="6.75"/>
+				</stats>
+				<equipment>
+					<item>113600516</item>
+					<item>110600551</item>
+					<item>100000032</item>
+					<item>115000130</item>
+					<item>112600503</item>
+					<item>111600521</item>
+					<item>114600507</item>
+					<item>125200002</item>
+				</equipment>
+				<bound_radius front="0.3" side="0.42" upper="2.4"/>
+			</npc_template>
+			<npc_template npc_id="257004" level="65" name="dux" name_id="319321" height="10.5" title_id="314389" group_drop="LGUARDIANCHIEF" rank="VETERAN" rating="LEGENDARY" race="GCHIEF_LIGHT" tribe="F4GUARD_LIGHT" type="ABYSS_GUARD" abyss_type="BOSS" ai="siege_protector" srange="20" arange="37" adelay="2100" arate="1000" hpgauge="27">
+				<stats maxHp="50000000" maxXp="55060000" main_hand_attack="3050" main_hand_accuracy="2974" pdef="1380" mresist="2105" power="1331" evasion="3364" accuracy="2655" boost_mskill_resist="1335" phys_crit_resist="366"/>
+				<equipment>
+					<item>100000037</item>
+				</equipment>
+				<bound_radius front="3.92" side="1.4" upper="10.5"/>
+			</npc_template>
+			<npc_template npc_id="257005" level="65" name="stallari" name_id="319322" height="10.5" title_id="314389" group_drop="DGUARDIANCHIEF" rank="VETERAN" rating="LEGENDARY" race="GCHIEF_DARK" tribe="F4GUARD_DARK" type="ABYSS_GUARD" abyss_type="BOSS" ai="siege_protector" srange="20" arange="37" adelay="2100" arate="1000" hpgauge="27">
+				<stats maxHp="50000000" maxXp="55060000" main_hand_attack="3050" main_hand_accuracy="2974" pdef="1380" mresist="2105" power="1331" evasion="3364" accuracy="2655" boost_mskill_resist="1335" phys_crit_resist="366"/>
+				<equipment>
+					<item>100000038</item>
+				</equipment>
+				<bound_radius front="3.675" side="2.065" upper="10.5"/>
+			</npc_template>
+		</npc_templates>
+		<npc_drops>
+		<!-- Дроп с обычных мобов -->
+			<npc_drop npc_id="253665" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="Монеты катаклизма">
+					<drop chance="100" min_amount="1" max_amount="3" item_id="186000177" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Кинара">
+					<drop chance="100" min_amount="1000000" max_amount="5000000" item_id="182400001" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="253650" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="Монеты катаклизма">
+					<drop chance="100" min_amount="1" max_amount="3" item_id="186000177" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Кинара">
+					<drop chance="100" min_amount="1000000" max_amount="5000000" item_id="182400001" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="257004" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="Пухи">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101301291" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100901400" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101701391" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100201534" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100001771" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100101359" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101501381" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="115001803" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="115001804" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100501336" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100601455" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101801247" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101901156" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102101091" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102001274" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101303003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100903003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101703003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100203003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100003003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503004" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100503003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100603003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101803003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101903003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102103003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102003003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103004" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="115003006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102003004" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101303006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100903006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100203006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100003006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103007" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101303005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100903005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100203005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100003005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503005" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Крылья">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="187005005" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="257005" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="Пухи">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101301291" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100901400" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101701391" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100201534" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100001771" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100101359" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101501381" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="115001803" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="115001804" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100501336" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100601455" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101801247" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101901156" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102101091" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102001274" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101303003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100903003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101703003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100203003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100003003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503004" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100503003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100603003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101803003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101903003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102103003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102003003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103004" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="115003006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102003004" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101303006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100903006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100203006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100003006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103007" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101303005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100903005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100203005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100003005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503005" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Крылья">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="187005005" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+		</npc_drops>
+	</custom_event>
+	<custom_event event_id="7002" world_id="600010000" instance_type="PVP" hide_info="false" permanent_instance="true" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions fly="true" goodstones="true"/>
+		<cooldown_settings type="ACCOUNT" time="0" count="999" premium_count="999"/>
+		<descriptions>
+			<description language="RUSSIAN" name="RVR" announce="Запущен ивент: RVR" dialog="Карта: Тоннель Силентера. Переместиться в RVR локацию, где будет происходить противостояние 2х рас?"/>
+			<description language="ENGLISH" name="RVR" announce="Event started: RVR" dialog="Map: Silentera Canyon. Move to the RVR location where the confrontation will take place 2 races?"/>
+			<description language="CHINA" name="Race Vs Race" announce="RVR位置门户已打开" dialog="移至RVR位置？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290910" x="1550.4092" y="1511.5562" z="565.9249" h="61"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290910" x="1275.6454" y="1344.4407" z="204.4608" h="90"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 2-4,6-8,10-12,15,16,19,23,0 ? * *" duration="55" schedule_type="RANDOM_RVR_AFTER_SOURCE"/>
+		</schedule_group>
+		<registration_properties entry_type="SINGLE" teleport_type="RACE" players_required="1" teams_required="0" max_players_required="false" start_delay="1" spawn_personal_registrator="false" spawn_common_registrator="true"/>
+		<entry_points>
+ 	            <point x="519.22144" y="383.54694" z="324.51672" h="98"/>
+ 	            <point x="510.27954" y="1171.7798" z="329.92206" h="18"/>
+		</entry_points>
+		<spawns>
+ 	        <spawn npc_id="258280" respawn_time="1">
+ 	            <spot x="509.9254" y="359.47946" z="326.185" h="107"/>
+ 	            <spot x="544.77313" y="365.98187" z="324.09552" h="93"/>
+ 	            <spot x="495.20477" y="436.74344" z="327.84167" h="102"/>
+ 	            <spot x="481.80167" y="428.20627" z="327.99225" h="101"/>
+ 	            <spot x="475.897" y="360.29532" z="327.50983" h="20"/>
+ 	        </spawn>
+ 	        <spawn npc_id="207545" respawn_time="1">
+ 	            <spot x="513.6038" y="362.04886" z="326.18515" h="109"/>
+ 	            <spot x="511.06946" y="356.09616" z="326.1849" h="112"/>
+ 	            <spot x="542.123" y="363.30798" z="323.35007" h="91"/>
+ 	            <spot x="547.1759" y="362.89154" z="324.2027" h="89"/>
+ 	            <spot x="548.3938" y="405.6544" z="324.62662" h="78"/>
+ 	            <spot x="538.0927" y="411.19144" z="324.56866" h="80"/>
+ 	            <spot x="528.473" y="415.89178" z="325.5456" h="79"/>
+ 	            <spot x="544.6824" y="389.54523" z="324.51672" h="49"/>
+ 	        </spawn>
+ 	        <spawn npc_id="203711" respawn_time="1">
+ 	            <spot x="477.88773" y="394.89038" z="327.01764" h="111"/>
+ 	        </spawn>
+ 	        <spawn npc_id="203750" respawn_time="1">
+ 	            <spot x="473.21063" y="387.03833" z="327.03152" h="110"/>
+ 	        </spawn>
+ 	        <spawn npc_id="831025" respawn_time="1">
+ 	            <spot x="527.91" y="366.2302" z="325.27878" h="37"/>
+ 	        </spawn>
+ 	        <spawn npc_id="801957" respawn_time="1">
+ 	            <spot x="519.22144" y="383.54694" z="324.51672" h="98"/>
+ 	        </spawn>
+ 	        <spawn npc_id="801958" respawn_time="1">
+ 	            <spot x="510.27954" y="1171.7798" z="329.92206" h="18"/>
+ 	        </spawn>
+ 	        <spawn npc_id="258281" respawn_time="1">
+ 	            <spot x="525.57404" y="1167.8976" z="331.53314" h="28"/>
+ 	            <spot x="505.25833" y="1189.1526" z="331.47458" h="13"/>
+ 	            <spot x="558.50616" y="1137.2245" z="332.85736" h="59"/>
+ 	            <spot x="482.5024" y="1117.4354" z="332.87866" h="21"/>
+ 	            <spot x="496.99103" y="1110.9314" z="333.28705" h="21"/>
+ 	        </spawn>
+ 	        <spawn npc_id="831026" respawn_time="1">
+ 	            <spot x="519.93726" y="1183.907" z="329.86426" h="77"/>
+ 	        </spawn>
+ 	        <spawn npc_id="204072" respawn_time="1">
+ 	            <spot x="518.51465" y="1121.8705" z="332.39755" h="32"/>
+ 	        </spawn>
+ 	        <spawn npc_id="204061" respawn_time="1">
+ 	            <spot x="527.5723" y="1121.5006" z="332.37622" h="30"/>
+ 	        </spawn>
+ 	        <spawn npc_id="296074" respawn_time="1">
+ 	            <spot x="511.4091" y="1194.7024" z="332.41193" h="3"/>
+ 	            <spot x="526.0331" y="1172.1384" z="331.3404" h="15"/>
+ 	            <spot x="499.6951" y="1179.3833" z="329.86426" h="95"/>
+ 	            <spot x="491.6406" y="1179.3446" z="329.86426" h="89"/>
+ 	            <spot x="536.4919" y="1152.1833" z="332.52042" h="60"/>
+ 	        </spawn>
+	        <spawn npc_id="801956" respawn_time="295">
+	            <spot x="636.5812" y="767.0171" z="293.0038" h="0"/>
+	            <spot x="836.9579" y="936.90375" z="298.00793" h="68"/>
+	            <spot x="858.5402" y="594.7421" z="297.2529" h="52"/>
+	            <spot x="1119.609" y="767.3806" z="301.32376" h="60"/>
+	         </spawn>
+        <spawn npc_id="232109" respawn_time="120">
+            <spot x="1112.1674" y="767.2068" z="301.32178" h="61"/>
+            <spot x="1113.4305" y="776.0512" z="301.32208" h="60"/>
+            <spot x="1113.5575" y="757.99023" z="301.32214" h="62"/>
+            <spot x="834.64154" y="589.6043" z="296.0" h="53"/>
+            <spot x="837.7233" y="599.6412" z="296.2339" h="54"/>
+            <spot x="841.282" y="611.39215" z="295.13464" h="54"/>
+            <spot x="820.8136" y="936.9258" z="299.2663" h="68"/>
+            <spot x="823.293" y="931.3916" z="299.6093" h="68"/>
+            <spot x="826.1596" y="924.6904" z="300.7821" h="67"/>
+            <spot x="648.3481" y="779.4107" z="292.77786" h="0"/>
+            <spot x="648.79865" y="767.09705" z="292.7526" h="0"/>
+            <spot x="649.4571" y="753.56866" z="292.7833" h="0"/>
+            <spot x="631.22" y="749.38965" z="292.80386" h="90"/>
+            <spot x="623.3194" y="748.67615" z="292.80685" h="90"/>
+            <spot x="623.5763" y="781.7623" z="292.78925" h="30"/>
+            <spot x="632.1128" y="782.112" z="292.79135" h="30"/>
+            <spot x="708.5483" y="752.7071" z="292.15594" h="82"/>
+            <spot x="701.0226" y="760.77527" z="292.14954" h="70"/>
+            <spot x="700.7421" y="772.296" z="292.15475" h="52"/>
+            <spot x="708.78546" y="780.2084" z="292.15427" h="39"/>
+            <spot x="719.91473" y="780.29614" z="292.15085" h="22"/>
+            <spot x="728.2753" y="772.4243" z="292.1521" h="8"/>
+            <spot x="728.73596" y="760.5927" z="292.15405" h="113"/>
+            <spot x="720.1086" y="753.09827" z="292.15253" h="98"/>
+            <spot x="711.6849" y="699.70135" z="292.73245" h="29"/>
+            <spot x="748.9482" y="687.49493" z="293.0692" h="21"/>
+            <spot x="857.68304" y="837.9211" z="296.66452" h="90"/>
+            <spot x="900.5773" y="837.035" z="296.41022" h="90"/>
+            <spot x="889.6344" y="804.7261" z="296.41022" h="30"/>
+            <spot x="947.4834" y="809.96686" z="296.6545" h="44"/>
+            <spot x="963.9407" y="866.9165" z="300.5105" h="4"/>
+            <spot x="1025.483" y="860.13544" z="300.80545" h="16"/>
+            <spot x="1217.2484" y="818.1579" z="296.20303" h="114"/>
+            <spot x="1266.5543" y="843.46204" z="300.39935" h="69"/>
+            <spot x="1260.69" y="875.8901" z="301.43564" h="82"/>
+            <spot x="1199.7562" y="748.38904" z="300.81207" h="36"/>
+            <spot x="1212.0205" y="725.9202" z="297.4849" h="96"/>
+            <spot x="1266.7432" y="688.39307" z="300.41718" h="60"/>
+            <spot x="1248.2677" y="660.0868" z="301.4354" h="45"/>
+            <spot x="1214.9711" y="665.757" z="301.43387" h="51"/>
+        </spawn>
+        <spawn npc_id="232111" respawn_time="120" difficult_id="0">
+            <spot x="1119.3385" y="771.54224" z="301.3237" h="60"/>
+            <spot x="1119.7198" y="761.8179" z="301.32382" h="60"/>
+            <spot x="845.7899" y="604.6865" z="295.3452" h="56"/>
+            <spot x="841.7733" y="592.15796" z="296.0" h="52"/>
+            <spot x="869.78796" y="532.3558" z="321.6199" h="90"/>
+            <spot x="861.78174" y="532.35205" z="321.38196" h="90"/>
+            <spot x="852.87195" y="532.25464" z="321.38196" h="90"/>
+            <spot x="852.76495" y="1005.11993" z="322.4885" h="30"/>
+            <spot x="862.88544" y="1005.47974" z="322.48846" h="30"/>
+            <spot x="832.7282" y="931.1913" z="298.6805" h="64"/>
+            <spot x="830.2801" y="940.1671" z="297.8366" h="65"/>
+            <spot x="627.9355" y="777.0328" z="292.95197" h="30"/>
+            <spot x="627.68915" y="755.4089" z="292.7741" h="90"/>
+            <spot x="640.504" y="759.5278" z="293.00385" h="1"/>
+            <spot x="639.0698" y="772.7535" z="293.00385" h="0"/>
+            <spot x="620.42566" y="794.1296" z="293.06924" h="31"/>
+            <spot x="629.00183" y="793.8823" z="293.06924" h="31"/>
+            <spot x="1241.016" y="708.9815" z="298.06534" h="9"/>
+            <spot x="1286.4103" y="707.7228" z="302.762" h="64"/>
+            <spot x="1222.8195" y="879.0784" z="301.4365" h="64"/>
+        </spawn>
+        <spawn npc_id="232110" respawn_time="120">
+            <spot x="1100.472" y="769.2326" z="300.7795" h="95"/>
+            <spot x="1093.2874" y="760.0568" z="297.19684" h="105"/>
+            <spot x="1110.8022" y="736.8681" z="301.3214" h="90"/>
+            <spot x="1121.995" y="717.0527" z="301.32446" h="92"/>
+            <spot x="1109.6823" y="702.6069" z="301.3211" h="90"/>
+            <spot x="1128.701" y="700.7097" z="301.3263" h="105"/>
+            <spot x="1109.4144" y="811.45746" z="301.32098" h="28"/>
+            <spot x="1120.1305" y="826.98175" z="301.3239" h="29"/>
+            <spot x="1132.4808" y="833.9731" z="301.32727" h="28"/>
+            <spot x="1148.4064" y="832.75446" z="301.3665" h="28"/>
+            <spot x="774.41876" y="619.1715" z="302.124" h="29"/>
+            <spot x="773.47064" y="646.3467" z="297.73965" h="30"/>
+            <spot x="788.9375" y="642.3385" z="298.85757" h="35"/>
+            <spot x="783.442" y="621.6881" z="300.69006" h="34"/>
+            <spot x="796.05835" y="622.00464" z="299.36636" h="38"/>
+            <spot x="796.41437" y="604.8482" z="303.08768" h="38"/>
+            <spot x="857.96216" y="518.9226" z="321.56232" h="90"/>
+            <spot x="867.7188" y="518.4436" z="321.56232" h="91"/>
+            <spot x="782.83966" y="907.1595" z="296.92145" h="86"/>
+            <spot x="792.0131" y="905.3266" z="294.99902" h="85"/>
+            <spot x="788.32605" y="914.73596" z="297.41583" h="85"/>
+            <spot x="799.09424" y="919.89844" z="297.33017" h="81"/>
+            <spot x="783.29285" y="920.6897" z="298.55246" h="89"/>
+            <spot x="785.86926" y="899.3649" z="295.91672" h="85"/>
+            <spot x="806.1252" y="918.34326" z="298.88483" h="75"/>
+            <spot x="849.077" y="1015.0043" z="326.1755" h="31"/>
+            <spot x="867.1367" y="1016.10425" z="325.07846" h="31"/>
+            <spot x="856.8361" y="1015.63904" z="325.48294" h="30"/>
+            <spot x="622.5934" y="804.9868" z="293.06924" h="31"/>
+            <spot x="657.97095" y="780.65515" z="292.9055" h="5"/>
+            <spot x="660.8768" y="767.36957" z="292.94113" h="0"/>
+            <spot x="658.1765" y="748.0156" z="292.94116" h="116"/>
+            <spot x="623.2689" y="729.5315" z="293.0692" h="93"/>
+            <spot x="612.79224" y="729.28235" z="293.06924" h="92"/>
+            <spot x="788.59973" y="719.4494" z="293.0692" h="76"/>
+            <spot x="782.4957" y="764.33264" z="292.72952" h="47"/>
+            <spot x="754.53876" y="839.01697" z="293.06924" h="89"/>
+            <spot x="717.5354" y="835.0473" z="292.71603" h="86"/>
+            <spot x="668.2556" y="845.4202" z="293.06924" h="74"/>
+            <spot x="634.92084" y="887.90857" z="296.3658" h="36"/>
+            <spot x="619.77057" y="953.66296" z="304.95575" h="52"/>
+            <spot x="568.4254" y="976.3805" z="305.2823" h="37"/>
+            <spot x="589.39703" y="957.7526" z="305.3504" h="31"/>
+            <spot x="600.5956" y="828.92615" z="293.0692" h="117"/>
+            <spot x="634.63446" y="606.1935" z="301.66803" h="83"/>
+            <spot x="628.8112" y="575.98065" z="302.75482" h="66"/>
+            <spot x="580.4903" y="578.0046" z="304.59998" h="90"/>
+            <spot x="590.5249" y="510.1582" z="310.69586" h="56"/>
+            <spot x="505.83994" y="524.5248" z="311.625" h="89"/>
+            <spot x="848.8947" y="809.6025" z="296.92923" h="31"/>
+        </spawn>
+		</spawns>
+		<npc_templates>
+			<npc_template npc_id="258280" level="75" name="sacred image of kaisinel" name_id="344183" height="17.5" group_drop="AB_ATTACKTOWER" rank="VETERAN" rating="ELITE" race="ELYOS" tribe="USEALL_LDF5_TOWER_LI" type="ABYSS_GUARD" ai="aggressive" srange="25" adelay="2645" hpgauge="14">
+				<stats maxHp="999999999" maxXp="110" main_hand_attack="50000" main_hand_accuracy="9999" pdef="9999" mresist="9999" power="605" evasion="9999" accuracy="9999" phys_crit_resist="9999"/>
+				<bound_radius front="2.17" side="2.17" upper="17.5"/>
+			</npc_template>
+			<npc_template npc_id="258281" level="75" name="sacred image of marchutan" name_id="344184" height="17.5" group_drop="AB_ATTACKTOWER" rank="VETERAN" rating="ELITE" race="ASMODIANS" tribe="USEALL_LDF5_TOWER_DA" type="ABYSS_GUARD" ai="aggressive" srange="25" adelay="2645" hpgauge="14">
+				<stats maxHp="999999999" maxXp="110" main_hand_attack="50000" main_hand_accuracy="9999" pdef="9999" mresist="9999" power="605" evasion="9999" accuracy="9999" phys_crit_resist="9999"/>
+				<bound_radius front="2.17" side="2.17" upper="17.5"/>
+			</npc_template>
+			<npc_template npc_id="232109" level="65" name="balaur scout gladiator" name_id="328200" height="3.77" group_drop="DRAKANFIGHTER" rank="DISCIPLINED" rating="NORMAL" race="DRAKAN" tribe="GUARD_DRAGON" type="ABYSS_GUARD" ai="aggressive" srange="10" arange="2" adelay="2100" arate="1000" hpgauge="3">
+				<stats maxHp="40000" maxXp="6019" main_hand_attack="700" main_hand_accuracy="2600" pdef="1300" mresist="1700" power="1200" evasion="2900" accuracy="2400" boost_mskill_resist="250" phys_crit_resist="300">
+					<speeds walk="1.37" group_walk="1.37" run="8" run_fight="8" group_run_fight="10"/>
+				</stats>
+				<equipment>
+					<item>100001461</item>
+				</equipment>
+				<bound_radius front="1.3" side="0.845" upper="3.77"/>
+			</npc_template>
+			<npc_template npc_id="232110" level="65" name="balaur scout ranger" name_id="328201" height="2.475" group_drop="DRAKANSCOUT" rank="DISCIPLINED" rating="NORMAL" race="DRAKAN" tribe="GUARD_DRAGON" type="ABYSS_GUARD" ai="aggressive" srange="15" arange="37" adelay="2500" arate="1000" hpgauge="3">
+				<stats maxHp="30000" maxXp="6019" main_hand_attack="700" main_hand_accuracy="2600" pdef="1300" mresist="1700" power="1200" evasion="2900" accuracy="2400" boost_mskill_resist="250" phys_crit_resist="300">
+					<speeds walk="1.38" group_walk="1.76" run="6" run_fight="7" group_run_fight="7"/>
+				</stats>
+				<equipment>
+					<item>101701212</item>
+				</equipment>
+				<bound_radius front="0.7975" side="1.7875" upper="2.475"/>
+			</npc_template>
+			<npc_template npc_id="232111" level="65" name="balaur scout sorcerer" name_id="328203" height="2.8" group_drop="DRAKANMAGEF" rank="DISCIPLINED" rating="NORMAL" race="DRAKAN" tribe="GUARD_DRAGON" type="ABYSS_GUARD" ai="aggressive" srange="15" arange="37" adelay="2300" arate="1000" hpgauge="3">
+				<stats maxHp="30000" maxXp="6019" main_hand_attack="700" main_hand_accuracy="2600" pdef="1300" mresist="1700" power="1200" evasion="2900" accuracy="2400" boost_mskill_resist="250" phys_crit_resist="300">
+					<speeds walk="1.5" group_walk="1.5" run="6.8" run_fight="6.8" group_run_fight="6.8"/>
+				</stats>
+				<equipment>
+					<item>100501195</item>
+				</equipment>
+				<bound_radius front="0.8" side="0.6" upper="2.8"/>
+			</npc_template>
+			<npc_template npc_id="219367" level="65" name="wrathclaw" name_id="326357" height="12.24" title_id="314466" group_drop="DRAGON" rank="EXPERT" rating="HERO" race="DRAKAN" tribe="XDRAKAN" type="MONSTER" ai="wrathclaw" srange="20" arange="8" adelay="2300" arate="1000" hpgauge="20">
+				<stats maxHp="10000000" maxXp="6000" main_hand_attack="2500" main_hand_accuracy="2657" pdef="1280" mresist="1831" power="1008" evasion="2904" accuracy="1896" boost_mskill_resist="207" phys_crit_resist="302">
+					<speeds walk="7.5" group_walk="7.5" run="7.5" run_fight="7.5" group_run_fight="7.5"/>
+				</stats>
+				<bound_radius front="2.463" side="2.463" upper="12.24"/>
+			</npc_template>
+			<npc_template npc_id="219368" level="65" name="petriscale" name_id="326358" height="12.24" title_id="314466" group_drop="DRAGON" rank="EXPERT" rating="HERO" race="DRAKAN" tribe="XDRAKAN" type="MONSTER" ai="petriscale" srange="20" arange="8" adelay="2300" arate="1000" hpgauge="20">
+				<stats maxHp="10000000" maxXp="6000" main_hand_attack="2500" main_hand_accuracy="2657" pdef="1280" mresist="1831" power="1008" evasion="2904" accuracy="1896" boost_mskill_resist="207" phys_crit_resist="302">
+					<speeds walk="7.5" group_walk="7.5" run="7.5" run_fight="7.5" group_run_fight="7.5"/>
+				</stats>
+				<bound_radius front="2.463" side="2.463" upper="12.24"/>
+			</npc_template>
+			<npc_template npc_id="219365" level="65" name="fissurefang" name_id="326355" height="12.24" title_id="314466" group_drop="DRAGON" rank="EXPERT" rating="HERO" race="DRAKAN" tribe="XDRAKAN" type="MONSTER" ai="fissurefang" srange="20" arange="8" adelay="2300" arate="1000" hpgauge="20">
+				<stats maxHp="10000000" maxXp="6000000" main_hand_attack="2500" main_hand_accuracy="2657" pdef="1280" mresist="1831" power="1008" evasion="2904" accuracy="1896" boost_mskill_resist="207" phys_crit_resist="302">
+					<speeds walk="7.5" group_walk="7.5" run="7.5" run_fight="7.5" group_run_fight="7.5"/>
+				</stats>
+				<bound_radius front="2.463" side="2.463" upper="12.24"/>
+			</npc_template>
+			<npc_template npc_id="219366" level="65" name="graviwing" name_id="326356" height="12.24" title_id="314466" group_drop="DRAGON" rank="EXPERT" rating="HERO" race="DRAKAN" tribe="XDRAKAN" type="MONSTER" ai="graviwing" srange="20" arange="8" adelay="2300" arate="1000" hpgauge="20">
+				<stats maxHp="10000000" maxXp="6000000" main_hand_attack="2500" main_hand_accuracy="2657" pdef="1280" mresist="1831" power="1008" evasion="2904" accuracy="1896" boost_mskill_resist="207" phys_crit_resist="302">
+					<speeds walk="7.5" group_walk="7.5" run="7.5" run_fight="7.5" group_run_fight="7.5"/>
+				</stats>
+				<bound_radius front="2.463" side="2.463" upper="12.24"/>
+			</npc_template>
+			<npc_template npc_id="219311" level="65" name="berserker sunayaka" name_id="326249" height="16.5" title_id="326250" group_drop="DRAGONGUARD" rank="VETERAN" rating="LEGENDARY" race="DRAKAN" tribe="XDRAKAN" type="MONSTER" ai="aggressive" srange="8" arange="2" adelay="2205" arate="1000" hpgauge="27">
+				<stats maxHp="50000000" maxXp="101" main_hand_attack="3000" main_hand_accuracy="2745" pdef="1280" mresist="1962" power="1232" evasion="3105" accuracy="2370" boost_mskill_resist="261" phys_crit_resist="338">
+					<speeds walk="5" group_walk="5" run="15" run_fight="15" group_run_fight="15"/>
+				</stats>
+				<bound_radius front="5.25" side="9" upper="16.5"/>
+			</npc_template>
+		</npc_templates>
+		<npc_drops>
+		<!-- Дроп с обычных мобов -->
+			<npc_drop npc_id="232111" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="Монеты катаклизма">
+					<drop chance="100" min_amount="1" max_amount="3" item_id="186000177" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Кинара">
+					<drop chance="100" min_amount="1000000" max_amount="5000000" item_id="182400001" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="232109" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="Монеты катаклизма">
+					<drop chance="100" min_amount="1" max_amount="3" item_id="186000177" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Кинара">
+					<drop chance="100" min_amount="1000000" max_amount="5000000" item_id="182400001" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="232110" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="Монеты катаклизма">
+					<drop chance="100" min_amount="1" max_amount="3" item_id="186000177" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Кинара">
+					<drop chance="100" min_amount="1000000" max_amount="5000000" item_id="182400001" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="219367" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="Монеты катаклизма">
+					<drop chance="100" min_amount="25" max_amount="25" item_id="186000177" no_reduce="false" each_member="true"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Монеты краба">
+					<drop chance="100" min_amount="25" max_amount="25" item_id="186000325" no_reduce="false" each_member="true"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Кинара">
+					<drop chance="100" min_amount="1000000" max_amount="5000000" item_id="182400001" no_reduce="false" each_member="true"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="219368" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="Монеты катаклизма">
+					<drop chance="100" min_amount="25" max_amount="25" item_id="186000177" no_reduce="false" each_member="true"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Монеты краба">
+					<drop chance="100" min_amount="25" max_amount="25" item_id="186000325" no_reduce="false" each_member="true"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Кинара">
+					<drop chance="100" min_amount="1000000" max_amount="5000000" item_id="182400001" no_reduce="false" each_member="true"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="219365" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="Монеты катаклизма">
+					<drop chance="100" min_amount="25" max_amount="25" item_id="186000177" no_reduce="false" each_member="true"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Монеты краба">
+					<drop chance="100" min_amount="25" max_amount="25" item_id="186000325" no_reduce="false" each_member="true"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Кинара">
+					<drop chance="100" min_amount="1000000" max_amount="5000000" item_id="182400001" no_reduce="false" each_member="true"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="219366" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="Монеты катаклизма">
+					<drop chance="100" min_amount="25" max_amount="25" item_id="186000177" no_reduce="false" each_member="true"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Монеты краба">
+					<drop chance="100" min_amount="25" max_amount="25" item_id="186000325" no_reduce="false" each_member="true"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Кинара">
+					<drop chance="100" min_amount="1000000" max_amount="5000000" item_id="182400001" no_reduce="false" each_member="true"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="219311" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="Пухи">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101301291" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100901400" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101701391" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100201534" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100001771" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100101359" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101501381" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="115001803" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="115001804" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100501336" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100601455" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101801247" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101901156" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102101091" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102001274" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101303003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100903003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101703003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100203003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100003003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503004" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100503003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100603003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101803003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101903003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102103003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102003003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103004" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="115003006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="102003004" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101303006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100903006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100203006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100003006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103007" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101303005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100903005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100203005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100003005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="100103005" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="101503005" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="Крылья">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="187005005" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+		</npc_drops>
+	</custom_event>
+</custom_events>

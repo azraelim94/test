@@ -1,0 +1,2487 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<skill_data> 
+	<skill_template skill_id="12137" name="Привилегии Завоевателя" nameId="4562391" stack="LDF5B_AIR_PVEATTACKRATIO" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="100" dispel_category="BUFF" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="TARGET" first_target_range="2" target_relation="FRIEND" target_type="ONLYONE" target_species="PC"/>
+		<startconditions>
+			<target value="PC"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="7200000" duration1="7200000" e="1" noresist="true">
+				<change stat="PVP_ATTACK_RATIO" func="ADD" value="10"/>
+				<change stat="PVP_DEFEND_RATIO" func="ADD" value="10"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="12138" name="Привилегии Собирателя" nameId="4562395" stack="LDF5B_AIR_PVPDEFENDRATIO" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="100" dispel_category="BUFF" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="TARGET" first_target_range="2" target_relation="FRIEND" target_type="ONLYONE" target_species="PC"/>
+		<startconditions>
+			<target value="PC"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="1200000" e="1" noresist="true">
+				<change stat="PHYSICAL_CRITICAL" func="ADD" value="19"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="16"/>
+				<change stat="BLOCK" func="ADD" value="29"/>
+				<change stat="MAGICAL_RESIST" func="ADD" value="16"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9733" name="[Физ.] Эффект конфеты фиолетового пингвина" nameId="9799827" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202583" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9734" name="[Физ.] Эффект конфеты красного пингвина" nameId="9799829" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202573" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9735" name="[Физ.] Эффект конфеты желтого пингвина" nameId="9799831" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202577" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9736" name="[Физ.] Эффект конфеты зеленого пингвина" nameId="9799833" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202579" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9737" name="[Физ.] Эффект конфеты непобедимого панды" nameId="9799835" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202601" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9738" name="[Физ.] Эффект конфеты мудрого дракона" nameId="9799837" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202585" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9739" name="[Физ.] Эффект конфеты розового тигра" nameId="9799839" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202567" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9740" name="[Физ.] Эффект конфеты желтого тигра" nameId="9799841" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202619" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9741" name="[Физ.] Эффект конфеты железяки айона" nameId="9799843" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202625" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9742" name="[Физ.] Эффект конфеты лорда-заступника" nameId="9799845" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202605" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9743" name="[Физ.] Эффект конфеты надежного дино" nameId="9799847" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202617" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9744" name="[Физ.] Эффект конфеты белого медведя" nameId="9799849" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202529" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9745" name="[Маг.] Эффект конфеты фиолетового пингвина" nameId="9799851" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202583" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9746" name="[Маг.] Эффект конфеты красного пингвина" nameId="9799853" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202573" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9747" name="[Маг.] Эффект конфеты желтого пингвина" nameId="9799855" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202577" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9748" name="[Маг.] Эффект конфеты зеленого пингвина" nameId="9799857" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202579" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9749" name="[Маг.] Эффект конфеты непобедимого панды" nameId="9799859" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202601" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9750" name="[Маг.] Эффект конфеты мудрого дракона" nameId="9799861" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202585" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9751" name="[Маг.] Эффект конфеты розового тигра" nameId="9799863" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202567" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9752" name="[Маг.] Эффект конфеты желтого тигра" nameId="9799865" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202619" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9753" name="[Маг.] Эффект конфеты железяки айона" nameId="9799867" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202625" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9754" name="[Маг.] Эффект конфеты лорда-заступника" nameId="9799869" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202605" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9755" name="[Маг.] Эффект конфеты надежного дино" nameId="9799871" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202617" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9756" name="[Маг.] Эффект конфеты белого медведя" nameId="9799873" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202529" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9757" name="[Физ.] Эффект конфеты фиолетового пингвина" nameId="9799875" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202584" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9758" name="[Физ.] Эффект конфеты красного пингвина" nameId="9799877" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202574" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9759" name="[Физ.] Эффект конфеты желтого пингвина" nameId="9799879" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202578" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9760" name="[Физ.] Эффект конфеты зеленого пингвина" nameId="9799881" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202580" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9761" name="[Физ.] Эффект конфеты непобедимого панды" nameId="9799883" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202602" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9762" name="[Физ.] Эффект конфеты мудрого дракона" nameId="9799885" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202586" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9763" name="[Физ.] Эффект конфеты розового тигра" nameId="9799887" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202568" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9764" name="[Физ.] Эффект конфеты желтого тигра" nameId="9799889" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202620" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9765" name="[Физ.] Эффект конфеты железяки айона" nameId="9799891" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202626" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9766" name="[Физ.] Эффект конфеты лорда-заступника" nameId="9799893" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202606" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9767" name="[Физ.] Эффект конфеты надежного дино" nameId="9799895" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202618" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9768" name="[Физ.] Эффект конфеты белого медведя" nameId="9799897" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202530" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9769" name="[Маг.] Эффект конфеты фиолетового пингвина" nameId="9799899" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202584" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9770" name="[Маг.] Эффект конфеты красного пингвина" nameId="9799901" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202574" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9771" name="[Маг.] Эффект конфеты желтого пингвина" nameId="9799903" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202578" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9772" name="[Маг.] Эффект конфеты зеленого пингвина" nameId="9799905" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202580" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9773" name="[Маг.] Эффект конфеты непобедимого панды" nameId="9799907" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202602" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9774" name="[Маг.] Эффект конфеты мудрого дракона" nameId="9799909" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202586" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9775" name="[Маг.] Эффект конфеты розового тигра" nameId="9799911" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202568" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9776" name="[Маг.] Эффект конфеты желтого тигра" nameId="9799913" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202620" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9777" name="[Маг.] Эффект конфеты железяки айона" nameId="9799915" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202626" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9778" name="[Маг.] Эффект конфеты лорда-заступника" nameId="9799917" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202606" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9779" name="[Маг.] Эффект конфеты надежного дино" nameId="9799919" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202618" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9780" name="[Маг.] Эффект конфеты белого медведя" nameId="9799921" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202530" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9781" name="[Физ.] Эффект конфеты пиксельного очаровашки" nameId="9799923" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202733" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9782" name="[Физ.] Эффект конфеты пиксельного малыша" nameId="9799925" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202731" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9783" name="[Физ.] Эффект конфеты Пьеро" nameId="9799927" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202735" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9784" name="[Физ.] Эффект конфеты шута" nameId="9799929" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202737" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9785" name="[Физ.] Эффект конфеты кота" nameId="9799931" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202695" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9786" name="[Физ.] Эффект конфеты овечки" nameId="9799933" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202647" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9787" name="[Физ.] Эффект конфеты кролика" nameId="9799935" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202645" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9788" name="[Физ.] Эффект конфеты чихуахуа" nameId="9799937" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202680" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9789" name="[Физ.] Эффект конфеты шпица" nameId="9799939" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202678" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9790" name="[Физ.] Эффект конфеты пустынной лисы" nameId="9799941" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202657" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9791" name="[Маг.] Эффект конфеты пиксельного очаровашки" nameId="9799943" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202733" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9792" name="[Маг.] Эффект конфеты пиксельного малыша" nameId="9799945" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202731" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9793" name="[Маг.] Эффект конфеты Пьеро" nameId="9799947" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202735" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9794" name="[Маг.] Эффект конфеты шута" nameId="9799949" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202737" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9795" name="[Маг.] Эффект конфеты кота" nameId="9799951" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202695" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9796" name="[Маг.] Эффект конфеты овечки" nameId="9799953" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202647" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9797" name="[Маг.] Эффект конфеты кролика" nameId="9799955" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202645" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9798" name="[Маг.] Эффект конфеты чихуахуа" nameId="9799957" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202680" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9799" name="[Маг.] Эффект конфеты шпица" nameId="9799959" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202678" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9800" name="[Маг.] Эффект конфеты пустынной лисы" nameId="9799961" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202657" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9801" name="[Физ.] Эффект конфеты пиксельного очаровашки" nameId="9799963" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202734" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9802" name="[Физ.] Эффект конфеты пиксельного малыша" nameId="9799965" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202732" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9803" name="[Физ.] Эффект конфеты Пьеро" nameId="9799967" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202736" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9804" name="[Физ.] Эффект конфеты шута" nameId="9799969" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202738" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9805" name="[Физ.] Эффект конфеты кота" nameId="9799971" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202696" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9806" name="[Физ.] Эффект конфеты овечки" nameId="9799973" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202648" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9807" name="[Физ.] Эффект конфеты кролика" nameId="9799975" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202646" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9808" name="[Физ.] Эффект конфеты чихуахуа" nameId="9799977" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202681" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9809" name="[Физ.] Эффект конфеты шпица" nameId="9799979" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202679" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9810" name="[Физ.] Эффект конфеты пустынной лисы" nameId="9799981" stack="CASH_FOOD_L_SHAPE_PANDA_PHY_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202658" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="3"/>
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9811" name="[Маг.] Эффект конфеты пиксельного очаровашки" nameId="9799983" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202734" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9812" name="[Маг.] Эффект конфеты пиксельного малыша" nameId="9799985" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202732" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9813" name="[Маг.] Эффект конфеты Пьеро" nameId="9799987" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202736" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9814" name="[Маг.] Эффект конфеты шута" nameId="9799989" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202738" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9815" name="[Маг.] Эффект конфеты кота" nameId="9799991" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202696" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9816" name="[Маг.] Эффект конфеты овечки" nameId="9799993" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202648" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9817" name="[Маг.] Эффект конфеты кролика" nameId="9799995" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202646" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9818" name="[Маг.] Эффект конфеты чихуахуа" nameId="9799997" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202681" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9819" name="[Маг.] Эффект конфеты шпица" nameId="9799999" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202679" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9820" name="[Маг.] Эффект конфеты пустынной лисы" nameId="9800001" stack="CASH_FOOD_L_SHAPE_PANDA_MAG_02" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" tslot_level="2" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shapechange model="202658" type="PC" duration2="3600000" effectid="275" e="1" noresist="true"/>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="15"/>
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="60"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="ATTACK_SPEED" func="PERCENT" value="-4"/>
+				<change stat="BOOST_CASTING_TIME" func="PERCENT" value="4"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="SPEED" func="PERCENT" value="4"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9721" name="Прохладная газировка эффект" nameId="4576667" stack="WORLD_CASH_TABLE_FOOD_NCLUB_SKILL" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="SPEC" conflict_id="21" activation="ACTIVE" cooldown="0" duration="0" noremoveatdie="true">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="10013" e="1" noresist="true" element="FIRE">
+				<change stat="MAXHP" func="ADD" value="260"/>
+				<change stat="MAXMP" func="ADD" value="260"/>
+			</statup>
+			<statup duration2="3600000" effectid="10013" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="REGEN_HP" func="ADD" value="14"/>
+				<change stat="REGEN_MP" func="ADD" value="20"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9722" name="Вкусная острая курочка эффект" nameId="1603091" stack="FOOD_MENUISIER_E2_60A_SKILL" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="SPEC" conflict_id="22" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="10012" e="1" noresist="true" element="FIRE">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="14"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_CRITICAL" func="ADD" value="66"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="66"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="MAXHP" func="ADD" value="260"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9723" name="Вкусная курочка на ужин эффект" nameId="4576575" stack="WORLD_FOOD_CAMPING_PHY_60A_SKILL" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="SPEC" conflict_id="22" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="10012" e="1" noresist="true" element="FIRE">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="13"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_CRITICAL" func="ADD" value="13"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="66"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="EVASION" func="ADD" value="33"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9724" name="Вкусное мясо на пару с базиликом эффект" nameId="1663711" stack="FOOD_DR_4STATE_U_ABYSSRANK10_70B_SKILL" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="SPEC" conflict_id="22" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="10012" e="1" noresist="true" element="FIRE">
+				<change stat="MAXHP" func="ADD" value="310"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="MAGIC_SKILL_BOOST_RESIST" func="ADD" value="110"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="PHYSICAL_ATTACK" func="ADD" value="14"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="77"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9725" name="Вкусный омлет с сыром эффект" nameId="1629061" stack="FOOD_4STATE_U_70B_SKILL" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="SPEC" conflict_id="22" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="10012" e="1" noresist="true" element="FIRE">
+				<change stat="PHYSICAL_CRITICAL" func="ADD" value="77"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="PHYSICAL_ACCURACY" func="ADD" value="77"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="EVASION" func="ADD" value="38"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="FLY_TIME" func="ADD" value="20"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9726" name="Вкусный сладкий салат эффект" nameId="1603093" stack="FOOD_MENUISIER_E2_60B_SKILL" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="SPEC" conflict_id="22" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="10012" e="1" noresist="true" element="FIRE">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="66"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="MAGICAL_RESIST" func="ADD" value="66"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="66"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="MAXHP" func="ADD" value="260"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9727" name="Вкусный салат на ужин эффект" nameId="4576577" stack="WORLD_FOOD_CAMPING_MAG_60A_SKILL" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="SPEC" conflict_id="22" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="10012" e="1" noresist="true" element="FIRE">
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="33"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="MAGIC_SKILL_BOOST_RESIST" func="ADD" value="33"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="MAGICAL_RESIST" func="ADD" value="33"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="66"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9728" name="Вкусный омлет со сливами эффект" nameId="1629109" stack="FOOD_DR_4STATE_U_70D_SKILL" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="SPEC" conflict_id="22" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="10012" e="1" noresist="true" element="FIRE">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="77"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="MAGIC_SKILL_BOOST_RESIST" func="ADD" value="110"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="71"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="FLY_TIME" func="ADD" value="20"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9729" name="Вкусные вареные сливы эффект" nameId="1629063" stack="FOOD_4STATE_U_70C_SKILL" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="SPEC" conflict_id="22" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="10012" e="1" noresist="true" element="FIRE">
+				<change stat="BOOST_MAGICAL_SKILL" func="ADD" value="77"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="MAGICAL_ACCURACY" func="ADD" value="71"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="MAXHP" func="ADD" value="310"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="FLY_TIME" func="ADD" value="20"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9730" name="Вкусное мясо с пепенто в масле эффект" nameId="1629115" stack="FOOD_DR_4STATE_U_70G_SKILL" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="SPEC" conflict_id="22" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="10012" e="1" noresist="true" element="FIRE">
+				<change stat="EVASION" func="ADD" value="38"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="MAGIC_SKILL_BOOST_RESIST" func="ADD" value="110"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="MAGICAL_RESIST" func="ADD" value="71"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="FLY_TIME" func="ADD" value="20"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9731" name="Вкусный салат императора эффект" nameId="591885" stack="COMBO_FOOD_DR_FP_DODGE_MRESIST_6" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="SPEC" conflict_id="22" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="10012" e="1" noresist="true" element="FIRE">
+				<change stat="EVASION" func="ADD" value="33"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="WATER_RESISTANCE" func="ADD" value="66"/>
+				<change stat="WIND_RESISTANCE" func="ADD" value="66"/>
+				<change stat="FIRE_RESISTANCE" func="ADD" value="66"/>
+				<change stat="EARTH_RESISTANCE" func="ADD" value="66"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="MAGICAL_RESIST" func="ADD" value="66"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="FLY_TIME" func="ADD" value="15"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9732" name="Вкусное мясо в кляре эффект" nameId="1629201" stack="COMBOFOOD_DR_4STATE_U_70F_SKILL" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="SPEC" conflict_id="22" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="10012" e="1" noresist="true" element="FIRE">
+				<change stat="MAXHP" func="ADD" value="310"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="2" noresist="true" element="FIRE" preeffect="1">
+				<change stat="MAGIC_SKILL_BOOST_RESIST" func="ADD" value="110"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="3" noresist="true" element="FIRE" preeffect="2">
+				<change stat="MAXMP" func="ADD" value="330"/>
+			</statup>
+			<statup duration2="3600000" effectid="10012" e="4" noresist="true" element="FIRE" preeffect="3">
+				<change stat="FLY_TIME" func="ADD" value="20"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9701" name="Усиление м. крит. удара" nameId="1426589" stack="ITEM_SCROLL_CRITICAL_MAG_70A" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="BUFF" conflict_id="31" dispel_category="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="30171" e="1" noresist="true">
+				<change stat="MAGICAL_CRITICAL" func="ADD" value="46"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9702" name="Усиление м. крит. удара" nameId="1426587" stack="ITEM_SCROLL_CRITICAL_PHY_70A" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="BUFF" conflict_id="31" dispel_category="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="3600000" effectid="30171" e="1" noresist="true">
+				<change stat="PHYSICAL_CRITICAL" func="ADD" value="139"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9703" name="Усиление блока м. крит. удара" nameId="591839" stack="ITEM_SCROLL_CRITICAL_MAGRESIST_70A" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="BUFF" dispel_category="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="900000" effectid="30321" e="1" noresist="true" element="EARTH">
+				<change stat="MAGICAL_CRITICAL_RESIST" func="ADD" value="46"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9704" name="Усиление блока ф. крит. удара" nameId="591837" stack="ITEM_SCROLL_CRITICAL_PHYRESIST_70A" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="BUFF" dispel_category="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="900000" effectid="30321" e="1" noresist="true" element="EARTH">
+				<change stat="PHYSICAL_CRITICAL_RESIST" func="ADD" value="71"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9705" name="Усиление защиты от воды" nameId="1404291" stack="ITEM_SCROLL_REGIST_WATER" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="900000" effectid="30121" e="1" noresist="true">
+				<change stat="WATER_RESISTANCE" func="ADD" delta="22" value="0"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9706" name="Усиление защиты от огня" nameId="1404289" stack="ITEM_SCROLL_REGIST_FIRE" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="900000" effectid="30124" e="1" noresist="true">
+				<change stat="FIRE_RESISTANCE" func="ADD" delta="22" value="0"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9707" name="Усиление защиты от воздуха" nameId="1404293" stack="ITEM_SCROLL_REGIST_AIR" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="900000" effectid="30122" e="1" noresist="true">
+				<change stat="WIND_RESISTANCE" func="ADD" delta="22" value="0"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9708" name="Усиление защиты от земли" nameId="1404295" stack="ITEM_SCROLL_REGIST_EARTH" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="900000" effectid="30123" e="1" noresist="true">
+				<change stat="EARTH_RESISTANCE" func="ADD" delta="22" value="0"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9709" name="Усиление полной защиты от стихий" nameId="1404315" stack="ITEM_SCROLL_REGIST_ALL_TEST" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="900000" effectid="30131" e="1" noresist="true">
+				<change stat="ALLRESIST" func="ADD" value="22"/>
+			</statup>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9710" name="Усиление поглощения урона" nameId="1628979" cooldownId="126" stack="ITEM_SHIELD_ALL_70A" lvl="1" skilltype="MAGICAL" skillsubtype="BUFF" tslot="BUFF" dispel_category="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<shield hitvalue="700" value="770" duration2="24000" effectid="154" e="1" basiclvl="70" noresist="true" hittype="EVERYHIT" element="FIRE"/>
+		</effects>
+	</skill_template>
+	<skill_template skill_id="9711" name="Усиление отмены магии" nameId="1628981" stack="ITEM_SCROLL_REGIST_MAGIC_70A" lvl="1" skilltype="MAGICAL" skillsubtype="NONE" tslot="BUFF" dispel_category="BUFF" activation="ACTIVE" cooldown="0" duration="0">
+		<properties first_target="ME" target_relation="FRIEND" target_type="ONLYONE"/>
+		<startconditions>
+			<weapon weapon="GREATSWORD SPELLBOOK BOW DAGGER MACE ORB POLEARM STAFF SWORD GUN CANNON HARP KEYBLADE"/>
+		</startconditions>
+		<useconditions>
+			<move_casting allow="false"/>
+		</useconditions>
+		<effects>
+			<statup duration2="24000" effectid="30171" e="1" noresist="true">
+				<change stat="MAGIC_SKILL_BOOST_RESIST" func="ADD" value="66"/>
+			</statup>
+		</effects>
+	</skill_template>
+
+</skill_data>

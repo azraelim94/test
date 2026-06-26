@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<player_rates xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="player_rates.xsd">
+	<!--
+		Engine for configuring server rates
+		Syntax:
+		<item_action item_id="164002235" action_id="1"/>
+	-->
+	<player_rate type="GLOBAL_AP">
+		<rate type="NORMAL" value="1.0"/>
+		<rate type="PREMIUM" value="1.0"/>
+	</player_rate>
+</player_rates>

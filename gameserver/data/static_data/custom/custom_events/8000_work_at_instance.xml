@@ -1,0 +1,453 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custom_events xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="custom_events.xsd">
+	<custom_event event_id="8004" world_id="301400000" instance_type="PVP" hide_info="false" permanent_instance="false" is_enabled="true" run_at_startup="false" allowed_classes="ALL">
+		<restrictions private_chat="true" legion_chat="true" fly="true" ride="true" goodstones="true" invite_group="true" invite_alliance="true" leave_group="true" leave_alliance="true"/>
+		<cooldown_settings type="ACCOUNT" time="1440" count="55" premium_count="1"/>
+		<descriptions>
+			<description language="RUSSIAN" name="Тайная сокровищница шиго" announce="Запущен данж: Тайная сокровищница шиго (1 игрок)" dialog="Переместиться в сокровищницу?"/>
+			<description language="ENGLISH" name="Hidden Treasures shigo" announce="Instance started: Hidden Treasures shigo (1 player)" dialog="Move to Hidden Treasures spirits?"/>
+			<description language="CHINA" name="隐藏的宝藏精神" announce="" dialog="搬到财政部？"/>
+		</descriptions>
+		<registrators>
+			<registrator_spawn is_enabled="true" world_id="110010000" npc_id="290944" x="1429.961" y="1511.1252" z="573.32996" h="0"/>
+			<registrator_spawn is_enabled="true" world_id="120010000" npc_id="290944" x="1270.2883" y="1458.6279" z="209.09076" h="89"/>
+		</registrators>
+		<schedule_group>
+			<schedule start="0 0 5 ? * *" duration="1440" schedule_type="INSTANCES"/>
+		</schedule_group>
+		<registration_properties entry_type="SINGLE" teleport_type="NORMAL" players_required="1" teams_required="0" max_players_required="true" remove_group="true" start_delay="1" spawn_personal_registrator="false" spawn_common_registrator="true"/>
+		<entry_points>
+			<point x="545.3092" y="293.37134" z="400.45746" h="25"/>
+		</entry_points>
+		<spawns>
+			<!-- npc -->
+			<spawn npc_id="235629"> <!-- боец захватчик 1 комната -->
+				<spot x="549.6982" y="391.0376" z="395.68985" h="93"/>
+				<spot x="543.4593" y="385.55325" z="395.34552" h="99"/>
+				<spot x="556.9707" y="386.4464" z="395.03644" h="86"/>
+			</spawn>
+			<spawn npc_id="235630"> <!-- следопыт-заххватчик 1 комната -->
+				<spot x="555.91516" y="397.18552" z="395.26062" h="88"/>
+				<spot x="543.45087" y="397.0072" z="395.34546" h="93"/>
+			</spawn>
+			<spawn npc_id="235660"> <!-- 1 BOSS door_id: 431 -->
+				<spot x="549.7327" y="400.62207" z="395.29724" h="91"/>
+			</spawn>
+			<spawn npc_id="235652"> <!-- боец захватчик 2 комната -->
+				<spot x="555.1384" y="460.55408" z="394.24808" h="87"/>
+				<spot x="552.85254" y="460.85468" z="393.9634" h="89"/>
+				<spot x="531.8331" y="477.29233" z="393.375" h="117"/>
+				<spot x="530.6619" y="474.48926" z="393.375" h="114"/>
+				<spot x="534.20404" y="494.5824" z="393.85135" h="79"/>
+				<spot x="532.358" y="495.95868" z="393.54733" h="79"/>
+				<spot x="529.59894" y="504.0957" z="393.98724" h="101"/>
+				<spot x="527.82477" y="502.9447" z="394.2869" h="101"/>
+				<spot x="519.7864" y="542.8226" z="395.10458" h="94"/>
+				<spot x="524.5902" y="543.01654" z="394.5881" h="94"/>
+				<spot x="529.326" y="543.2933" z="394.0421" h="94"/>
+				<spot x="532.59467" y="543.9394" z="393.87122" h="93"/>
+				<spot x="536.59674" y="543.857" z="393.77835" h="92"/>
+				<spot x="539.97034" y="544.3158" z="394.24258" h="92"/>
+				<spot x="527.2739" y="550.0778" z="394.29538" h="92"/>
+				<spot x="532.9993" y="550.5528" z="393.93747" h="91"/>
+			</spawn>
+			<spawn npc_id="235653"> <!-- следопыт-заххватчик 2 комната -->
+				<spot x="554.31885" y="462.81012" z="394.40723" h="88"/>
+				<spot x="529.75824" y="475.95016" z="393.375" h="112"/>
+				<spot x="527.868" y="504.805" z="394.50864" h="103"/>
+				<spot x="534.4775" y="496.7922" z="393.73032" h="75"/>
+			</spawn>
+			<spawn npc_id="235642"> <!-- 2 BOSS door_id: 428 -->
+				<spot x="529.5586" y="554.51184" z="393.80518" h="92"/>
+			</spawn>
+			<spawn npc_id="235634"> <!-- 3 BOSS > 832925 -->
+				<spot x="484.06787" y="640.2006" z="395.8667" h="106"/>
+			</spawn>
+			<!-- box -->
+			<spawn npc_id="701913">
+				<spot x="362.85098" y="757.5964" z="398.42203" h="106"/>
+				<spot x="353.49423" y="748.2026" z="398.42203" h="105"/>
+				<spot x="343.92065" y="739.18567" z="398.42203" h="104"/>
+				<spot x="371.8548" y="766.44867" z="398.42203" h="104"/>
+				<spot x="381.4084" y="775.5782" z="398.42203" h="104"/>
+			</spawn>
+			<spawn npc_id="701390">
+				<spot x="374.79413" y="744.84015" z="398.42203" h="105"/>
+				<spot x="365.6623" y="735.45844" z="398.42203" h="105"/>
+				<spot x="356.11707" y="726.49506" z="398.42203" h="104"/>
+				<spot x="346.79596" y="717.35425" z="398.42203" h="105"/>
+				<spot x="384.234" y="754.0083" z="398.42203" h="105"/>
+				<spot x="393.61902" y="762.8829" z="398.42203" h="104"/>
+				<spot x="402.9767" y="772.22577" z="398.42203" h="105"/>
+				<spot x="386.82584" y="732.25995" z="398.42203" h="105"/>
+				<spot x="377.37045" y="723.49817" z="398.42203" h="104"/>
+				<spot x="367.9982" y="714.12006" z="398.42203" h="103"/>
+				<spot x="358.4736" y="705.1288" z="398.42203" h="104"/>
+				<spot x="396.0771" y="741.6506" z="398.42203" h="105"/>
+				<spot x="405.82263" y="750.6058" z="398.42203" h="104"/>
+				<spot x="414.96133" y="759.7885" z="398.42203" h="104"/>
+			</spawn>
+			<spawn npc_id="701527">
+				<spot x="398.85263" y="719.8237" z="398.42203" h="105"/>
+				<spot x="389.71664" y="710.6501" z="398.42203" h="104"/>
+				<spot x="380.07224" y="701.4947" z="398.42203" h="105"/>
+				<spot x="370.8083" y="692.55255" z="398.42203" h="104"/>
+				<spot x="376.6877" y="686.3223" z="398.42203" h="105"/>
+				<spot x="386.0148" y="695.53546" z="398.42203" h="104"/>
+				<spot x="395.4153" y="704.68066" z="398.42203" h="104"/>
+				<spot x="404.8782" y="713.62744" z="398.42203" h="105"/>
+				<spot x="408.25656" y="728.79285" z="398.42203" h="105"/>
+				<spot x="414.33444" y="722.89056" z="398.42203" h="104"/>
+				<spot x="417.7647" y="737.87335" z="398.42203" h="104"/>
+				<spot x="426.99496" y="747.1939" z="398.42203" h="105"/>
+				<spot x="423.66254" y="731.8293" z="398.42203" h="104"/>
+				<spot x="433.3265" y="740.92175" z="398.42203" h="105"/>
+			</spawn>
+		</spawns>
+		<npc_templates>
+			<!-- BOSS по порядку 1,2,3 -->
+			<npc_template npc_id="235660" level="65" name="ruthless jabaraki" name_id="333576" height="4.026" group_drop="SHULACKWIZARD" rank="EXPERT" rating="ELITE" race="SHULACK" tribe="IDSWEEP_MONSTER3" type="MONSTER" ai="1002001_boss_1" srange="20" arange="20" adelay="2300" arate="1000" hpgauge="13">
+				<stats maxHp="50000" maxXp="1" main_hand_attack="1000" main_hand_accuracy="1513" pdef="1380" mresist="1683" power="605" evasion="1403" accuracy="1770">
+					<speeds walk="0.8" group_walk="0.8" run="7" run_fight="6.4" group_run_fight="6.4" />
+				</stats>
+				<equipment>
+					<item>100000969</item>
+					<item>125030008</item>
+					<item>110900376</item>
+				</equipment>
+				<bound_radius front="2.145" side="1.625" upper="4.29" />
+			</npc_template>
+			<npc_template npc_id="235642" level="65" name="shugo turncoat" name_id="333471" height="4.29" group_drop="POPOKUFIGHTER" rank="DISCIPLINED" rating="NORMAL" race="BEAST" tribe="IDSWEEP_MONSTER3" type="MONSTER" ai="1002001_boss_2" srange="7" arange="2" adelay="2100" arate="1000" hpgauge="3">
+				<stats maxHp="66000" maxXp="1" main_hand_attack="1500" main_hand_accuracy="1513" pdef="1380" mresist="1683" power="605" evasion="1403" accuracy="1770">
+					<speeds walk="0.8" group_walk="0.8" run="7" run_fight="6.4" group_run_fight="6.4" />
+				</stats>
+				<equipment>
+					<item>100901304</item>
+				</equipment>
+				<bound_radius front="2.145" side="1.625" upper="4.29" />
+			</npc_template>
+			<npc_template npc_id="235634" level="65" name="watchman hokuruki" name_id="333464" height="4.94" group_drop="SHULACKASSASSIN" rank="EXPERT" rating="ELITE" race="SHULACK" tribe="IDSWEEP_MONSTER3" type="MONSTER" ai="1002001_boss_3" srange="15" arange="2" adelay="1900" arate="1000" hpgauge="13">
+				<stats maxHp="12000" maxXp="103" main_hand_attack="2000" main_hand_accuracy="1513" pdef="1380" mresist="1683" power="605" evasion="1403" accuracy="1770">
+					<speeds walk="0.8" group_walk="0.8" run="7" run_fight="6.4" group_run_fight="6.4" />
+				</stats>
+				<equipment>
+					<item>100200705</item>
+					<item>100200706</item>
+				</equipment>
+				<bound_radius front="2.145" side="1.625" upper="4.29" />
+			</npc_template>
+	<!-- 1 комната -->
+			<npc_template npc_id="235629" level="65" name="intruder skirmisher" name_id="333459" height="2.244" group_drop="SHULACKFIGHTER" rank="NOVICE" rating="NORMAL" race="SHULACK" tribe="IDSWEEP_MONSTER3" type="MONSTER" ai="aggressive" srange="20" arange="2" adelay="2100" arate="1000" hpgauge="2">
+				<stats maxHp="15000" maxXp="1" main_hand_attack="750" main_hand_accuracy="1513" pdef="1380" mresist="1683" power="60" evasion="1403" accuracy="1770">
+					<speeds walk="1.875" group_walk="1.875" run="7" run_fight="7" group_run_fight="8.25" />
+				</stats>
+				<equipment>
+					<item>100000780</item>
+				</equipment>
+				<bound_radius front="1.2" side="0.48" upper="2.244" />
+			</npc_template>
+			<npc_template npc_id="235630" level="65" name="intruder scout" name_id="333460" height="1.992" group_drop="SHULACKASSASSIN" rank="NOVICE" rating="NORMAL" race="SHULACK" tribe="IDSWEEP_MONSTER3" type="MONSTER" ai="aggressive" srange="20" arange="2" adelay="1900" arate="1000" hpgauge="2">
+				<stats maxHp="12000" maxXp="1" main_hand_attack="800" main_hand_accuracy="1513" pdef="1380" mresist="1683" power="60" evasion="1403" accuracy="1770">
+					<speeds walk="1.875" group_walk="1.875" run="7" run_fight="7" group_run_fight="8.25" />
+				</stats>
+				<equipment>
+					<item>100200707</item>
+					<item>100200708</item>
+				</equipment>
+				<bound_radius front="1.08" side="0.48" upper="1.992" />
+			</npc_template>
+			<npc_template npc_id="235631" level="65" name="brainwashed peon" name_id="333461" height="1.32" group_drop="BROWNIEF" rank="NOVICE" rating="NORMAL" race="BROWNIE" tribe="IDSWEEP_MONSTER3" type="MONSTER" ai="aggressive" srange="20" arange="2" adelay="2100" arate="1000" hpgauge="2">
+				<stats maxHp="12000" maxXp="1" main_hand_attack="500" main_hand_accuracy="1513" pdef="1380" mresist="1683" power="60" evasion="1403" accuracy="1770">
+					<speeds walk="4" group_walk="5.5" run="7" run_fight="5.5" group_run_fight="7" />
+				</stats>
+				<equipment>
+					<item>100000002</item>
+				</equipment>
+				<bound_radius front="0.96" side="0.66" upper="1.32" />
+			</npc_template>
+	<!-- 2 комната -->
+			<npc_template npc_id="235652" level="65" name="intruder warrior" name_id="333574" height="2.244" group_drop="SHULACKFIGHTER" rank="NOVICE" rating="NORMAL" race="SHULACK" tribe="IDSWEEP_MONSTER3" type="MONSTER" ai="aggressive" srange="25" arange="2" adelay="2100" arate="1000" hpgauge="2">
+				<stats maxHp="16000" maxXp="100" main_hand_attack="900" main_hand_accuracy="1513" pdef="1380" mresist="1683" power="786" evasion="1403" accuracy="1770">
+					<speeds walk="1.875" group_walk="1.875" run="7" run_fight="9" group_run_fight="7" />
+				</stats>
+				<equipment>
+					<item>100000780</item>
+				</equipment>
+				<bound_radius front="1.2" side="0.48" upper="2.244" />
+			</npc_template>
+			<npc_template npc_id="235653" level="65" name="intruder sharpeye" name_id="333575" height="1.992" group_drop="SHULACKASSASSIN" rank="NOVICE" rating="NORMAL" race="SHULACK" tribe="IDSWEEP_MONSTER3" type="MONSTER" ai="aggressive" srange="25" arange="2" adelay="1900" arate="1000" hpgauge="2">
+				<stats maxHp="16000" maxXp="100" main_hand_attack="950" main_hand_accuracy="1513" pdef="1380" mresist="1683" power="786" evasion="1403" accuracy="1770">
+					<speeds walk="1.875" group_walk="1.875" run="7" run_fight="9" group_run_fight="7" />
+				</stats>
+				<equipment>
+					<item>100200707</item>
+					<item>100200708</item>
+				</equipment>
+				<bound_radius front="1.08" side="0.48" upper="1.992" />
+			</npc_template>
+			<npc_template npc_id="235641" level="65" name="shugo turncoat" name_id="333471" height="5.049" group_drop="SHULACKWIZARD" rank="SEASONED" rating="NORMAL" race="SHULACK" tribe="IDSWEEP_MONSTER3" type="MONSTER" ai="aggressive" srange="10" arange="2" adelay="2100" arate="1000" hpgauge="4">
+				<stats maxHp="22000" maxXp="100" main_hand_attack="1000" main_hand_accuracy="1513" pdef="1380" mresist="1683" power="786" evasion="1403" accuracy="1770">
+					<speeds walk="1.875" group_walk="1.875" run="7" run_fight="9" group_run_fight="7" />
+				</stats>
+				<equipment>
+					<item>100101195</item>
+				</equipment>
+				<bound_radius front="2.7" side="1.08" upper="5.049" />
+			</npc_template>
+	<!-- 3 комната -->
+		<!-- Медведка -->
+			<npc_template npc_id="235632" level="65" name="tamed mosbear" name_id="333462" height="3.2779999" group_drop="MOSBEAR" rank="NOVICE" rating="NORMAL" race="SHULACK" tribe="IDSWEEP_MONSTER3" type="MONSTER" ai="aggressive" srange="20" arange="2" adelay="2142" arate="1000" hpgauge="2">
+				<stats maxHp="12000" maxXp="109" main_hand_attack="500" main_hand_accuracy="1513" pdef="1380" mresist="1683" power="60" evasion="1403" accuracy="1770">
+					<speeds walk="4" group_walk="5.5" run="7" run_fight="5.5" group_run_fight="7.5" />
+				</stats>
+				<bound_radius front="1.98" side="1.045" upper="3.278" />
+			</npc_template>
+		<!-- стрелки 2 большие -->
+			<npc_template npc_id="235633" level="65" name="intruder marksman" name_id="333463" height="4.7320004" group_drop="SHULACKGUNNER" rank="SEASONED" rating="NORMAL" race="SHULACK" tribe="IDSWEEP_MONSTER3" type="MONSTER" ai="aggressive" srange="29" arange="30" adelay="2180" arate="1000" hpgauge="4">
+				<stats maxHp="33000" maxXp="116" main_hand_attack="1250" main_hand_accuracy="1513" pdef="1380" mresist="1683" power="786" evasion="1403" accuracy="1770">
+					<speeds walk="1.593" group_walk="1.593" run="8.25" run_fight="8.25" group_run_fight="8.25" />
+				</stats>
+				<equipment>
+					<item>101801015</item>
+				</equipment>
+				<bound_radius front="2.52" side="1.12" upper="4.732" />
+			</npc_template>
+			<npc_template npc_id="236083" level="65" name="intruder marksman" name_id="333463" height="5.4080005" group_drop="SHULACKGUNNER" rank="NOVICE" rating="NORMAL" race="SHULACK" tribe="IDSWEEP_MONSTER3" type="MONSTER" ai="aggressive" srange="30" arange="30" adelay="1900" arate="1000" hpgauge="2">
+				<stats maxHp="33000" maxXp="116" main_hand_attack="1250" main_hand_accuracy="1513" pdef="1380" mresist="1683" power="786" evasion="1403" accuracy="1770">
+					<speeds walk="1.875" group_walk="1.875" run="7" run_fight="9" group_run_fight="7" />
+				</stats>
+				<equipment>
+					<item>101801015</item>
+				</equipment>
+				<bound_radius front="2.88" side="1.28" upper="5.408" />
+			</npc_template>
+		<!-- Стрелки много -->
+			<npc_template npc_id="235649" level="65" name="intruder sniper" name_id="333573" height="3.38" group_drop="SHULACKGUNNER" rank="SEASONED" rating="NORMAL" race="SHULACK" tribe="IDSWEEP_MONSTER3" type="MONSTER" ai="aggressive" srange="30" arange="30" adelay="2180" arate="1000" hpgauge="4">
+				<stats maxHp="25000" maxXp="116" main_hand_attack="1100" main_hand_accuracy="1513" pdef="1380" mresist="1683" power="786" evasion="1403" accuracy="1770">
+					<speeds walk="1.875" group_walk="1.875" run="7" run_fight="9" group_run_fight="7" />
+				</stats>
+				<equipment>
+					<item>101801015</item>
+				</equipment>
+				<bound_radius front="1.8" side="0.8" upper="3.38" />
+			</npc_template>
+		<!-- телепорт -->
+			<npc_template npc_id="832925" level="65" name="opened vault door" name_id="465806" height="2" group_drop="NONE" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_ALL" type="GENERAL" ai="useitem" srange="20" adelay="2000" hpgauge="3">
+				<stats maxHp="28000" maxXp="111" main_hand_attack="1300" main_hand_accuracy="38" pdef="100" mresist="224" power="23" evasion="187" accuracy="93" />
+				<bound_radius front="0.25" side="0.35" upper="2" />
+				<talk_info distance="5" is_dialog="true" can_talk_invisible="false" />
+			</npc_template>
+	<!-- BOX -->
+			<npc_template npc_id="701913" level="65" name="bastion's eternal treasure" name_id="463661" height="20" group_drop="TREASUREBOX3" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_ALL" type="GENERAL" ai="chest" adelay="2000" hpgauge="3">
+			  <stats maxHp="148" maxXp="106" main_hand_attack="762" main_hand_accuracy="1513" pdef="1380" mresist="1683" power="605" evasion="1403" accuracy="1770" />
+			  <bound_radius front="2.5" side="3.5" upper="20" />
+			  <talk_info distance="8" delay="30" can_talk_invisible="false" />
+			 </npc_template>
+			<npc_template npc_id="701390" level="65" name="protectorate's treasure box" name_id="462022" height="16" group_drop="TREASUREBOX3" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_ALL" type="GENERAL" ai="chest" adelay="2000" hpgauge="3">
+			  <stats maxHp="8000" maxXp="6006" main_hand_attack="675" main_hand_accuracy="1445" pdef="1280" mresist="1569" power="560" evasion="1308" accuracy="1580" />
+			  <bound_radius front="2" side="2.8" upper="16" />
+			  <talk_info distance="3" delay="20" can_talk_invisible="false" />
+			 </npc_template>
+			<npc_template npc_id="701527" level="65" name="stronghold treasure chest" name_id="372382" height="8" group_drop="TREASUREBOX3" rank="DISCIPLINED" rating="NORMAL" tribe="FIELD_OBJECT_ALL" type="GENERAL" ai="chest" adelay="2000" hpgauge="3">
+			  <stats maxHp="8000" maxXp="6006" main_hand_attack="675" main_hand_accuracy="1445" pdef="1280" mresist="1569" power="560" evasion="1308" accuracy="1580" />
+			  <bound_radius front="1" side="1.4" upper="8" />
+			  <talk_info distance="3" delay="10" can_talk_invisible="false" />
+			 </npc_template>
+	<!-- BOX 2 Комната -->
+			<npc_template npc_id="235643" level="65" name="Испытай удачу на ключи" name_id="333473" height="3.84" group_drop="TREASUREBOX2" rank="DISCIPLINED" rating="NORMAL" race="BEAST" tribe="MONSTER" type="MONSTER" ai="general" srange="10" arange="2" adelay="2000" arate="1000" hpgauge="3">
+				<stats maxHp="6600" maxXp="112" main_hand_attack="20" main_hand_accuracy="38" pdef="100" mresist="224" power="23" evasion="187" accuracy="93" />
+				<bound_radius front="2.4" side="2.4" upper="4.64" />
+			</npc_template>
+		</npc_templates>
+		<npc_drops>
+			<npc_drop npc_id="235643" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="3 ключа удача">
+					<drop chance="20" min_amount="1" max_amount="1" item_id="185000119" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="185000184" no_reduce="false" each_member="false"/>
+					<drop chance="50" min_amount="1" max_amount="1" item_id="185000128" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="235660" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="3 ключа">
+					<drop chance="10" min_amount="1" max_amount="1" item_id="185000119" no_reduce="false" each_member="false"/>
+					<drop chance="15" min_amount="1" max_amount="1" item_id="185000184" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="185000128" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="235642" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="3 ключа">
+					<drop chance="10" min_amount="1" max_amount="1" item_id="185000119" no_reduce="false" each_member="false"/>
+					<drop chance="15" min_amount="1" max_amount="1" item_id="185000184" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="185000128" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="235634" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="3 ключа">
+					<drop chance="10" min_amount="1" max_amount="1" item_id="185000119" no_reduce="false" each_member="false"/>
+					<drop chance="15" min_amount="1" max_amount="1" item_id="185000184" no_reduce="false" each_member="false"/>
+					<drop chance="30" min_amount="1" max_amount="1" item_id="185000128" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="235652" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="1 ключ">
+					<drop chance="20" min_amount="1" max_amount="1" item_id="185000128" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="235653" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="1 ключ">
+					<drop chance="20" min_amount="1" max_amount="1" item_id="185000128" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="235630" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="1 ключ">
+					<drop chance="20" min_amount="1" max_amount="1" item_id="185000128" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="235629" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="1 ключ">
+					<drop chance="20" min_amount="1" max_amount="1" item_id="185000128" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="235641" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="1 ключ">
+					<drop chance="20" min_amount="1" max_amount="1" item_id="185000128" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="236083" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="1 ключ">
+					<drop chance="20" min_amount="1" max_amount="1" item_id="185000128" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="235633" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="1 ключ">
+					<drop chance="20" min_amount="1" max_amount="1" item_id="185000128" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="701527" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="mix coin">
+					<drop chance="100" min_amount="10" max_amount="30" item_id="186000143" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="pve coin">
+					<drop chance="100" min_amount="5" max_amount="20" item_id="186000325" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="ghost dust">
+					<drop chance="50" min_amount="10" max_amount="30" item_id="186000180" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="stones sack">
+					<drop chance="100" min_amount="2" max_amount="2" item_id="188090039" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="2" max_amount="2" item_id="188090041" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="2" max_amount="2" item_id="188090040" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="scrolls sack">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090015" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090009" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090000" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="kinah">
+					<drop chance="100" min_amount="2000000" max_amount="9000000" item_id="182400001" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="701390" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="mix coin">
+					<drop chance="100" min_amount="30" max_amount="100" item_id="186000143" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="pve coin">
+					<drop chance="100" min_amount="20" max_amount="50" item_id="186000325" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="ghost dust">
+					<drop chance="75" min_amount="20" max_amount="50" item_id="186000180" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="stones sack">
+					<drop chance="100" min_amount="2" max_amount="2" item_id="188090039" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="2" max_amount="2" item_id="188090041" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="2" max_amount="2" item_id="188090040" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="scrolls sack">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090015" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090009" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090000" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="scrolls sack2">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090015" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090009" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090000" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="kinah">
+					<drop chance="100" min_amount="2000000" max_amount="9000000" item_id="182400001" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+			<npc_drop npc_id="701913" replace_type="FULL">
+				<drop_group race="PC_ALL" use_category="true" name="mix coin">
+					<drop chance="100" min_amount="50" max_amount="200" item_id="186000143" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="pve coin">
+					<drop chance="100" min_amount="30" max_amount="100" item_id="186000325" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="ghost dust">
+					<drop chance="100" min_amount="30" max_amount="100" item_id="186000180" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="stones sack">
+					<drop chance="100" min_amount="2" max_amount="2" item_id="188090039" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="2" max_amount="2" item_id="188090041" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="2" max_amount="2" item_id="188090040" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="scrolls sack">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090015" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090009" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090000" no_reduce="false" each_member="false"/>
+				</drop_group>
+				<drop_group race="PC_ALL" use_category="true" name="scrolls sack2">
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090003" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090006" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090015" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090009" no_reduce="false" each_member="false"/>
+					<drop chance="100" min_amount="1" max_amount="1" item_id="188090000" no_reduce="false" each_member="false"/>
+				</drop_group>				
+				<drop_group race="PC_ALL" use_category="true" name="kinah">
+					<drop chance="100" min_amount="2000000" max_amount="9000000" item_id="182400001" no_reduce="false" each_member="false"/>
+				</drop_group>
+			</npc_drop>
+		</npc_drops>
+		<npc_skill_templates>
+			<npcskills npcid="235660">
+				<npcskill skillid="16519" skilllevel="41" probability="50"/>
+				<npcskill skillid="17462" skilllevel="41" probability="50"/>
+				<npcskill skillid="18170" skilllevel="41" probability="50"/>
+				<npcskill skillid="18171" skilllevel="41" probability="50"/>
+				<npcskill skillid="18232" skilllevel="41" probability="50"/>
+				<npcskill skillid="18235" skilllevel="41" probability="50"/>
+				<npcskill skillid="18242" skilllevel="41" probability="50"/>
+				<npcskill skillid="20430" skilllevel="51" probability="1"/>
+			</npcskills>
+			<npcskills npcid="235642">
+				<npcskill skillid="16519" skilllevel="41" probability="50"/>
+				<npcskill skillid="16673" skilllevel="41" probability="50"/>
+				<npcskill skillid="17462" skilllevel="41" probability="50"/>
+				<npcskill skillid="18170" skilllevel="41" probability="50"/>
+				<npcskill skillid="18171" skilllevel="41" probability="50"/>
+				<npcskill skillid="18232" skilllevel="41" probability="50"/>
+				<npcskill skillid="18235" skilllevel="41" probability="50"/>
+				<npcskill skillid="18242" skilllevel="41" probability="50"/>
+			</npcskills>
+			<npcskills npcid="235634">
+				<npcskill skillid="16519" skilllevel="41" probability="50"/>
+				<npcskill skillid="16673" skilllevel="41" probability="50"/>
+				<npcskill skillid="17462" skilllevel="41" probability="50"/>
+				<npcskill skillid="18170" skilllevel="41" probability="50"/>
+				<npcskill skillid="18171" skilllevel="41" probability="50"/>
+				<npcskill skillid="18232" skilllevel="41" probability="50"/>
+				<npcskill skillid="18235" skilllevel="41" probability="50"/>
+				<npcskill skillid="18242" skilllevel="41" probability="50"/>
+				<npcskill skillid="18139" skilllevel="1" probability="1"/>
+			</npcskills>
+		</npc_skill_templates>
+	</custom_event>
+</custom_events>

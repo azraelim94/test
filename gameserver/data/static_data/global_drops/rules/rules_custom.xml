@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<global_rules xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="global_rules.xsd">
+	
+	<!--
+		Custom Drop
+	-->
+	<gd_rule rule_name="Kinah" min_count="1000000" max_count="5000000" base_chance="100">
+		<gd_maps>
+			<gd_map map_id="300270000" name="Kinah" />
+		</gd_maps>
+		<gd_items>
+			<gd_item id="182400001" name="Krab coin"/>
+		</gd_items>
+		<gd_npcs>
+			<gd_npc npc_id="217242" name="Jatra" />
+			<gd_npc npc_id="217237" name="Cadella" />
+			<gd_npc npc_id="701013" name="Pletus chest" />
+		</gd_npcs>
+	</gd_rule>
+</global_rules>

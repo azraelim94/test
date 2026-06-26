@@ -1,0 +1,958 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<item_templates>
+<!-- Mounts -->
+	<item_template id="190109551" name="Небесный винторог (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901643" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000951"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109552" name="Призрачная лошадь (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901645" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000952"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109553" name="Единорог (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901647" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000953"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109554" name="Единорог красного солнца (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901649" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000954"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109555" name="Единорог полной луны (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901651" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000955"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109556" name="Конь мрачного жнеца (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901653" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000956"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109557" name="Особый легендарный конь героя (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901655" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000957"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109558" name="Розовый велосипед Китти (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901657" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000958"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109559" name="Черная машинка (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901659" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000959"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109560" name="Красная машинка (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901661" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000960"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109561" name="Желтая машинка (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901663" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000961"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109562" name="Скутер (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901665" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000962"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109563" name="Ручной белый тигр (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901667" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000963"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109564" name="Ураганный киллос (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901669" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000964"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109565" name="Ручной лев (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901671" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000965"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109566" name="Ручной волк (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901673" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000966"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109567" name="Свирепый тигр (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901675" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000967"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109568" name="Скоростной киллос (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901677" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000968"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109569" name="Сверхзвуковой киллос (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901679" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000969"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109570" name="Кабриолет в виде панды (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901681" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000970"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109571" name="Облачная овечка (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901683" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000971"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109572" name="Летательный аппарат шиго (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901685" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000972"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109573" name="Кот в шапочке (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901687" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000973"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109574" name="Кролик в шапочке (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901689" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000974"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109575" name="Гидроцикл (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901691" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000975"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109576" name="Бегемотик (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901693" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000976"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109577" name="Золотая свинка (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901695" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000977"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109578" name="Пиксельный кролик (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901697" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000978"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109579" name="Черный цыпленок (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901699" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000979"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109580" name="Сырный кот (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901701" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000980"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109581" name="Сахарный кот (1 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1901703" activate_target="STANDALONE" activate_count="1000" expire_time="1441">
+		<actions>
+			<ride npc_id="2000981"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109000" name="Сноуборд (7 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897957" activate_target="STANDALONE" activate_count="1000" expire_time="10081">
+		<actions>
+			<ride npc_id="2000912"/>
+		</actions>
+	</item_template>
+	<item_template id="190109001" name="Облачко порывистого ветра (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897855" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000901"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109002" name="Розовое облачко зари (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897857" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000902"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109003" name="Бегущий пагатти (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897859" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000903"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109004" name="Стремительный фергатти (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897861" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000904"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109005" name="Синий грахан (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897863" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000905"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109006" name="Скоростной байкрон (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897865" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000906"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109007" name="Ловкий юфрин (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897867" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000907"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109008" name="Лошадь легиона победы (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897869" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000908"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109009" name="Сверхскоростной байкион (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897871" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000909"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109010" name="Скоростной страус (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897873" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000910"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109011" name="Байкрон одрона (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897875" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000911"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109012" name="Сноуборд (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897877" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000912"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109013" name="Боевой конь (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897879" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000913"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109014" name="Стимпанковский байкрон (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897881" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000914"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109015" name="Небесный тритрог (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897883" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000915"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109016" name="Мобильный летательный аппарат (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897885" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000916"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109017" name="Доска для серфинга (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897887" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000917"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109018" name="Конь бессмертного рыцаря (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897889" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000918"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109019" name="Ракета злодеев  (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897891" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000919"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109020" name="Коко  (30 дн.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897893" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000920"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190109051" name="Небесный винторог (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897895" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000951"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109052" name="Призрачная лошадь (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897897" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000952"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109053" name="Единорог (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897899" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000953"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109054" name="Единорог красного солнца (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897901" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000954"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109055" name="Единорог полной луны (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897903" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000955"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109056" name="Конь мрачного жнеца (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897905" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000956"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109057" name="Особый легендарный конь героя (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897907" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000957"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109058" name="Розовый велосипед Китти (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897909" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000958"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109059" name="Черная машинка (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897911" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000959"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109060" name="Красная машинка (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897913" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000960"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109061" name="Желтая машинка (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897915" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000961"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109062" name="Скутер (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897917" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000962"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109063" name="Ручной белый тигр (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897919" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000963"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109064" name="Ураганный киллос (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897921" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000964"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109065" name="Ручной лев (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897923" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000965"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109066" name="Ручной волк (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897925" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000966"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109067" name="Свирепый тигр (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897927" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000967"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109068" name="Скоростной киллос (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897929" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000968"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109069" name="Сверхзвуковой киллос (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897931" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000969"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109070" name="Кабриолет в виде панды (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897933" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000970"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109071" name="Облачная овечка (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897935" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000971"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109072" name="Летательный аппарат шиго (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897937" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000972"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109073" name="Кот в шапочке (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897939" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000973"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109074" name="Кролик в шапочке (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897941" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000974"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109075" name="Гидроцикл (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897943" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000975"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109076" name="Бегемотик (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897945" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000976"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109077" name="Золотая свинка (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897947" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000977"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109078" name="Пиксельный кролик (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897949" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000978"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109079" name="Черный цыпленок (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897951" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000979"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109080" name="Сырный кот (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897953" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000980"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190109081" name="Сахарный кот (30 д.)" level="1" cName="custom_item" mask="4161" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10" desc="1897955" activate_target="STANDALONE" activate_count="1000" expire_time="43201">
+		<actions>
+			<ride npc_id="2000981"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+<!-- Pets -->
+	<item_template id="190029101" name="Лампа призыва опытного керубиэля" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897809">
+		<actions>
+			<adoptpet petId="900951"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029102" name="Лампа призыва маленькой Грендаль" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897811">
+		<actions>
+			<adoptpet petId="900952"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029103" name="Лампа призыва маленькой Шитхи" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897813">
+		<actions>
+			<adoptpet petId="900953"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029104" name="Лампа призыва маленькой Веды" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897815">
+		<actions>
+			<adoptpet petId="900954"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029105" name="Лампа призыва маленькой Кромед" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897817">
+		<actions>
+			<adoptpet petId="900955"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029106" name="Лампа призыва маленького Гипериона" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897819">
+		<actions>
+			<adoptpet petId="900956"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029107" name="Лампа призыва маленькой Азалии" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897821">
+		<actions>
+			<adoptpet petId="900957"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029108" name="Лампа призыва маленького Хамэруна" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897823">
+		<actions>
+			<adoptpet petId="900958"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029109" name="Лампа призыва маленькой Кармивен" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897825">
+		<actions>
+			<adoptpet petId="900959"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029110" name="Лампа призыва маленького Чандука" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897827">
+		<actions>
+			<adoptpet petId="900960"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029111" name="Лампа призыва Маленькой Сирены" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897829">
+		<actions>
+			<adoptpet petId="900961"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029112" name="Лампа призыва пирата Стальной розы" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897831">
+		<actions>
+			<adoptpet petId="900962"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029113" name="Лампа призыва кошки Кэсси" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897833">
+		<actions>
+			<adoptpet petId="900963"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029114" name="Лампа призыва шиго-помощника" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897835">
+		<actions>
+			<adoptpet petId="900964"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029115" name="Лампа призыва грозного тигренка" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897837">
+		<actions>
+			<adoptpet petId="900965"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029116" name="Лампа призыва влюбленной овечки" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897839">
+		<actions>
+			<adoptpet petId="900966"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029117" name="Лампа призыва небесной овечки" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897841">
+		<actions>
+			<adoptpet petId="900967"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029118" name="Лампа призыва снежной овечки" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897843">
+		<actions>
+			<adoptpet petId="900968"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029119" name="Лампа призыва невозмутимого шизрака" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897845">
+		<actions>
+			<adoptpet petId="900969"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029120" name="Лампа призыва имбирного пряника" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897847">
+		<actions>
+			<adoptpet petId="900970"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029121" name="Лампа призыва пса-рыцаря Тома" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897849">
+		<actions>
+			<adoptpet petId="900971"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029122" name="Лампа призыва футбольного мяча" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897851">
+		<actions>
+			<adoptpet petId="900972"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029123" name="Лампа призыва золотого нарки" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897853">
+		<actions>
+			<adoptpet petId="900973"  minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029000" name="Змей Горыныч" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1663533">
+		<actions>
+			<adoptpet petId="900900" minutes="10081"/>
+		</actions>
+		<acquisition type="REWARD" item="186000177" count="400"/>
+	</item_template>
+	<item_template id="190029001" name="Лампа призыва красного дьявола" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897729">
+		<actions>
+			<adoptpet petId="900901" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029002" name="Лампа призыва зеленого дьявола" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897731">
+		<actions>
+			<adoptpet petId="900902" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029003" name="Лампа призыва огненного дьявола" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897733">
+		<actions>
+			<adoptpet petId="900903" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029004" name="Лампа призыва чистого мерека" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897735">
+		<actions>
+			<adoptpet petId="900904" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029005" name="Лампа призыва маленького Тахабаты" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897737">
+		<actions>
+			<adoptpet petId="900905" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029006" name="Лампа призыва маленького Рудры" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897739">
+		<actions>
+			<adoptpet petId="900906" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029007" name="Лампа призыва маленькой Тиамат" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897741">
+		<actions>
+			<adoptpet petId="900907" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029008" name="Лампа призыва маленького Гипериона" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897743">
+		<actions>
+			<adoptpet petId="900908" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029009" name="Лампа призыва красного бульдозера" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897745">
+		<actions>
+			<adoptpet petId="900909" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029010" name="Лампа призыва желтого бульдозера" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897747">
+		<actions>
+			<adoptpet petId="900910" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029011" name="Лампа призыва синего бульдозера" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897749">
+		<actions>
+			<adoptpet petId="900911" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029012" name="Лампа призыва бубенчика" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897751">
+		<actions>
+			<adoptpet petId="900912" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029013" name="Лампа призыва Ким Су Ро" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897753">
+		<actions>
+			<adoptpet petId="900913" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029014" name="Лампа призыва Ким Син Ен" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897755">
+		<actions>
+			<adoptpet petId="900914" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029015" name="Лампа призыва феи Ариате" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897757">
+		<actions>
+			<adoptpet petId="900915" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029016" name="Лампа призыва колобка в красной бандане" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897759">
+		<actions>
+			<adoptpet petId="900916" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029017" name="Лампа призыва колобка в розовой бандане" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897761">
+		<actions>
+			<adoptpet petId="900917" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029018" name="Лампа призыва золотистого кюда" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897763">
+		<actions>
+			<adoptpet petId="900918" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029019" name="Лампа призыва спига-шляпника" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897765">
+		<actions>
+			<adoptpet petId="900919" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029020" name="Лампа призыва упрямого форока" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897767">
+		<actions>
+			<adoptpet petId="900920" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029021" name="Лампа призыва керубима-боксера" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897769">
+		<actions>
+			<adoptpet petId="900921" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029022" name="Лампа призыва насмешливого джеффи" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897771">
+		<actions>
+			<adoptpet petId="900922" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029023" name="Лампа призыва Горыныча" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897773">
+		<actions>
+			<adoptpet petId="900923" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029024" name="Лампа призыва Женьшеня" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897775">
+		<actions>
+			<adoptpet petId="900924" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029025" name="Лампа призыва Радамы" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897777">
+		<actions>
+			<adoptpet petId="900925" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029026" name="Лампа призыва Териона" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897779">
+		<actions>
+			<adoptpet petId="900926" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029027" name="Лампа призыва королевского дракоши" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897781">
+		<actions>
+			<adoptpet petId="900927" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029028" name="Лампа призыва Дино" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897783">
+		<actions>
+			<adoptpet petId="900928" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029029" name="Лампа призыва панды Мурим" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897785">
+		<actions>
+			<adoptpet petId="900929" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029030" name="Лампа призыва королевы кошек" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897787">
+		<actions>
+			<adoptpet petId="900930" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029031" name="Лампа призыва носатого тиона" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897789">
+		<actions>
+			<adoptpet petId="900931" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029032" name="Лампа призыва шиго-призрака" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897791">
+		<actions>
+			<adoptpet petId="900932" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029033" name="Лампа призыва Рокана" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897793">
+		<actions>
+			<adoptpet petId="900933" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029034" name="Лампа призыва песчаной наэды" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897795">
+		<actions>
+			<adoptpet petId="900934" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029035" name="Лампа призыва Мандри" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897797">
+		<actions>
+			<adoptpet petId="900935" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029036" name="Лампа призыва котенка" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897799">
+		<actions>
+			<adoptpet petId="900936" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029037" name="Лампа призыва щенка" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897801">
+		<actions>
+			<adoptpet petId="900937" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029038" name="Лампа призыва шиго в балахоне" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897803">
+		<actions>
+			<adoptpet petId="900938" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029039" name="Лампа призыва девочки-шиго" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897805">
+		<actions>
+			<adoptpet petId="900939" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029040" name="Лампа призыва мальчика-шиго" level="1" cName="custom_item" mask="4218" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="LEGEND" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1897807">
+		<actions>
+			<adoptpet petId="900940" minutes="43201"/>
+		</actions>
+		<acquisition type="REWARD" item="186000143" count="1000"/>
+	</item_template>
+	<item_template id="190029512" name="Лампа призыва пирата Стальной розы (1 д.)" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901619">
+		<actions>
+			<adoptpet petId="900962"  minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029513" name="Лампа призыва кошки Кэсси (1 д.)" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901621">
+		<actions>
+			<adoptpet petId="900963"  minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029514" name="Лампа призыва шиго-помощника(1 д.)" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901623">
+		<actions>
+			<adoptpet petId="900964"  minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029515" name="Лампа призыва грозного тигренка(1 д.)" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901625">
+		<actions>
+			<adoptpet petId="900965"  minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029516" name="Лампа призыва влюбленной овечки(1 д.)" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901627">
+		<actions>
+			<adoptpet petId="900966"  minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029517" name="Лампа призыва небесной овечки(1 д.)" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901629">
+		<actions>
+			<adoptpet petId="900967"  minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029518" name="Лампа призыва снежной овечки(1 д.)" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901631">
+		<actions>
+			<adoptpet petId="900968"  minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029519" name="Лампа призыва невозмутимого шизрака(1 д.)" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901633">
+		<actions>
+			<adoptpet petId="900969"  minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029520" name="Лампа призыва имбирного пряника(1 д.)" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901635">
+		<actions>
+			<adoptpet petId="900970"  minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029521" name="Лампа призыва пса-рыцаря Тома(1 д.)" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901637">
+		<actions>
+			<adoptpet petId="900971"  minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029522" name="Лампа призыва футбольного мяча(1 д.)" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901639">
+		<actions>
+			<adoptpet petId="900972"  minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+	<item_template id="190029523" name="Лампа призыва золотого нарки(1 д.)" level="1" cName="custom_item" mask="4222" max_stack_count="1" item_group="NONE" item_type="NORMAL" quality="EPIC" price="5" race="PC_ALL" restrict="1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1" desc="1901641">
+		<actions>
+			<adoptpet petId="900973"  minutes="1441"/>
+		</actions>
+		<acquisition type="REWARD" item="186000178" count="6"/>
+	</item_template>
+ </item_templates>

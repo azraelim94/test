@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<xs:schema version="1.0" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+	<xs:element name="custom_storage_items">
+		<xs:complexType>
+			<xs:sequence>
+				<xs:element name="custom_storage_item" type="CustomStorageItems" minOccurs="0" maxOccurs="unbounded"/>
+			</xs:sequence>
+		</xs:complexType>
+	</xs:element>
+	<xs:complexType name="CustomStorageItems">
+		<xs:attribute name="is_enabled" type="xs:boolean"/>
+		<xs:attribute name="item_id" type="xs:int"/>
+		<xs:attribute name="item_name" type="xs:string"/>
+		<xs:attribute name="count" type="xs:int"/>
+	</xs:complexType>
+</xs:schema>
